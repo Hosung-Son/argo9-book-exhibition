@@ -1937,6 +1937,17 @@ var sceneryTex=canvasTex(512,320,function(g,w,h){
   }
 })();
 
+/* 출입문 + 비상구 */
+(function doorExit(){
+  var g=new THREE.Group();g.position.set(0,0,ROOM.d/2-0.04);g.rotation.y=Math.PI;scene.add(g);
+  var door=new THREE.Mesh(new THREE.PlaneGeometry(1.1,2.15),
+    new THREE.MeshStandardMaterial({color:0x8a5a33,roughness:0.7}));
+  door.position.set(0,1.08,0.02);g.add(door);
+  box(1.24,0.1,0.08,M.woodDark,0,2.2,0.04,g,false);
+  var exit=new THREE.Mesh(new THREE.PlaneGeometry(0.9,0.28),
+    new THREE.MeshStandardMaterial({map:signTex("비상구 EXIT"),emissive:0x1a7a3a,emissiveIntensity:0.7,roughness:0.6}));
+  exit.position.set(0,2.45,0.05);g.add(exit);
+})();
 /* 포스터 + 시계 */
 function poster(x,y,z,rotY,tex){
   var g=new THREE.Group();g.position.set(x,y,z);g.rotation.y=rotY;scene.add(g);
