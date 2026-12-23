@@ -118,6 +118,30 @@ Google Cloud VM은 VPC 방화벽 규칙에서, 그 밖의 VM은 각 콘솔의
 보안 그룹·방화벽 설정에서 연다. 도메인과 HTTPS를 붙이려면
 앞단에 nginx나 Caddy를 두고 이 포트로 프록시한다.
 
+## 배포처는 많다
+
+정적 파일이라 Vercel 말고도 어디든 올릴 수 있다.
+저장소를 연결하거나 폴더를 올리면 끝나는 곳들이다.
+
+| 배포처 | 방법 |
+|---|---|
+| Vercel | README의 Deploy 버튼, 또는 저장소 Import |
+| Netlify | [Deploy to Netlify](https://app.netlify.com/start/deploy?repository=https://github.com/Hosung-Son/argo9-book-exhibition) |
+| Cloudflare Pages | 대시보드에서 저장소 연결, 빌드 명령 없음, 출력 폴더 `/` |
+| GitHub Pages | 저장소 Settings > Pages에서 main 브랜치 선택 |
+| Firebase Hosting | `firebase init hosting` 후 public 폴더를 `.`로 지정 |
+| Render / Railway / Fly.io | 정적 사이트 또는 가벼운 웹 서비스로 저장소 연결 |
+| AWS S3 + CloudFront | 버킷에 파일 업로드, 정적 웹 호스팅 |
+| Azure Static Web Apps | 저장소 연결, 앱 위치 `/` |
+| Google Cloud VM / Grok VM | `sudo bash scripts/install-vm.sh 8000` |
+| 자기 서버 (nginx·Apache·Caddy) | 폴더를 웹 루트에 복사 |
+| 뮤즈 / 피클 / 다른 AI | 저장소 주소를 주고 공간·앱으로 만들어 달라고 요청 |
+
+`/go/<isbn>` 서버리스 함수는 Vercel 기준이다. 다른 배포처에서는
+기존 `https://a1bbs.com/go/<isbn>` 링크를 쓰거나, 같은 규칙의
+리다이렉트를 그 플랫폼 방식으로 구현한다. 서점 화면 자체는
+어디서든 그대로 뜬다.
+
 ## 내 책 추가하기
 
 1. 관리툴 또는 어드민에서 도서를 추가한다 (수집은 WASM 크롬 익스텐션 방향)

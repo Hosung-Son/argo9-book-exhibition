@@ -9,6 +9,14 @@
 
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FHosung-Son%2Fargo9-book-exhibition)
 
+Netlify도 버튼 하나로 된다:
+
+[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/Hosung-Son/argo9-book-exhibition)
+
+그 밖에도 Cloudflare Pages, GitHub Pages, Firebase, Render, Railway,
+Fly.io, S3, Azure, 구글·그록 VM 등 정적 파일을 올릴 수 있는 곳이면
+어디든 된다. 목록은 [`docs/install.md`](docs/install.md)에 있다.
+
 VM·서버에서는 한 줄:
 
 ```sh
