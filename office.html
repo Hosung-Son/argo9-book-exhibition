@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>사무실 · 책 진열 배치</title>
+<style>
+body{margin:0;font-family:sans-serif;background:#2b2118;color:#fff7e8}
+header{padding:12px 16px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+button{border:0;border-radius:10px;padding:9px 13px;background:#ffb066;color:#33241a;font-weight:700}
+#room{position:relative;margin:0 12px 12px;height:62dvh;background:#f3e2c2;border:4px solid #8a5a33;border-radius:14px;overflow:hidden;touch-action:none}
+.shelf{position:absolute;width:64px;height:30px;background:#8a5a33;color:#fff;border-radius:6px;font-size:11px;display:flex;align-items:center;justify-content:center;cursor:grab;user-select:none}
+#out{width:calc(100% - 24px);margin:0 12px 16px;height:120px;border-radius:10px}
+</style></head><body>
+<header><b>사무실 · 책 진열 배치</b>
+<button id="add">책장 추가</button><button id="save">배치 저장</button>
+<button id="exp">JSON 내보내기</button><a href="./" style="color:#ffb066">쉼터로</a></header>
+<div id="room"></div>
+<textarea id="out" readonly></textarea>
+<script>
+var room=document.getElementById('room'),out=document.getElementById('out'),n=0;
+var saved=JSON.parse(localStorage.getItem('office-layout')||'null');
+function addShelf(x,y,label){
+  var el=document.createElement('div');el.className='shelf';el.textContent=label||('책장 '+(++n));
+  el.style.left=x+'px';el.style.top=y+'px';room.appendChild(el);
+  el.onpointerdown=function(e){el.setPointerCapture(e.pointerId);
+    var dx=e.clientX-el.offsetLeft,dy=e.clientY-el.offsetTop;
+    el.onpointermove=function(ev){el.style.left=Math.max(0,Math.min(room.clientWidth-64,ev.clientX-dx))+'px';
+      el.style.top=Math.max(0,Math.min(room.clientHeight-30,ev.clientY-dy))+'px';};
+    el.onpointerup=function(){el.onpointermove=null;show();};};
+  el.ondblclick=function(){var t=prompt('책장 이름',el.textContent);if(t)el.textContent=t;show();};
+}
+function layout(){return Array.from(room.children).map(function(el){
+  return {label:el.textContent,x:+(el.offsetLeft/room.clientWidth).toFixed(3),y:+(el.offsetTop/room.clientHeight).toFixed(3)};});}
+function show(){out.value=JSON.stringify({room:'11x8',shelves:layout()},null,2);}
+if(saved&&saved.shelves){saved.shelves.forEach(function(s){addShelf(s.x*600,s.y*400,s.label);});}
+else{for(var i=0;i<6;i++)addShelf(20+i*76,16,'서가 '+(i+1));
+  for(var j=0;j<3;j++){addShelf(16,90+j*76,'서쪽 '+(j+1));addShelf(520,90+j*76,'동쪽 '+(j+1));}}
+show();
+document.getElementById('add').onclick=function(){addShelf(40,40);show();};
+document.getElementById('save').onclick=function(){localStorage.setItem('office-layout',JSON.stringify({shelves:layout()}));show();alert('저장했어요');};
+document.getElementById('exp').onclick=function(){show();out.select();document.execCommand('copy');alert('JSON 복사했어요');};
+</script></body></html>
