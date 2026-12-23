@@ -2228,8 +2228,17 @@ function catList(cat){
   return rankedBooks.filter(function(b){return b.catGroup===cat;})
     .sort(function(a,b){return a.catRank-b.catRank;});
 }
-var ZONES=CAT_STANDS.map(function(def){
+var ZONES=CAT_STANDS.map(function(def,zi){
   var list=catList(def.cat);
+  if(!list.length){
+    /* 공개본(우리 책만)에서는 카테고리 서가를 우리 책으로 채운다.
+       빈 풀을 넘기면 서가 채우기에서 멈추므로 반드시 비어 있지 않게 한다. */
+    var start=(zi*24)%PUB_BOOKS.length;
+    list=PUB_BOOKS.slice(start,start+24);
+    if(list.length<24)list=list.concat(PUB_BOOKS.slice(0,24-list.length));
+    return {name:def.cat+" 서가",range:"봄봄스쿨·a9press 우리 책 · 복수 권수",
+      uniqueList:[],dupList:list,stands:[def]};
+  }
   return {name:def.cat+" 서가",range:"카테고리 순위 1–"+list.length+"위 · 복수 권수",
     uniqueList:list,dupList:list.slice(0,Math.min(24,list.length)),stands:[def]};
 });
@@ -3873,7 +3882,7 @@ function crate(x,z,rotY){
   box(0.76,0.05,0.54,M.woodDark,0,0.42,0,g);
   var crateStart=61+Math.floor(rnd()*300);
   for(var i=0;i<6;i++){
-    var cb=bookByRank[((crateStart-1+i)%400)+1],cd=bookDimsM(cb);
+    var cb=bookByRank[((crateStart-1+i)%400)+1]||PUB_BOOKS[(crateStart+i)%PUB_BOOKS.length],cd=bookDimsM(cb);
     var cbody=new THREE.Mesh(unitGeo,mat(new THREE.Color(cb.c).getHex(),0.82));
     cbody.scale.set(cd.d,cd.h,cd.w);
     var cz=(rnd()-0.5)*0.05; /* 본체와 책등 평면이 같은 z를 써야 책등이 본체에 붙는다 */
