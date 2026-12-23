@@ -20,7 +20,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/721-cover.jpg",
+    "cover": "assets/books/721-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -54,7 +54,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/704-cover.jpg",
+    "cover": "assets/books/704-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -194,7 +194,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/677-cover.jpg",
+    "cover": "assets/books/677-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -333,7 +333,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/673-cover.jpg",
+    "cover": "assets/books/673-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -402,7 +402,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/671-cover.jpg",
+    "cover": "assets/books/671-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -436,7 +436,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/670-cover.jpg",
+    "cover": "assets/books/670-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -470,7 +470,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/669-cover.jpg",
+    "cover": "assets/books/669-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -504,7 +504,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/668-cover.jpg",
+    "cover": "assets/books/668-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -538,7 +538,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/667-cover.jpg",
+    "cover": "assets/books/667-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -607,7 +607,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/665-cover.jpg",
+    "cover": "assets/books/665-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -747,9 +747,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/705-cover.jpg",
-    "spine": "/assets/books/705-spine.jpg",
-    "back": "/assets/books/705-back.jpg",
+    "cover": "assets/books/705-cover.jpg",
+    "spine": "assets/books/705-spine.jpg",
+    "back": "assets/books/705-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -886,7 +886,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/658-cover.jpg",
+    "cover": "assets/books/658-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -955,9 +955,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/655-cover.jpg",
-    "spine": "/assets/books/655-spine.jpg",
-    "back": "/assets/books/655-back.jpg",
+    "cover": "assets/books/655-cover.jpg",
+    "spine": "assets/books/655-spine.jpg",
+    "back": "assets/books/655-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -987,7 +987,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/652-cover.jpg",
+    "cover": "assets/books/652-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -1021,7 +1021,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/651-cover.jpg",
+    "cover": "assets/books/651-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -1055,7 +1055,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/650-cover.jpg",
+    "cover": "assets/books/650-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -1089,9 +1089,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/645-cover.jpg",
-    "spine": "/assets/books/645-spine.jpg",
-    "back": "/assets/books/645-back.jpg",
+    "cover": "assets/books/645-cover.jpg",
+    "spine": "assets/books/645-spine.jpg",
+    "back": "assets/books/645-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -1157,7 +1157,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/642-cover.jpg",
+    "cover": "assets/books/642-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -1332,7 +1332,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/572-cover.jpg",
+    "cover": "assets/books/572-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -1366,9 +1366,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/724-cover.jpg",
-    "spine": "/assets/books/724-spine.jpg",
-    "back": "/assets/books/724-back.jpg",
+    "cover": "assets/books/724-cover.jpg",
+    "spine": "assets/books/724-spine.jpg",
+    "back": "assets/books/724-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -1433,7 +1433,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/559-cover.jpg",
+    "cover": "assets/books/559-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -1610,7 +1610,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/594-cover.jpg",
+    "cover": "assets/books/594-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -1644,7 +1644,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/593-cover.jpg",
+    "cover": "assets/books/593-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -1678,7 +1678,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/589-cover.jpg",
+    "cover": "assets/books/589-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -1712,7 +1712,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/588-cover.jpg",
+    "cover": "assets/books/588-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -1746,7 +1746,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/587-cover.jpg",
+    "cover": "assets/books/587-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -1780,7 +1780,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/586-cover.jpg",
+    "cover": "assets/books/586-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -1814,7 +1814,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/585-cover.jpg",
+    "cover": "assets/books/585-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -1848,7 +1848,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/735-cover.jpg",
+    "cover": "assets/books/735-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -1882,7 +1882,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/734-cover.jpg",
+    "cover": "assets/books/734-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -1916,7 +1916,7 @@
     "measured": false
    },
    "images": {
-    "cover": "/assets/books/489-cover.jpg",
+    "cover": "assets/books/489-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -1951,7 +1951,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/582-cover.jpg",
+    "cover": "assets/books/582-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -1985,7 +1985,7 @@
     "measured": false
    },
    "images": {
-    "cover": "/assets/books/488-cover.jpg",
+    "cover": "assets/books/488-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -2020,7 +2020,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/570-cover.jpg",
+    "cover": "assets/books/570-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -2054,7 +2054,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/569-cover.jpg",
+    "cover": "assets/books/569-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -2088,7 +2088,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/565-cover.jpg",
+    "cover": "assets/books/565-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -2122,7 +2122,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/564-cover.jpg",
+    "cover": "assets/books/564-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -2156,7 +2156,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/563-cover.jpg",
+    "cover": "assets/books/563-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -2261,9 +2261,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/566-cover.jpg",
-    "spine": "/assets/books/566-spine.jpg",
-    "back": "/assets/books/566-back.jpg",
+    "cover": "assets/books/566-cover.jpg",
+    "spine": "assets/books/566-spine.jpg",
+    "back": "assets/books/566-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -2400,9 +2400,9 @@
     "measured": false
    },
    "images": {
-    "cover": "/assets/books/574-cover.jpg",
-    "spine": "/assets/books/574-spine.jpg",
-    "back": "/assets/books/574-back.jpg",
+    "cover": "assets/books/574-cover.jpg",
+    "spine": "assets/books/574-spine.jpg",
+    "back": "assets/books/574-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -2469,9 +2469,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/580-cover.jpg",
-    "spine": "/assets/books/580-spine.jpg",
-    "back": "/assets/books/580-back.jpg",
+    "cover": "assets/books/580-cover.jpg",
+    "spine": "assets/books/580-spine.jpg",
+    "back": "assets/books/580-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -2501,7 +2501,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/571-cover.jpg",
+    "cover": "assets/books/571-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -2535,7 +2535,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/731-cover.jpg",
+    "cover": "assets/books/731-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -2605,7 +2605,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/568-cover.jpg",
+    "cover": "assets/books/568-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -2675,7 +2675,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/728-cover.jpg",
+    "cover": "assets/books/728-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -2744,7 +2744,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/557-cover.jpg",
+    "cover": "assets/books/557-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -2778,7 +2778,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/556-cover.jpg",
+    "cover": "assets/books/556-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -2847,7 +2847,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/554-cover.jpg",
+    "cover": "assets/books/554-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -2881,9 +2881,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/553-cover.jpg",
-    "spine": "/assets/books/553-spine.jpg",
-    "back": "/assets/books/553-back.jpg",
+    "cover": "assets/books/553-cover.jpg",
+    "spine": "assets/books/553-spine.jpg",
+    "back": "assets/books/553-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -2913,7 +2913,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/552-cover.jpg",
+    "cover": "assets/books/552-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -2947,7 +2947,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/551-cover.jpg",
+    "cover": "assets/books/551-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -2981,7 +2981,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/550-cover.jpg",
+    "cover": "assets/books/550-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -3015,7 +3015,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/549-cover.jpg",
+    "cover": "assets/books/549-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -3049,7 +3049,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/548-cover.jpg",
+    "cover": "assets/books/548-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -3119,7 +3119,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/547-cover.jpg",
+    "cover": "assets/books/547-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -3368,9 +3368,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/539-cover.jpg",
+    "cover": "assets/books/539-cover.jpg",
     "spine": null,
-    "back": "/assets/books/539-back.jpg",
+    "back": "assets/books/539-back.jpg",
     "spineSource": "generated"
    },
    "yes24": {
@@ -3400,9 +3400,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/538-cover.jpg",
+    "cover": "assets/books/538-cover.jpg",
     "spine": null,
-    "back": "/assets/books/538-back.jpg",
+    "back": "assets/books/538-back.jpg",
     "spineSource": "generated"
    },
    "yes24": {
@@ -3467,9 +3467,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/536-cover.jpg",
+    "cover": "assets/books/536-cover.jpg",
     "spine": null,
-    "back": "/assets/books/536-back.jpg",
+    "back": "assets/books/536-back.jpg",
     "spineSource": "generated"
    },
    "yes24": {
@@ -3499,7 +3499,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/535-cover.jpg",
+    "cover": "assets/books/535-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -3533,9 +3533,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/534-cover.jpg",
+    "cover": "assets/books/534-cover.jpg",
     "spine": null,
-    "back": "/assets/books/534-back.jpg",
+    "back": "assets/books/534-back.jpg",
     "spineSource": "generated"
    },
    "yes24": {
@@ -3565,7 +3565,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/525-cover.jpg",
+    "cover": "assets/books/525-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -3634,7 +3634,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/532-cover.jpg",
+    "cover": "assets/books/532-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -3668,7 +3668,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/531-cover.jpg",
+    "cover": "assets/books/531-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -3702,7 +3702,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/530-cover.jpg",
+    "cover": "assets/books/530-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -3771,7 +3771,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/528-cover.jpg",
+    "cover": "assets/books/528-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -3805,7 +3805,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/527-cover.jpg",
+    "cover": "assets/books/527-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -3839,7 +3839,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/526-cover.jpg",
+    "cover": "assets/books/526-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -4015,7 +4015,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/520-cover.jpg",
+    "cover": "assets/books/520-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -4049,7 +4049,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/519-cover.jpg",
+    "cover": "assets/books/519-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -4083,7 +4083,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/518-cover.jpg",
+    "cover": "assets/books/518-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -4117,7 +4117,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/517-cover.jpg",
+    "cover": "assets/books/517-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -4151,7 +4151,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/516-cover.jpg",
+    "cover": "assets/books/516-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -4185,7 +4185,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/515-cover.jpg",
+    "cover": "assets/books/515-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -4254,7 +4254,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/513-cover.jpg",
+    "cover": "assets/books/513-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -4288,7 +4288,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/512-cover.jpg",
+    "cover": "assets/books/512-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -4322,9 +4322,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/511-cover.jpg",
-    "spine": "/assets/books/511-spine.jpg",
-    "back": "/assets/books/511-back.jpg",
+    "cover": "assets/books/511-cover.jpg",
+    "spine": "assets/books/511-spine.jpg",
+    "back": "assets/books/511-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -4354,9 +4354,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/510-cover.jpg",
-    "spine": "/assets/books/510-spine.jpg",
-    "back": "/assets/books/510-back.jpg",
+    "cover": "assets/books/510-cover.jpg",
+    "spine": "assets/books/510-spine.jpg",
+    "back": "assets/books/510-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -4386,7 +4386,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/509-cover.jpg",
+    "cover": "assets/books/509-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -4420,7 +4420,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/508-cover.jpg",
+    "cover": "assets/books/508-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -4454,9 +4454,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/507-cover.jpg",
-    "spine": "/assets/books/507-spine.jpg",
-    "back": "/assets/books/507-back.jpg",
+    "cover": "assets/books/507-cover.jpg",
+    "spine": "assets/books/507-spine.jpg",
+    "back": "assets/books/507-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -4486,9 +4486,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/506-cover.jpg",
-    "spine": "/assets/books/506-spine.jpg",
-    "back": "/assets/books/506-back.jpg",
+    "cover": "assets/books/506-cover.jpg",
+    "spine": "assets/books/506-spine.jpg",
+    "back": "assets/books/506-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -4518,9 +4518,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/505-cover.jpg",
-    "spine": "/assets/books/505-spine.jpg",
-    "back": "/assets/books/505-back.jpg",
+    "cover": "assets/books/505-cover.jpg",
+    "spine": "assets/books/505-spine.jpg",
+    "back": "assets/books/505-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -4550,9 +4550,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/504-cover.jpg",
-    "spine": "/assets/books/504-spine.jpg",
-    "back": "/assets/books/504-back.jpg",
+    "cover": "assets/books/504-cover.jpg",
+    "spine": "assets/books/504-spine.jpg",
+    "back": "assets/books/504-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -4582,9 +4582,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/503-cover.jpg",
-    "spine": "/assets/books/503-spine.jpg",
-    "back": "/assets/books/503-back.jpg",
+    "cover": "assets/books/503-cover.jpg",
+    "spine": "assets/books/503-spine.jpg",
+    "back": "assets/books/503-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -4614,7 +4614,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/727-cover.jpg",
+    "cover": "assets/books/727-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -4648,7 +4648,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/502-cover.jpg",
+    "cover": "assets/books/502-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -4717,7 +4717,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/497-cover.jpg",
+    "cover": "assets/books/497-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -4751,9 +4751,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/742-cover.jpg",
-    "spine": "/assets/books/742-spine.jpg",
-    "back": "/assets/books/742-back.jpg",
+    "cover": "assets/books/742-cover.jpg",
+    "spine": "assets/books/742-spine.jpg",
+    "back": "assets/books/742-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -4783,7 +4783,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/725-cover.jpg",
+    "cover": "assets/books/725-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -4817,7 +4817,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/500-cover.jpg",
+    "cover": "assets/books/500-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -4851,7 +4851,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/499-cover.jpg",
+    "cover": "assets/books/499-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -4885,9 +4885,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/498-cover.jpg",
+    "cover": "assets/books/498-cover.jpg",
     "spine": null,
-    "back": "/assets/books/498-back.jpg",
+    "back": "assets/books/498-back.jpg",
     "spineSource": "generated"
    },
    "yes24": {
@@ -4917,7 +4917,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/496-cover.jpg",
+    "cover": "assets/books/496-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -4986,7 +4986,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/493-cover.jpg",
+    "cover": "assets/books/493-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -5091,9 +5091,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/491-cover.jpg",
-    "spine": "/assets/books/491-spine.jpg",
-    "back": "/assets/books/491-back.jpg",
+    "cover": "assets/books/491-cover.jpg",
+    "spine": "assets/books/491-spine.jpg",
+    "back": "assets/books/491-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -5123,7 +5123,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/743-cover.jpg",
+    "cover": "assets/books/743-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -5192,9 +5192,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/486-cover.jpg",
-    "spine": "/assets/books/486-spine.jpg",
-    "back": "/assets/books/486-back.jpg",
+    "cover": "assets/books/486-cover.jpg",
+    "spine": "assets/books/486-spine.jpg",
+    "back": "assets/books/486-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -5224,7 +5224,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/483-cover.jpg",
+    "cover": "assets/books/483-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -5258,9 +5258,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/482-cover.jpg",
-    "spine": "/assets/books/482-spine.jpg",
-    "back": "/assets/books/482-back.jpg",
+    "cover": "assets/books/482-cover.jpg",
+    "spine": "assets/books/482-spine.jpg",
+    "back": "assets/books/482-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -5360,9 +5360,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/475-cover.jpg",
-    "spine": "/assets/books/475-spine.jpg",
-    "back": "/assets/books/475-back.jpg",
+    "cover": "assets/books/475-cover.jpg",
+    "spine": "assets/books/475-spine.jpg",
+    "back": "assets/books/475-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -5392,9 +5392,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/474-cover.jpg",
-    "spine": "/assets/books/474-spine.jpg",
-    "back": "/assets/books/474-back.jpg",
+    "cover": "assets/books/474-cover.jpg",
+    "spine": "assets/books/474-spine.jpg",
+    "back": "assets/books/474-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -5424,9 +5424,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/473-cover.jpg",
+    "cover": "assets/books/473-cover.jpg",
     "spine": null,
-    "back": "/assets/books/473-back.jpg",
+    "back": "assets/books/473-back.jpg",
     "spineSource": "generated"
    },
    "yes24": {
@@ -5456,7 +5456,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/470-cover.jpg",
+    "cover": "assets/books/470-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -5490,9 +5490,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/472-cover.jpg",
-    "spine": "/assets/books/472-spine.jpg",
-    "back": "/assets/books/472-back.jpg",
+    "cover": "assets/books/472-cover.jpg",
+    "spine": "assets/books/472-spine.jpg",
+    "back": "assets/books/472-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -5522,9 +5522,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/471-cover.jpg",
-    "spine": "/assets/books/471-spine.jpg",
-    "back": "/assets/books/471-back.jpg",
+    "cover": "assets/books/471-cover.jpg",
+    "spine": "assets/books/471-spine.jpg",
+    "back": "assets/books/471-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -5589,9 +5589,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/467-cover.jpg",
-    "spine": "/assets/books/467-spine.jpg",
-    "back": "/assets/books/467-back.jpg",
+    "cover": "assets/books/467-cover.jpg",
+    "spine": "assets/books/467-spine.jpg",
+    "back": "assets/books/467-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -5657,7 +5657,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/462-cover.jpg",
+    "cover": "assets/books/462-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -5726,9 +5726,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/461-cover.jpg",
-    "spine": "/assets/books/461-spine.jpg",
-    "back": "/assets/books/461-back.jpg",
+    "cover": "assets/books/461-cover.jpg",
+    "spine": "assets/books/461-spine.jpg",
+    "back": "assets/books/461-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -5758,9 +5758,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/460-cover.jpg",
-    "spine": "/assets/books/460-spine.jpg",
-    "back": "/assets/books/460-back.jpg",
+    "cover": "assets/books/460-cover.jpg",
+    "spine": "assets/books/460-spine.jpg",
+    "back": "assets/books/460-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -5790,9 +5790,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/458-cover.jpg",
-    "spine": "/assets/books/458-spine.jpg",
-    "back": "/assets/books/458-back.jpg",
+    "cover": "assets/books/458-cover.jpg",
+    "spine": "assets/books/458-spine.jpg",
+    "back": "assets/books/458-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -5822,9 +5822,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/457-cover.jpg",
-    "spine": "/assets/books/457-spine.jpg",
-    "back": "/assets/books/457-back.jpg",
+    "cover": "assets/books/457-cover.jpg",
+    "spine": "assets/books/457-spine.jpg",
+    "back": "assets/books/457-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -5854,9 +5854,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/456-cover.jpg",
-    "spine": "/assets/books/456-spine.jpg",
-    "back": "/assets/books/456-back.jpg",
+    "cover": "assets/books/456-cover.jpg",
+    "spine": "assets/books/456-spine.jpg",
+    "back": "assets/books/456-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -5886,7 +5886,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/455-cover.jpg",
+    "cover": "assets/books/455-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -5920,9 +5920,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/454-cover.jpg",
-    "spine": "/assets/books/454-spine.jpg",
-    "back": "/assets/books/454-back.jpg",
+    "cover": "assets/books/454-cover.jpg",
+    "spine": "assets/books/454-spine.jpg",
+    "back": "assets/books/454-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -5952,9 +5952,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/453-cover.jpg",
-    "spine": "/assets/books/453-spine.jpg",
-    "back": "/assets/books/453-back.jpg",
+    "cover": "assets/books/453-cover.jpg",
+    "spine": "assets/books/453-spine.jpg",
+    "back": "assets/books/453-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -5984,9 +5984,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/452-cover.jpg",
-    "spine": "/assets/books/452-spine.jpg",
-    "back": "/assets/books/452-back.jpg",
+    "cover": "assets/books/452-cover.jpg",
+    "spine": "assets/books/452-spine.jpg",
+    "back": "assets/books/452-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -6016,9 +6016,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/451-cover.jpg",
-    "spine": "/assets/books/451-spine.jpg",
-    "back": "/assets/books/451-back.jpg",
+    "cover": "assets/books/451-cover.jpg",
+    "spine": "assets/books/451-spine.jpg",
+    "back": "assets/books/451-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -6048,9 +6048,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/450-cover.jpg",
-    "spine": "/assets/books/450-spine.jpg",
-    "back": "/assets/books/450-back.jpg",
+    "cover": "assets/books/450-cover.jpg",
+    "spine": "assets/books/450-spine.jpg",
+    "back": "assets/books/450-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -6151,9 +6151,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/438-cover.jpg",
-    "spine": "/assets/books/438-spine.jpg",
-    "back": "/assets/books/438-back.jpg",
+    "cover": "assets/books/438-cover.jpg",
+    "spine": "assets/books/438-spine.jpg",
+    "back": "assets/books/438-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -6183,9 +6183,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/439-cover.jpg",
-    "spine": "/assets/books/439-spine.jpg",
-    "back": "/assets/books/439-back.jpg",
+    "cover": "assets/books/439-cover.jpg",
+    "spine": "assets/books/439-spine.jpg",
+    "back": "assets/books/439-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -6215,7 +6215,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/437-cover.jpg",
+    "cover": "assets/books/437-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -6249,7 +6249,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/436-cover.jpg",
+    "cover": "assets/books/436-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -6283,7 +6283,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/435-cover.jpg",
+    "cover": "assets/books/435-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -6317,9 +6317,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/434-cover.jpg",
-    "spine": "/assets/books/434-spine.jpg",
-    "back": "/assets/books/434-back.jpg",
+    "cover": "assets/books/434-cover.jpg",
+    "spine": "assets/books/434-spine.jpg",
+    "back": "assets/books/434-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -6349,9 +6349,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/433-cover.jpg",
-    "spine": "/assets/books/433-spine.jpg",
-    "back": "/assets/books/433-back.jpg",
+    "cover": "assets/books/433-cover.jpg",
+    "spine": "assets/books/433-spine.jpg",
+    "back": "assets/books/433-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -6381,9 +6381,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/432-cover.jpg",
-    "spine": "/assets/books/432-spine.jpg",
-    "back": "/assets/books/432-back.jpg",
+    "cover": "assets/books/432-cover.jpg",
+    "spine": "assets/books/432-spine.jpg",
+    "back": "assets/books/432-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -6413,9 +6413,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/431-cover.jpg",
-    "spine": "/assets/books/431-spine.jpg",
-    "back": "/assets/books/431-back.jpg",
+    "cover": "assets/books/431-cover.jpg",
+    "spine": "assets/books/431-spine.jpg",
+    "back": "assets/books/431-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -6445,9 +6445,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/429-cover.jpg",
-    "spine": "/assets/books/429-spine.jpg",
-    "back": "/assets/books/429-back.jpg",
+    "cover": "assets/books/429-cover.jpg",
+    "spine": "assets/books/429-spine.jpg",
+    "back": "assets/books/429-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -6477,9 +6477,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/430-cover.jpg",
-    "spine": "/assets/books/430-spine.jpg",
-    "back": "/assets/books/430-back.jpg",
+    "cover": "assets/books/430-cover.jpg",
+    "spine": "assets/books/430-spine.jpg",
+    "back": "assets/books/430-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -6509,9 +6509,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/428-cover.jpg",
-    "spine": "/assets/books/428-spine.jpg",
-    "back": "/assets/books/428-back.jpg",
+    "cover": "assets/books/428-cover.jpg",
+    "spine": "assets/books/428-spine.jpg",
+    "back": "assets/books/428-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -6541,7 +6541,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/427-cover.jpg",
+    "cover": "assets/books/427-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -6575,9 +6575,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/426-cover.jpg",
-    "spine": "/assets/books/426-spine.jpg",
-    "back": "/assets/books/426-back.jpg",
+    "cover": "assets/books/426-cover.jpg",
+    "spine": "assets/books/426-spine.jpg",
+    "back": "assets/books/426-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -6607,9 +6607,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/425-cover.jpg",
-    "spine": "/assets/books/425-spine.jpg",
-    "back": "/assets/books/425-back.jpg",
+    "cover": "assets/books/425-cover.jpg",
+    "spine": "assets/books/425-spine.jpg",
+    "back": "assets/books/425-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -6639,7 +6639,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/424-cover.jpg",
+    "cover": "assets/books/424-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -6673,7 +6673,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/422-cover.jpg",
+    "cover": "assets/books/422-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -6707,9 +6707,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/403-cover.jpg",
-    "spine": "/assets/books/403-spine.jpg",
-    "back": "/assets/books/403-back.jpg",
+    "cover": "assets/books/403-cover.jpg",
+    "spine": "assets/books/403-spine.jpg",
+    "back": "assets/books/403-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -6739,9 +6739,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/402-cover.jpg",
-    "spine": "/assets/books/402-spine.jpg",
-    "back": "/assets/books/402-back.jpg",
+    "cover": "assets/books/402-cover.jpg",
+    "spine": "assets/books/402-spine.jpg",
+    "back": "assets/books/402-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -6771,7 +6771,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/682-cover.jpg",
+    "cover": "assets/books/682-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -6805,7 +6805,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/683-cover.jpg",
+    "cover": "assets/books/683-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -6839,7 +6839,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/681-cover.jpg",
+    "cover": "assets/books/681-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -6908,7 +6908,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/679-cover.jpg",
+    "cover": "assets/books/679-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -6942,7 +6942,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/678-cover.jpg",
+    "cover": "assets/books/678-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -6976,7 +6976,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/659-cover.jpg",
+    "cover": "assets/books/659-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -7010,7 +7010,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/657-cover.jpg",
+    "cover": "assets/books/657-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -7044,7 +7044,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/654-cover.jpg",
+    "cover": "assets/books/654-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -7114,7 +7114,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/649-cover.jpg",
+    "cover": "assets/books/649-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -7148,7 +7148,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/648-cover.jpg",
+    "cover": "assets/books/648-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -7182,9 +7182,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/647-cover.jpg",
-    "spine": "/assets/books/647-spine.jpg",
-    "back": "/assets/books/647-back.jpg",
+    "cover": "assets/books/647-cover.jpg",
+    "spine": "assets/books/647-spine.jpg",
+    "back": "assets/books/647-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -7214,7 +7214,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/646-cover.jpg",
+    "cover": "assets/books/646-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -7248,7 +7248,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/643-cover.jpg",
+    "cover": "assets/books/643-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -7282,7 +7282,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/641-cover.jpg",
+    "cover": "assets/books/641-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -7316,7 +7316,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/638-cover.jpg",
+    "cover": "assets/books/638-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -7350,7 +7350,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/635-cover.jpg",
+    "cover": "assets/books/635-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -7384,7 +7384,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/634-cover.jpg",
+    "cover": "assets/books/634-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -7418,9 +7418,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/631-cover.jpg",
-    "spine": "/assets/books/631-spine.jpg",
-    "back": "/assets/books/631-back.jpg",
+    "cover": "assets/books/631-cover.jpg",
+    "spine": "assets/books/631-spine.jpg",
+    "back": "assets/books/631-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -7450,7 +7450,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/630-cover.jpg",
+    "cover": "assets/books/630-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -7484,7 +7484,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/629-cover.jpg",
+    "cover": "assets/books/629-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -7518,7 +7518,7 @@
     "measured": false
    },
    "images": {
-    "cover": "/assets/books/628-cover.jpg",
+    "cover": "assets/books/628-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -7553,7 +7553,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/627-cover.jpg",
+    "cover": "assets/books/627-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -7587,7 +7587,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/626-cover.jpg",
+    "cover": "assets/books/626-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -7621,7 +7621,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/625-cover.jpg",
+    "cover": "assets/books/625-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -7655,7 +7655,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/624-cover.jpg",
+    "cover": "assets/books/624-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -7689,7 +7689,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/623-cover.jpg",
+    "cover": "assets/books/623-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -7723,9 +7723,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/622-cover.jpg",
-    "spine": "/assets/books/622-spine.jpg",
-    "back": "/assets/books/622-back.jpg",
+    "cover": "assets/books/622-cover.jpg",
+    "spine": "assets/books/622-spine.jpg",
+    "back": "assets/books/622-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -7755,7 +7755,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/621-cover.jpg",
+    "cover": "assets/books/621-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -7789,7 +7789,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/620-cover.jpg",
+    "cover": "assets/books/620-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -7823,7 +7823,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/619-cover.jpg",
+    "cover": "assets/books/619-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -7857,9 +7857,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/618-cover.jpg",
-    "spine": "/assets/books/618-spine.jpg",
-    "back": "/assets/books/618-back.jpg",
+    "cover": "assets/books/618-cover.jpg",
+    "spine": "assets/books/618-spine.jpg",
+    "back": "assets/books/618-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -7889,7 +7889,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/615-cover.jpg",
+    "cover": "assets/books/615-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -7923,7 +7923,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/602-cover.jpg",
+    "cover": "assets/books/602-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -7957,7 +7957,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/613-cover.jpg",
+    "cover": "assets/books/613-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -7991,7 +7991,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/612-cover.jpg",
+    "cover": "assets/books/612-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -8025,7 +8025,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/611-cover.jpg",
+    "cover": "assets/books/611-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -8059,7 +8059,7 @@
     "measured": false
    },
    "images": {
-    "cover": "/assets/books/610-cover.jpg",
+    "cover": "assets/books/610-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -8094,7 +8094,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/609-cover.jpg",
+    "cover": "assets/books/609-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -8128,7 +8128,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/614-cover.jpg",
+    "cover": "assets/books/614-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -8162,7 +8162,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/636-cover.jpg",
+    "cover": "assets/books/636-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -8196,7 +8196,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/605-cover.jpg",
+    "cover": "assets/books/605-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -8230,7 +8230,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/607-cover.jpg",
+    "cover": "assets/books/607-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -8264,7 +8264,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/604-cover.jpg",
+    "cover": "assets/books/604-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -8298,9 +8298,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/603-cover.jpg",
-    "spine": "/assets/books/603-spine.jpg",
-    "back": "/assets/books/603-back.jpg",
+    "cover": "assets/books/603-cover.jpg",
+    "spine": "assets/books/603-spine.jpg",
+    "back": "assets/books/603-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -8330,7 +8330,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/601-cover.jpg",
+    "cover": "assets/books/601-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -8364,7 +8364,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/600-cover.jpg",
+    "cover": "assets/books/600-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -8398,7 +8398,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/599-cover.jpg",
+    "cover": "assets/books/599-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -8432,7 +8432,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/598-cover.jpg",
+    "cover": "assets/books/598-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -8466,7 +8466,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/637-cover.jpg",
+    "cover": "assets/books/637-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -8500,7 +8500,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/597-cover.jpg",
+    "cover": "assets/books/597-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -8534,7 +8534,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/592-cover.jpg",
+    "cover": "assets/books/592-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -8568,7 +8568,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/591-cover.jpg",
+    "cover": "assets/books/591-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -8602,9 +8602,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/741-cover.jpg",
-    "spine": "/assets/books/741-spine.jpg",
-    "back": "/assets/books/741-back.jpg",
+    "cover": "assets/books/741-cover.jpg",
+    "spine": "assets/books/741-spine.jpg",
+    "back": "assets/books/741-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -8634,7 +8634,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/740-cover.jpg",
+    "cover": "assets/books/740-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -8668,7 +8668,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/590-cover.jpg",
+    "cover": "assets/books/590-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -8702,7 +8702,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/739-cover.jpg",
+    "cover": "assets/books/739-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -8736,9 +8736,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/738-cover.jpg",
-    "spine": "/assets/books/738-spine.jpg",
-    "back": "/assets/books/738-back.jpg",
+    "cover": "assets/books/738-cover.jpg",
+    "spine": "assets/books/738-spine.jpg",
+    "back": "assets/books/738-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -8768,9 +8768,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/737-cover.jpg",
-    "spine": "/assets/books/737-spine.jpg",
-    "back": "/assets/books/737-back.jpg",
+    "cover": "assets/books/737-cover.jpg",
+    "spine": "assets/books/737-spine.jpg",
+    "back": "assets/books/737-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -8800,7 +8800,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/584-cover.jpg",
+    "cover": "assets/books/584-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -8834,9 +8834,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/583-cover.jpg",
-    "spine": "/assets/books/583-spine.jpg",
-    "back": "/assets/books/583-back.jpg",
+    "cover": "assets/books/583-cover.jpg",
+    "spine": "assets/books/583-spine.jpg",
+    "back": "assets/books/583-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -8866,9 +8866,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/732-cover.jpg",
-    "spine": "/assets/books/732-spine.jpg",
-    "back": "/assets/books/732-back.jpg",
+    "cover": "assets/books/732-cover.jpg",
+    "spine": "assets/books/732-spine.jpg",
+    "back": "assets/books/732-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -8898,7 +8898,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/579-cover.jpg",
+    "cover": "assets/books/579-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -8932,7 +8932,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/578-cover.jpg",
+    "cover": "assets/books/578-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -8966,7 +8966,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/581-cover.jpg",
+    "cover": "assets/books/581-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -9000,7 +9000,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/736-cover.jpg",
+    "cover": "assets/books/736-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -9034,7 +9034,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/577-cover.jpg",
+    "cover": "assets/books/577-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -9068,7 +9068,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/729-cover.jpg",
+    "cover": "assets/books/729-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -9102,7 +9102,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/560-cover.jpg",
+    "cover": "assets/books/560-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -9136,9 +9136,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/494-cover.jpg",
-    "spine": "/assets/books/494-spine.jpg",
-    "back": "/assets/books/494-back.jpg",
+    "cover": "assets/books/494-cover.jpg",
+    "spine": "assets/books/494-spine.jpg",
+    "back": "assets/books/494-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -9168,9 +9168,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/490-cover.jpg",
-    "spine": "/assets/books/490-spine.jpg",
-    "back": "/assets/books/490-back.jpg",
+    "cover": "assets/books/490-cover.jpg",
+    "spine": "assets/books/490-spine.jpg",
+    "back": "assets/books/490-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -9200,9 +9200,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/485-cover.jpg",
-    "spine": "/assets/books/485-spine.jpg",
-    "back": "/assets/books/485-back.jpg",
+    "cover": "assets/books/485-cover.jpg",
+    "spine": "assets/books/485-spine.jpg",
+    "back": "assets/books/485-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -9232,7 +9232,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/484-cover.jpg",
+    "cover": "assets/books/484-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -9266,7 +9266,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/479-cover.jpg",
+    "cover": "assets/books/479-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -9300,7 +9300,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/478-cover.jpg",
+    "cover": "assets/books/478-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -9334,7 +9334,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/463-cover.jpg",
+    "cover": "assets/books/463-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -9368,7 +9368,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/466-cover.jpg",
+    "cover": "assets/books/466-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -9402,7 +9402,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/465-cover.jpg",
+    "cover": "assets/books/465-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -9436,7 +9436,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/464-cover.jpg",
+    "cover": "assets/books/464-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -9470,9 +9470,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/477-cover.jpg",
-    "spine": "/assets/books/477-spine.jpg",
-    "back": "/assets/books/477-back.jpg",
+    "cover": "assets/books/477-cover.jpg",
+    "spine": "assets/books/477-spine.jpg",
+    "back": "assets/books/477-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -9502,9 +9502,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/468-cover.jpg",
-    "spine": "/assets/books/468-spine.jpg",
-    "back": "/assets/books/468-back.jpg",
+    "cover": "assets/books/468-cover.jpg",
+    "spine": "assets/books/468-spine.jpg",
+    "back": "assets/books/468-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -9534,9 +9534,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/447-cover.jpg",
-    "spine": "/assets/books/447-spine.jpg",
-    "back": "/assets/books/447-back.jpg",
+    "cover": "assets/books/447-cover.jpg",
+    "spine": "assets/books/447-spine.jpg",
+    "back": "assets/books/447-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -9566,7 +9566,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/446-cover.jpg",
+    "cover": "assets/books/446-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -9600,9 +9600,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/444-cover.jpg",
-    "spine": "/assets/books/444-spine.jpg",
-    "back": "/assets/books/444-back.jpg",
+    "cover": "assets/books/444-cover.jpg",
+    "spine": "assets/books/444-spine.jpg",
+    "back": "assets/books/444-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -9632,9 +9632,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/443-cover.jpg",
-    "spine": "/assets/books/443-spine.jpg",
-    "back": "/assets/books/443-back.jpg",
+    "cover": "assets/books/443-cover.jpg",
+    "spine": "assets/books/443-spine.jpg",
+    "back": "assets/books/443-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -9664,9 +9664,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/442-cover.jpg",
-    "spine": "/assets/books/442-spine.jpg",
-    "back": "/assets/books/442-back.jpg",
+    "cover": "assets/books/442-cover.jpg",
+    "spine": "assets/books/442-spine.jpg",
+    "back": "assets/books/442-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -9696,7 +9696,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/441-cover.jpg",
+    "cover": "assets/books/441-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -9730,7 +9730,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/423-cover.jpg",
+    "cover": "assets/books/423-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -9764,7 +9764,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/440-cover.jpg",
+    "cover": "assets/books/440-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -9798,7 +9798,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/421-cover.jpg",
+    "cover": "assets/books/421-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -9832,7 +9832,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/411-cover.jpg",
+    "cover": "assets/books/411-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -9866,7 +9866,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/416-cover.jpg",
+    "cover": "assets/books/416-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -9900,9 +9900,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/417-cover.jpg",
-    "spine": "/assets/books/417-spine.jpg",
-    "back": "/assets/books/417-back.jpg",
+    "cover": "assets/books/417-cover.jpg",
+    "spine": "assets/books/417-spine.jpg",
+    "back": "assets/books/417-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -9932,9 +9932,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/415-cover.jpg",
-    "spine": "/assets/books/415-spine.jpg",
-    "back": "/assets/books/415-back.jpg",
+    "cover": "assets/books/415-cover.jpg",
+    "spine": "assets/books/415-spine.jpg",
+    "back": "assets/books/415-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -9964,7 +9964,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/420-cover.jpg",
+    "cover": "assets/books/420-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -9998,7 +9998,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/419-cover.jpg",
+    "cover": "assets/books/419-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -10032,7 +10032,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/418-cover.jpg",
+    "cover": "assets/books/418-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -10066,7 +10066,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/413-cover.jpg",
+    "cover": "assets/books/413-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -10100,7 +10100,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/412-cover.jpg",
+    "cover": "assets/books/412-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -10134,7 +10134,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/414-cover.jpg",
+    "cover": "assets/books/414-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -10168,9 +10168,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/410-cover.jpg",
-    "spine": "/assets/books/410-spine.jpg",
-    "back": "/assets/books/410-back.jpg",
+    "cover": "assets/books/410-cover.jpg",
+    "spine": "assets/books/410-spine.jpg",
+    "back": "assets/books/410-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -10200,9 +10200,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/409-cover.jpg",
-    "spine": "/assets/books/409-spine.jpg",
-    "back": "/assets/books/409-back.jpg",
+    "cover": "assets/books/409-cover.jpg",
+    "spine": "assets/books/409-spine.jpg",
+    "back": "assets/books/409-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -10232,9 +10232,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/407-cover.jpg",
-    "spine": "/assets/books/407-spine.jpg",
-    "back": "/assets/books/407-back.jpg",
+    "cover": "assets/books/407-cover.jpg",
+    "spine": "assets/books/407-spine.jpg",
+    "back": "assets/books/407-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -10264,9 +10264,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/408-cover.jpg",
-    "spine": "/assets/books/408-spine.jpg",
-    "back": "/assets/books/408-back.jpg",
+    "cover": "assets/books/408-cover.jpg",
+    "spine": "assets/books/408-spine.jpg",
+    "back": "assets/books/408-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -10296,9 +10296,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/406-cover.jpg",
-    "spine": "/assets/books/406-spine.jpg",
-    "back": "/assets/books/406-back.jpg",
+    "cover": "assets/books/406-cover.jpg",
+    "spine": "assets/books/406-spine.jpg",
+    "back": "assets/books/406-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -10328,9 +10328,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/405-cover.jpg",
-    "spine": "/assets/books/405-spine.jpg",
-    "back": "/assets/books/405-back.jpg",
+    "cover": "assets/books/405-cover.jpg",
+    "spine": "assets/books/405-spine.jpg",
+    "back": "assets/books/405-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -10360,9 +10360,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/404-cover.jpg",
-    "spine": "/assets/books/404-spine.jpg",
-    "back": "/assets/books/404-back.jpg",
+    "cover": "assets/books/404-cover.jpg",
+    "spine": "assets/books/404-spine.jpg",
+    "back": "assets/books/404-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -10392,9 +10392,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/401-cover.jpg",
+    "cover": "assets/books/401-cover.jpg",
     "spine": null,
-    "back": "/assets/books/401-back.jpg",
+    "back": "assets/books/401-back.jpg",
     "spineSource": "generated"
    },
    "yes24": {
@@ -10427,7 +10427,7 @@
     "measured": false
    },
    "images": {
-    "cover": "/assets/books/448-cover.jpg",
+    "cover": "assets/books/448-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -10462,7 +10462,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/722-cover.jpg",
+    "cover": "assets/books/722-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -10496,7 +10496,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/720-cover.jpg",
+    "cover": "assets/books/720-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -10530,7 +10530,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/719-cover.jpg",
+    "cover": "assets/books/719-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -10564,7 +10564,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/718-cover.jpg",
+    "cover": "assets/books/718-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -10598,7 +10598,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/717-cover.jpg",
+    "cover": "assets/books/717-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -10632,7 +10632,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/716-cover.jpg",
+    "cover": "assets/books/716-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -10666,7 +10666,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/715-cover.jpg",
+    "cover": "assets/books/715-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -10700,7 +10700,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/714-cover.jpg",
+    "cover": "assets/books/714-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -10734,9 +10734,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/713-cover.jpg",
-    "spine": "/assets/books/713-spine.jpg",
-    "back": "/assets/books/713-back.jpg",
+    "cover": "assets/books/713-cover.jpg",
+    "spine": "assets/books/713-spine.jpg",
+    "back": "assets/books/713-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -10766,7 +10766,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/712-cover.jpg",
+    "cover": "assets/books/712-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -10800,7 +10800,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/711-cover.jpg",
+    "cover": "assets/books/711-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -10834,7 +10834,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/710-cover.jpg",
+    "cover": "assets/books/710-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -10868,7 +10868,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/616-cover.jpg",
+    "cover": "assets/books/616-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -10902,7 +10902,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/709-cover.jpg",
+    "cover": "assets/books/709-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -10936,7 +10936,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/708-cover.jpg",
+    "cover": "assets/books/708-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -10970,7 +10970,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/707-cover.jpg",
+    "cover": "assets/books/707-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -11004,7 +11004,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/700-cover.jpg",
+    "cover": "assets/books/700-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -11038,7 +11038,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/706-cover.jpg",
+    "cover": "assets/books/706-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -11072,7 +11072,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/703-cover.jpg",
+    "cover": "assets/books/703-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -11106,7 +11106,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/702-cover.jpg",
+    "cover": "assets/books/702-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -11140,7 +11140,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/699-cover.jpg",
+    "cover": "assets/books/699-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -11174,7 +11174,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/697-cover.jpg",
+    "cover": "assets/books/697-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -11208,7 +11208,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/698-cover.jpg",
+    "cover": "assets/books/698-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -11242,9 +11242,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/696-cover.jpg",
-    "spine": "/assets/books/696-spine.jpg",
-    "back": "/assets/books/696-back.jpg",
+    "cover": "assets/books/696-cover.jpg",
+    "spine": "assets/books/696-spine.jpg",
+    "back": "assets/books/696-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -11274,7 +11274,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/695-cover.jpg",
+    "cover": "assets/books/695-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -11308,9 +11308,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/691-cover.jpg",
-    "spine": "/assets/books/691-spine.jpg",
-    "back": "/assets/books/691-back.jpg",
+    "cover": "assets/books/691-cover.jpg",
+    "spine": "assets/books/691-spine.jpg",
+    "back": "assets/books/691-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -11340,7 +11340,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/694-cover.jpg",
+    "cover": "assets/books/694-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -11374,7 +11374,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/693-cover.jpg",
+    "cover": "assets/books/693-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -11408,7 +11408,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/692-cover.jpg",
+    "cover": "assets/books/692-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -11442,7 +11442,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/690-cover.jpg",
+    "cover": "assets/books/690-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -11476,7 +11476,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/689-cover.jpg",
+    "cover": "assets/books/689-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -11510,7 +11510,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/686-cover.jpg",
+    "cover": "assets/books/686-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
@@ -11544,9 +11544,9 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/684-cover.jpg",
-    "spine": "/assets/books/684-spine.jpg",
-    "back": "/assets/books/684-back.jpg",
+    "cover": "assets/books/684-cover.jpg",
+    "spine": "assets/books/684-spine.jpg",
+    "back": "assets/books/684-back.jpg",
     "spineSource": "real"
    },
    "yes24": {
@@ -11576,7 +11576,7 @@
     "measured": true
    },
    "images": {
-    "cover": "/assets/books/723-cover.jpg",
+    "cover": "assets/books/723-cover.jpg",
     "spine": null,
     "back": null,
     "spineSource": "generated"
