@@ -564,6 +564,15 @@
   }
   #bookImages,#bookFor,#alsoList,.alsoLabel,#editShelfBtn,#gotoBtn{display:none!important}
   #bookDesc{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  @media (orientation:portrait) and (max-width:640px){
+    #brand{top:8px;left:8px;padding:6px 10px}
+    #topBtns{top:8px;right:8px}
+    #spaceBar{top:56px}
+    #welcome{bottom:76px}
+    #nav{bottom:calc(8px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+    #bookPanel{bottom:calc(72px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));max-height:54dvh}
+    #joy{bottom:calc(76px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  }
 </style>
 </head>
 <body>
@@ -7051,7 +7060,7 @@ function resize(){
   renderer.setSize(w,h,false);
   canvas.style.width=w+'px';canvas.style.height=h+'px';
   camera.aspect=w/h;
-  camera.fov=w<h?74:62;
+  camera.fov=w<h?82:58; /* 세로 폰: 좁은 가로폭을 넓은 시야각으로 보완 */
   camera.updateProjectionMatrix();
 }
 window.addEventListener('resize',resize);
