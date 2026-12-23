@@ -1864,7 +1864,7 @@ function cyl(rt,rb,h,material,x,y,z,parent,seg){
 }
 
 /* ---------- 방 ---------- */
-var ROOM={w:11,d:8,h:2.9}; /* 아기자기한 작은 가게: 네 명 들어가면 꽉 차는 크기, 책 크기는 실측 유지 */
+var ROOM={w:13.5,d:9.5,h:3.1}; /* 아기자기한 작은 가게: 네 명 들어가면 꽉 차는 크기, 책 크기는 실측 유지 */
 var floor=new THREE.Mesh(new THREE.PlaneGeometry(ROOM.w,ROOM.d),
   new THREE.MeshStandardMaterial({map:floorTex,roughness:0.62}));
 floor.rotation.x=-Math.PI/2;floor.receiveShadow=true;scene.add(floor);
