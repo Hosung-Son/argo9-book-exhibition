@@ -90,6 +90,34 @@ cp -r argo9-book-exhibition/* /var/www/bookstore/
 자기 서버에서는 기존 `https://a1bbs.com/go/<isbn>` 링크를 쓰거나,
 같은 규칙으로 리다이렉트 핸들러를 직접 구현한다.
 
+### 구글·그록 VM에 설치
+
+Google Cloud VM이나 Grok VM 같은 리눅스 VM에도 그대로 설치된다.
+정적 파일이라 무거운 런타임이 필요 없다.
+
+```sh
+git clone https://github.com/Hosung-Son/argo9-book-exhibition.git
+cd argo9-book-exhibition
+sudo bash scripts/install-vm.sh 8000
+```
+
+설치 스크립트가 하는 일:
+
+- systemd 서비스 `argo9-book-exhibition`으로 등록해 재부팅 후에도 자동으로 뜬다
+- 포트 8000에서 서점을 서빙한다 (인자로 포트 변경 가능)
+
+설치 후 확인:
+
+```sh
+curl -I http://localhost:8000/
+sudo systemctl status argo9-book-exhibition
+```
+
+외부에서 접속이 안 되면 VM 방화벽에서 해당 포트를 열어야 한다.
+Google Cloud VM은 VPC 방화벽 규칙에서, 그 밖의 VM은 각 콘솔의
+보안 그룹·방화벽 설정에서 연다. 도메인과 HTTPS를 붙이려면
+앞단에 nginx나 Caddy를 두고 이 포트로 프록시한다.
+
 ## 내 책 추가하기
 
 1. 관리툴 또는 어드민에서 도서를 추가한다 (수집은 WASM 크롬 익스텐션 방향)
