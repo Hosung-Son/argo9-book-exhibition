@@ -6,7 +6,7 @@
 ## 구조
 
 - `index.html` — 기존 a1bbs bstore 클라이언트 재사용 (샘플 v0: 화면은 내장 데이터로 렌더링)
-- `data/books.json` — 고유 도서 743종 공개 데이터
+- `data/books.json` — 우리 책 343종 공개 데이터
 - `data/placements.json` — 카테고리/서가/단/진열 수량 배치
 - `data/assets.json` — 이미지 자산 목록과 해시
 - `data/manifest.json` — 게시본 버전·해시·시드 정책
