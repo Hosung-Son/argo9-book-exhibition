@@ -3009,48 +3009,7 @@ function registerAction(group,action){
     if(o.isMesh){o.userData.action=action;actionMeshes.push(o);}
   });
 }
-/* 1:1 상담실: 유리 파티션 + Muse 직원 */
-(function consultRoom(){
-  var glassM=new THREE.MeshPhysicalMaterial({color:0xbfe0da,roughness:0.12,
-    transparent:true,opacity:0.26,side:THREE.DoubleSide});
-  function partition(x,z,w,rotY){
-    var g=new THREE.Group();g.position.set(x,0,z);g.rotation.y=rotY;scene.add(g);
-    var pane=new THREE.Mesh(new THREE.PlaneGeometry(w,2.3),glassM);
-    pane.position.y=1.45;g.add(pane);
-    box(w,0.08,0.07,M.woodDark,0,2.64,0,g,false);
-    box(w,0.1,0.07,M.woodDark,0,0.32,0,g,false);
-    [-w/2+0.05,0,w/2-0.05].forEach(function(dx){
-      box(0.07,2.68,0.07,M.woodDark,dx,1.34,0,g,false);
-    });
-    var alongX=Math.abs(Math.cos(rotY))>0.5;
-    addCollider(x,z,alongX?w:0.16,alongX?0.16:w);
-    return g;
-  }
-  partition(7.0,2.9,3.8,0);           /* 북쪽 유리벽 */
-  partition(5.2,4.15,2.5,Math.PI/2);  /* 서쪽 유리벽 (북서쪽 입구 틈) */
-  var sign=new THREE.Mesh(new THREE.PlaneGeometry(2.0,0.46),
-    new THREE.MeshStandardMaterial({map:signTex("1:1 상담실"),roughness:0.8,side:THREE.DoubleSide}));
-  sign.position.set(7.0,2.72,2.9);scene.add(sign);
-  cyl(0.012,0.012,0.3,M.black,6.3,2.55,2.9,scene,6);
-  cyl(0.012,0.012,0.3,M.black,7.7,2.55,2.9,scene,6);
-  /* 상담 테이블 */
-  var tg=new THREE.Group();tg.position.set(7.1,0,4.15);scene.add(tg);
-  cyl(0.52,0.52,0.05,M.wood,0,0.74,0,tg,28);
-  cyl(0.04,0.04,0.72,M.black,0,0.37,0,tg,10);
-  cyl(0.3,0.34,0.04,M.black,0,0.02,0,tg,22);
-  mappedStack(tg,-0.18,0.77,0.08,2,41);
-  smallPlant(tg,0.24,0.77,-0.14,0.8);
-  addCollider(7.1,4.15,1.05,1.05);
-  /* Muse 직원 */
-  staffGroup=makePerson({shirt:0x33503f,pants:0x4a3b2c,apron:0xe8dcc2,
-    hair:0x2e2118,tag:"Muse 직원",seed:0});
-  staffGroup.position.set(8.15,0,3.7);
-  staffGroup.rotation.y=-2.35;
-  scene.add(staffGroup);
-  staffRig=staffGroup.userData.rig;
-  registerAction(staffGroup,'consult');
-  addCollider(8.15,3.7,0.6,0.6);
-})();
+/* 상담실 제거: 좁은 쉼터에는 두지 않는다 */
 /* 서점 결제 근무자(계산대·방명록) + 신간 입고 코너 */
 (function postCorner(){
   /* 결제 근무자: 계산대 뒤에 서서 결제 안내를 맡는다 (관절 리깅 유지) */
