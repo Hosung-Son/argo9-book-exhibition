@@ -1,0 +1,15 @@
+{
+ "schemaVersion": 1,
+ "exhibitionId": "bstore-house-public",
+ "publicRepo": true,
+ "seed": {
+  "policy": "house-books-required",
+  "source": "봄봄스쿨·a9press",
+  "count": 343
+ },
+ "books": {
+  "path": "/data/books.json",
+  "count": 343
+ },
+ "note": "공개 저장소본: 우리 책(봄봄스쿨·a9press)만 포함. 다른 책 데이터·이미지 제외."
+}

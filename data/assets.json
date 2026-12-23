@@ -1,0 +1,2225 @@
+{
+ "schemaVersion": 1,
+ "assets": [
+  {
+   "path": "/assets/books/721-cover.jpg",
+   "sha256": "6ef3792d7582532c3bae704d13a81d6309c9fbca29ce3216aeabe590f893a90d",
+   "bytes": 28961
+  },
+  {
+   "path": "/assets/books/704-cover.jpg",
+   "sha256": "21267615f6bcd2dddfd9d66689ebb3485486af17dc0b1f4819dc2f8938ff4ea1",
+   "bytes": 21193
+  },
+  {
+   "path": "/assets/books/677-cover.jpg",
+   "sha256": "2961a3dc3fcc6049b02dd2356ff1dc4c8419b4d49fa3690f36e8f9c0588d6692",
+   "bytes": 17594
+  },
+  {
+   "path": "/assets/books/673-cover.jpg",
+   "sha256": "f36c948c6155eadd486519020ef7a02a1ac48578ebe90adde1f49a1afdf6fbfe",
+   "bytes": 18632
+  },
+  {
+   "path": "/assets/books/671-cover.jpg",
+   "sha256": "d14871cf191f8aff6e58958f318cd59ccb546d10166fd5ce7c680f29e2f36c05",
+   "bytes": 18206
+  },
+  {
+   "path": "/assets/books/670-cover.jpg",
+   "sha256": "e32a582c33c664a37385983689de6f9e2f09a95401d44f8c255fae72a67afb1f",
+   "bytes": 18946
+  },
+  {
+   "path": "/assets/books/669-cover.jpg",
+   "sha256": "6c564cac37fe40a8e09bfcf06ee194a1495125d85ab92205a6768a0465a3eb4f",
+   "bytes": 18116
+  },
+  {
+   "path": "/assets/books/668-cover.jpg",
+   "sha256": "bdb3f11d16c8c4620dd621fda0b34a8461e57858c49430285bd391a5dd2ccbf0",
+   "bytes": 17862
+  },
+  {
+   "path": "/assets/books/667-cover.jpg",
+   "sha256": "ddc415b90a07f46d063f95dec8998cb2a5d8bdaf6a516d7c0444fda4fe27710a",
+   "bytes": 17026
+  },
+  {
+   "path": "/assets/books/665-cover.jpg",
+   "sha256": "6a403b5c54696b1282776d07cf13ca38b111188c32a4d44c73d7bc1f851a5227",
+   "bytes": 17928
+  },
+  {
+   "path": "/assets/books/705-cover.jpg",
+   "sha256": "45d6d44d467626ee9b025115c1cff8a1677795c90ef1d4c5b572bc96f35ec7c4",
+   "bytes": 45346
+  },
+  {
+   "path": "/assets/books/705-spine.jpg",
+   "sha256": "326acb7b1ee609bb056653ab68a57ba8ccd9c24e4124b1a2ff3ab3e549d98bcf",
+   "bytes": 6290
+  },
+  {
+   "path": "/assets/books/705-back.jpg",
+   "sha256": "616a464b091cfd80aa86a252bf0ff7baa1d528ec891e96a71533920a0dbbc98a",
+   "bytes": 30800
+  },
+  {
+   "path": "/assets/books/658-cover.jpg",
+   "sha256": "fdf462d52f549e3bc926d6a5de61a79ce9e355f11670b7cb7e7bad87d7ccd3c5",
+   "bytes": 33556
+  },
+  {
+   "path": "/assets/books/655-cover.jpg",
+   "sha256": "89c11927b19585819d79def6f0c051263d53773a1b96a37a12dea841e0611d30",
+   "bytes": 50337
+  },
+  {
+   "path": "/assets/books/655-spine.jpg",
+   "sha256": "4e91e4c54ea022dd2c5acdbbdae0a7f884ed9fe63495851cb9069dc27124c49f",
+   "bytes": 3451
+  },
+  {
+   "path": "/assets/books/655-back.jpg",
+   "sha256": "ddc1585973ce44260f26134607f97b74886aedb80dff71653a82b5bbacc274e7",
+   "bytes": 48274
+  },
+  {
+   "path": "/assets/books/652-cover.jpg",
+   "sha256": "ff811d0f725941c8d68c3ff532ac6e3a6c6302573ab38b0c140e93e27507bc56",
+   "bytes": 53004
+  },
+  {
+   "path": "/assets/books/651-cover.jpg",
+   "sha256": "053dd2a8306fec60652598b5005b84400c9f0a8bc42324d5167097dcceb5bee1",
+   "bytes": 51454
+  },
+  {
+   "path": "/assets/books/650-cover.jpg",
+   "sha256": "385c35b4203d2dc0ce53749a4d752fab8698eb4ff6f7e551fb7b7bb5cae4de37",
+   "bytes": 60392
+  },
+  {
+   "path": "/assets/books/645-cover.jpg",
+   "sha256": "80c1d425c2a688404e3ec7ef4cc9e98294d77e1caf2059f5daf462eeeab7b0f5",
+   "bytes": 35834
+  },
+  {
+   "path": "/assets/books/645-spine.jpg",
+   "sha256": "35cb1f0f34387e0cf0dbdc706613054e1ac2f46d0e0aa643f23385f00004d81c",
+   "bytes": 3728
+  },
+  {
+   "path": "/assets/books/645-back.jpg",
+   "sha256": "0582dec31ca46fa8cd587e74408f9f2f9cab2482458f001558e78de4a7516164",
+   "bytes": 24711
+  },
+  {
+   "path": "/assets/books/642-cover.jpg",
+   "sha256": "534fcb29676a341186fb1bf11a3b48713e08f85cef4b25fe92d247199890b0ac",
+   "bytes": 37624
+  },
+  {
+   "path": "/assets/books/572-cover.jpg",
+   "sha256": "f8c3e2d0aad2f8b148f5cad9c07e2401fc0ae068e23666245fb643eeef486b46",
+   "bytes": 17370
+  },
+  {
+   "path": "/assets/books/724-cover.jpg",
+   "sha256": "bb26e5c4bfdf8c14050414d5eee551227e52c923c99594faa986ed2158eea5f1",
+   "bytes": 36154
+  },
+  {
+   "path": "/assets/books/724-spine.jpg",
+   "sha256": "7327dfb5fcd3128d764005be583e6416b3e52b78fce2fc4cfc40c6785ca26f65",
+   "bytes": 3841
+  },
+  {
+   "path": "/assets/books/724-back.jpg",
+   "sha256": "9c0855b0342c94c14a78cb694fcbd91bc449c52f2366e410f8c7905b84485490",
+   "bytes": 21683
+  },
+  {
+   "path": "/assets/books/559-cover.jpg",
+   "sha256": "dd4446fa4102f6b6dec60cb81b7ce052dc24c0b1996492ee5e8af2412e49b332",
+   "bytes": 26169
+  },
+  {
+   "path": "/assets/books/594-cover.jpg",
+   "sha256": "962b539ddba9721b0accdea5cce65b6a5afc1e8889d833d8ac4930255668a90a",
+   "bytes": 33171
+  },
+  {
+   "path": "/assets/books/593-cover.jpg",
+   "sha256": "bfa8975dc83275b6b6dfd48e583a739b3d755ba4fd0bf0f513f86ea5381e03cc",
+   "bytes": 25849
+  },
+  {
+   "path": "/assets/books/589-cover.jpg",
+   "sha256": "4f2d92015fdaac56bb62dba1fe3ecada6b98cf499edfb3f27dae994ef1d8aca3",
+   "bytes": 33472
+  },
+  {
+   "path": "/assets/books/588-cover.jpg",
+   "sha256": "dd0bd8f02265180b8c171ced626a2023e1dcf02c56782dcbd36884cfe50b7234",
+   "bytes": 31348
+  },
+  {
+   "path": "/assets/books/587-cover.jpg",
+   "sha256": "85de43e36840b8a4bc549614f2ffad9f6336eaac50c69769f97598badf2fc949",
+   "bytes": 26590
+  },
+  {
+   "path": "/assets/books/586-cover.jpg",
+   "sha256": "16d1ed0ab39ea47a58c803730207f3efe28e8fcbe253ac36d91ee95317e19888",
+   "bytes": 23412
+  },
+  {
+   "path": "/assets/books/585-cover.jpg",
+   "sha256": "c394ef332129e386718697243636cd7e6dcebaabdb49d8e8734e6ebe6c5272a6",
+   "bytes": 32522
+  },
+  {
+   "path": "/assets/books/735-cover.jpg",
+   "sha256": "bf4e0bac5399786fb5cafb2e1e1064b2df1959520ea0061374b67a1521d5e9cd",
+   "bytes": 31209
+  },
+  {
+   "path": "/assets/books/734-cover.jpg",
+   "sha256": "30f4c8cc54c2bb4d98e27fc7821f67bc101e6d7707351e4fd75f2934f6ad6ad2",
+   "bytes": 27529
+  },
+  {
+   "path": "/assets/books/489-cover.jpg",
+   "sha256": "58e3aba85f7e791eb0799a8cd5915329654d1704ccf301415066a096258316ca",
+   "bytes": 21478
+  },
+  {
+   "path": "/assets/books/582-cover.jpg",
+   "sha256": "d66ba74a7ce8582868ea01a494823dffe872da2a636a03eb7772ed4ed4018f09",
+   "bytes": 22199
+  },
+  {
+   "path": "/assets/books/488-cover.jpg",
+   "sha256": "5fc8746bcafca239e2acba0c6e50088e3b02d6d118bf80d50d0bd448e3424f6e",
+   "bytes": 18430
+  },
+  {
+   "path": "/assets/books/570-cover.jpg",
+   "sha256": "3abd52e042bdc02652dd57fab2d1d32f9b19b5603a538f0c5faec68ac83d5d51",
+   "bytes": 28063
+  },
+  {
+   "path": "/assets/books/569-cover.jpg",
+   "sha256": "09dd06a562492d462688aeafb1005a88f12870db37f3dbbcaeb0c5875f542b3c",
+   "bytes": 27528
+  },
+  {
+   "path": "/assets/books/565-cover.jpg",
+   "sha256": "058a46ca1c914339a88fe062ffac1f5a8dcd83f845aabe8e58da0a4d2b5bda5b",
+   "bytes": 21649
+  },
+  {
+   "path": "/assets/books/564-cover.jpg",
+   "sha256": "66c83d9be589a112190efb492c08cae7289c55c83f8a808ba3ef60db73553dd5",
+   "bytes": 22104
+  },
+  {
+   "path": "/assets/books/563-cover.jpg",
+   "sha256": "c44712d8ca7d3bb2136bc375ec09bd3035e5b8c88d120a6cec6eb934db53f03e",
+   "bytes": 22418
+  },
+  {
+   "path": "/assets/books/566-cover.jpg",
+   "sha256": "8b90803dd07b9a9048d3c4558b1d6327358e865a2365285be3fbfe7a15d472b9",
+   "bytes": 41834
+  },
+  {
+   "path": "/assets/books/566-spine.jpg",
+   "sha256": "ed2407d40ed8fc01baf39212140bdceca4b48b1eb9e90ed8d29f1e4053ac26d7",
+   "bytes": 2261
+  },
+  {
+   "path": "/assets/books/566-back.jpg",
+   "sha256": "d9c6f7d658b0b9b1695d9e0c0ae0ce4663f19a5f9a99a6129ed4d759e99be137",
+   "bytes": 30997
+  },
+  {
+   "path": "/assets/books/574-cover.jpg",
+   "sha256": "d20444e9207b942058b770aaf8205bc9c282d775335a586bc7c81ea23b540666",
+   "bytes": 19525
+  },
+  {
+   "path": "/assets/books/574-spine.jpg",
+   "sha256": "36485e60bf04e38fbb5f746246b374906fa40e76d1a5cd7f58dabdaea62e994c",
+   "bytes": 2671
+  },
+  {
+   "path": "/assets/books/574-back.jpg",
+   "sha256": "8b2d8dfb1485b3954092529395d17b03002d606bfc8e241894d8e1a447f5b9e2",
+   "bytes": 9018
+  },
+  {
+   "path": "/assets/books/580-cover.jpg",
+   "sha256": "85f5e8f6569e69baba0b18f147c74b533dd3c918cfcf39b2147b3ca989cf1af0",
+   "bytes": 48573
+  },
+  {
+   "path": "/assets/books/580-spine.jpg",
+   "sha256": "bad926b55ac7da98e3833f0d5d1c19b977783c87ba71aa854b11caf9d9d14da5",
+   "bytes": 4240
+  },
+  {
+   "path": "/assets/books/580-back.jpg",
+   "sha256": "3033990c8831342ab80db12c3bd9a5381321f13e20ec11d5330df23271c95d94",
+   "bytes": 38067
+  },
+  {
+   "path": "/assets/books/571-cover.jpg",
+   "sha256": "5ad05b86d92a773d08eaa58127179bf1dc2340092f4220ed6a9a8af9bdb5f1f8",
+   "bytes": 17291
+  },
+  {
+   "path": "/assets/books/731-cover.jpg",
+   "sha256": "b68def73a7ae36270a5997b6569c083bd4e4ac496abcbf602249a8a3166f3af1",
+   "bytes": 20645
+  },
+  {
+   "path": "/assets/books/568-cover.jpg",
+   "sha256": "0b32a71e98b31f9ad26b59d1431cea589a7097ea6481ac4b710560dcdddd2f02",
+   "bytes": 28046
+  },
+  {
+   "path": "/assets/books/728-cover.jpg",
+   "sha256": "6736c34bb30c2e6773f3cc7233cbcf5a116cb725578f567ee4b93ac50229e955",
+   "bytes": 30630
+  },
+  {
+   "path": "/assets/books/557-cover.jpg",
+   "sha256": "0b3dd005bf8474fdb2f6cbc76fa593a3bd8d8ac7914885e35686ecd4d44db02d",
+   "bytes": 32193
+  },
+  {
+   "path": "/assets/books/556-cover.jpg",
+   "sha256": "3f9593c2df43b228d8f7686279b1f839427811ae0cebe2ca9d51775c1090cc70",
+   "bytes": 50086
+  },
+  {
+   "path": "/assets/books/554-cover.jpg",
+   "sha256": "bd1654683f00016ba730ab9e24bc75b2a8ed1a2008cb16b2bdf41c723c94ed2c",
+   "bytes": 26181
+  },
+  {
+   "path": "/assets/books/553-cover.jpg",
+   "sha256": "72d2b9bd6275a6ca6b01eee267dfe8b6b18527251dff41ca11c540a7568b7ab9",
+   "bytes": 36788
+  },
+  {
+   "path": "/assets/books/553-spine.jpg",
+   "sha256": "bdd0c1d31c3ae7a1c91fb602a7c0b3be918d217638bfa78ca7164b40c79f69e1",
+   "bytes": 2138
+  },
+  {
+   "path": "/assets/books/553-back.jpg",
+   "sha256": "52187b564bc1e66cc649f05f68b09c72d2ac79ec9d9318733f16fea469285449",
+   "bytes": 32249
+  },
+  {
+   "path": "/assets/books/552-cover.jpg",
+   "sha256": "3e1bf3d2f36021556bbbee875c2ef83b255ce5b58ffc48bb8770a272d88e0946",
+   "bytes": 40919
+  },
+  {
+   "path": "/assets/books/551-cover.jpg",
+   "sha256": "a340f060d97aab3c2886d2cd891a665344fbaa859d55dd532cf2f071aefa0cdd",
+   "bytes": 56037
+  },
+  {
+   "path": "/assets/books/550-cover.jpg",
+   "sha256": "0e5f0642bc76e97893c303f641803e5dca832e47159b0affccf7a62974a678c2",
+   "bytes": 61856
+  },
+  {
+   "path": "/assets/books/549-cover.jpg",
+   "sha256": "3b7c9c214e5f336f262614fae95a4eea94c5d972ddf6579ccade53abfa32aaf8",
+   "bytes": 55189
+  },
+  {
+   "path": "/assets/books/548-cover.jpg",
+   "sha256": "c5ae46a2fd98699eb6637ec99934bf1f5d62f91e1a32c2eb604deb3a2a856fed",
+   "bytes": 32974
+  },
+  {
+   "path": "/assets/books/547-cover.jpg",
+   "sha256": "43b5a30292e0068417b51842d1d33d45baca78e59152664c3c2368688081afb4",
+   "bytes": 19543
+  },
+  {
+   "path": "/assets/books/539-cover.jpg",
+   "sha256": "9093d8ecb6bd9446499e05d689a76594713f34225514ad065bd9f57c59fc527a",
+   "bytes": 29997
+  },
+  {
+   "path": "/assets/books/539-back.jpg",
+   "sha256": "b71c01c584ec0f4e60cd568c0854c24d4e6841182b6e914baa583a4d24bf166c",
+   "bytes": 16232
+  },
+  {
+   "path": "/assets/books/538-cover.jpg",
+   "sha256": "ae9291cc7e9337ae79bf4afc19a3bfbc13c934ad8c0f0d06bd240f23f43bff1b",
+   "bytes": 29746
+  },
+  {
+   "path": "/assets/books/538-back.jpg",
+   "sha256": "54347839b13be4882314d5df7cefe58666d1faa2fa2bdf88ec581565429fa1ed",
+   "bytes": 16271
+  },
+  {
+   "path": "/assets/books/536-cover.jpg",
+   "sha256": "3064bee0364b2250eafa2c4984a57622a61ec18ffff2c791a0f6f44d05ca0649",
+   "bytes": 28800
+  },
+  {
+   "path": "/assets/books/536-back.jpg",
+   "sha256": "e814b15bd1bc578fbed4767f9a01f72ef763408e74eb468fa5330de1f8465888",
+   "bytes": 15371
+  },
+  {
+   "path": "/assets/books/535-cover.jpg",
+   "sha256": "ac97b7f489be8b0b92883d3d42ffd5c489cf9a9da9408d3200873f4df44d6f5a",
+   "bytes": 30060
+  },
+  {
+   "path": "/assets/books/534-cover.jpg",
+   "sha256": "7c745ef3d4e364f1b93a202a49ada91dd78f0940678adf95b8a4a66ff87764ed",
+   "bytes": 29248
+  },
+  {
+   "path": "/assets/books/534-back.jpg",
+   "sha256": "ff668b4ff1719aaccd5e15db97548c4a96913cc2c87bccdfb6af44c108fe8f0b",
+   "bytes": 16460
+  },
+  {
+   "path": "/assets/books/525-cover.jpg",
+   "sha256": "aa964eac68712b1413da1ae6cb992079bbd3f6c26a1891a7cfe936862eccb979",
+   "bytes": 30184
+  },
+  {
+   "path": "/assets/books/532-cover.jpg",
+   "sha256": "4e790d020b24ac1463e3fb2254d792d8c2532a23f15583ea981d06e06cdec9b9",
+   "bytes": 40138
+  },
+  {
+   "path": "/assets/books/531-cover.jpg",
+   "sha256": "d7f7d9087559dde7d17d398925c69a0cd1d1dc14f0bbf4916370a70a3e2522bf",
+   "bytes": 35446
+  },
+  {
+   "path": "/assets/books/530-cover.jpg",
+   "sha256": "e9795fb6abc7569ff8f2ce9dd6da2ed590c8b0bdd9cfc57f2268c41e183f2a4e",
+   "bytes": 39269
+  },
+  {
+   "path": "/assets/books/528-cover.jpg",
+   "sha256": "426b93bb7be2293497a45aa20dc03eec2bfabd4fa185c90262f4dd6603913627",
+   "bytes": 43994
+  },
+  {
+   "path": "/assets/books/527-cover.jpg",
+   "sha256": "0aae5b1ab64f81ac6076cb7d35939931fca0ac9ef9b277d1233110f6c324ca8a",
+   "bytes": 48547
+  },
+  {
+   "path": "/assets/books/526-cover.jpg",
+   "sha256": "1eaa4d6f526504f901741241a6b075667e2b10ed532563780d1bd8e8dc129695",
+   "bytes": 44338
+  },
+  {
+   "path": "/assets/books/520-cover.jpg",
+   "sha256": "e8ffae27a6080029a9d222e4b98cd8706fd524f89f6cae518ab7c726f7638247",
+   "bytes": 35126
+  },
+  {
+   "path": "/assets/books/519-cover.jpg",
+   "sha256": "48a89050fbb2efe9d4639fa32c119d1165cf1b75a17f360813b940768b5d2146",
+   "bytes": 34222
+  },
+  {
+   "path": "/assets/books/518-cover.jpg",
+   "sha256": "69ac6c00b397d68a8fd59b35a47eb384850c64ccccaf96a6f478d8acc622b196",
+   "bytes": 35140
+  },
+  {
+   "path": "/assets/books/517-cover.jpg",
+   "sha256": "34da59ecf68fac8ed7b2945aa36200fb27e979324efbd565588f750703bfeee5",
+   "bytes": 34913
+  },
+  {
+   "path": "/assets/books/516-cover.jpg",
+   "sha256": "6db4b829b9dd3f2c31070144dc5d77735d9968c5d89772308d8de95a07c92df2",
+   "bytes": 37783
+  },
+  {
+   "path": "/assets/books/515-cover.jpg",
+   "sha256": "8a26594284a6c6a0e52da71cb14c2fc6e9680c0d5c787b8bcd81e46d15a091c7",
+   "bytes": 34998
+  },
+  {
+   "path": "/assets/books/513-cover.jpg",
+   "sha256": "ab1793c98cce22b67fc61fbc8fe5334fae944b3826940b0067c575ca8300c9a9",
+   "bytes": 37277
+  },
+  {
+   "path": "/assets/books/512-cover.jpg",
+   "sha256": "6a190e8b90364f83391dee7b9c59e10fdef24e05e54fad181812172bf2953b4d",
+   "bytes": 46811
+  },
+  {
+   "path": "/assets/books/511-cover.jpg",
+   "sha256": "1a2368acf4c414737448929f32aec64fc9672b8cf9e9f3e893cd33e6445ffe7e",
+   "bytes": 29802
+  },
+  {
+   "path": "/assets/books/511-spine.jpg",
+   "sha256": "6c3029f706bff35084891b73cbfab347be25c15ed61de0edb1255081a5478041",
+   "bytes": 2788
+  },
+  {
+   "path": "/assets/books/511-back.jpg",
+   "sha256": "e967a193ce1f47c676e923f88fe675869b2038e4da2d9bdcb6d7dcde6e106a2b",
+   "bytes": 19831
+  },
+  {
+   "path": "/assets/books/510-cover.jpg",
+   "sha256": "9fa4653d842e48d0b121b05b672c06d5dd6ef3d14dd6522ae5b282cc207c5272",
+   "bytes": 28563
+  },
+  {
+   "path": "/assets/books/510-spine.jpg",
+   "sha256": "a1081170d7334fe3371fd391efd7327231ab4e424c5ec92360fb49ff012c7dda",
+   "bytes": 2709
+  },
+  {
+   "path": "/assets/books/510-back.jpg",
+   "sha256": "5697d3c0a536baacdcddd8a8af1c02979fd7e0af28aa9326caaa95bac95e0573",
+   "bytes": 19715
+  },
+  {
+   "path": "/assets/books/509-cover.jpg",
+   "sha256": "6e2b6534d1c5bbdbfa50234ca96f2cb62a856375f9cce8dc5667ff5eda4a4196",
+   "bytes": 37179
+  },
+  {
+   "path": "/assets/books/508-cover.jpg",
+   "sha256": "8ed91c0ad3e449f9cd2b53e681103bb30d9aeda4315cdf5ee158bc3c3795926e",
+   "bytes": 37080
+  },
+  {
+   "path": "/assets/books/507-cover.jpg",
+   "sha256": "e7a2533417ee136917c5e171c43fc727dc4011a0383dca90b30bc797b2c3912c",
+   "bytes": 31663
+  },
+  {
+   "path": "/assets/books/507-spine.jpg",
+   "sha256": "7d57ba06e0635571502b0e053af8dbc28a852fbb616c9a10b3891d90792c9d6e",
+   "bytes": 4608
+  },
+  {
+   "path": "/assets/books/507-back.jpg",
+   "sha256": "2254037f5eedf3f83af8dcfe022dabb2ed7c15b3dfa132b7fd9261d8ded312fe",
+   "bytes": 29739
+  },
+  {
+   "path": "/assets/books/506-cover.jpg",
+   "sha256": "23711725a7989a7aaab9c2b8f4efbe8db63e9d5f0bdd561c202eb62bf1e3be47",
+   "bytes": 24140
+  },
+  {
+   "path": "/assets/books/506-spine.jpg",
+   "sha256": "713274335642b551a15ca8e6d3e4d1682f724a6be063cec80406556ec8ceb65b",
+   "bytes": 3201
+  },
+  {
+   "path": "/assets/books/506-back.jpg",
+   "sha256": "bfa7dc6de366465db4d87727018972b062bd3c7fa2ecb96a4a68e82061e47ddf",
+   "bytes": 19150
+  },
+  {
+   "path": "/assets/books/505-cover.jpg",
+   "sha256": "8147f70dcf7353cc3c9417948644cb4af11e3c04bc2372ca34bc2b51dd2d63a1",
+   "bytes": 27670
+  },
+  {
+   "path": "/assets/books/505-spine.jpg",
+   "sha256": "94bcf6ec74e510335d64cb7b897846d13141f6009f05eb5dadfbb6b831c7c515",
+   "bytes": 3775
+  },
+  {
+   "path": "/assets/books/505-back.jpg",
+   "sha256": "e4e4eaf525c6a31507032a39ffb60dcb595354d1d556c1d7476f647226169994",
+   "bytes": 18988
+  },
+  {
+   "path": "/assets/books/504-cover.jpg",
+   "sha256": "a43ec6c991029b4e9777d4d4df7946967082ab75c9d24e084841d372a21f2ce9",
+   "bytes": 35562
+  },
+  {
+   "path": "/assets/books/504-spine.jpg",
+   "sha256": "b5433400110034c11e172f92a80efa9a20bd15bcfb8b8396068bad57bfd3bc16",
+   "bytes": 3118
+  },
+  {
+   "path": "/assets/books/504-back.jpg",
+   "sha256": "b9504a58e3faf800fcb16f9b456acea7507e728d14b50ad5ecca58fe6d0183eb",
+   "bytes": 34149
+  },
+  {
+   "path": "/assets/books/503-cover.jpg",
+   "sha256": "c7a567845e6b1e400e6ac8c4905a7ccac7751fd19cc22ca2e533aa488b6fec9e",
+   "bytes": 36855
+  },
+  {
+   "path": "/assets/books/503-spine.jpg",
+   "sha256": "4cc13dbe3d18e979a96534cb88a1bb445620800c63940253beb723fee2367b1c",
+   "bytes": 3099
+  },
+  {
+   "path": "/assets/books/503-back.jpg",
+   "sha256": "f1d2b80c7941d2d839e172cdafab65551b710489f06ec311af2c2c3071125764",
+   "bytes": 34391
+  },
+  {
+   "path": "/assets/books/727-cover.jpg",
+   "sha256": "d83c31aece0947a3b663e13db5507337570ef06541c2a1718dbdb6bd4f5c3ff5",
+   "bytes": 28272
+  },
+  {
+   "path": "/assets/books/502-cover.jpg",
+   "sha256": "7ca7df9e1b195a8f28c7a3f8151af5b5a2d70a7df53530222096d6c44f191c77",
+   "bytes": 23727
+  },
+  {
+   "path": "/assets/books/497-cover.jpg",
+   "sha256": "60af2952fde1b9d9ac0ce820a6eea95f4894fae5944c88a7805a1c44c3dc2b45",
+   "bytes": 29214
+  },
+  {
+   "path": "/assets/books/742-cover.jpg",
+   "sha256": "808f11139f6ad3c41f763ba59e92c4f9a7f8a4a6d3086a8fd3ccdf1b916c94db",
+   "bytes": 10937
+  },
+  {
+   "path": "/assets/books/742-spine.jpg",
+   "sha256": "6d172f49b721aedbaa31308f92622b62a03efbcc7fdaea5bf846441e54aca363",
+   "bytes": 2589
+  },
+  {
+   "path": "/assets/books/742-back.jpg",
+   "sha256": "99d12ed0d7fbd4ab076c6d65ba29e60fd481722cfaf8d37ca93b403cdab21aae",
+   "bytes": 8958
+  },
+  {
+   "path": "/assets/books/725-cover.jpg",
+   "sha256": "2cccf608c369124944f6f06a72bae44acc9ccdbc68e210b2d06d44ccab6f2a8a",
+   "bytes": 23179
+  },
+  {
+   "path": "/assets/books/500-cover.jpg",
+   "sha256": "12b8814e9b7bc91d87411687ceeee4f81b97f1b8e8bef1812b615b3b13cde48d",
+   "bytes": 43831
+  },
+  {
+   "path": "/assets/books/499-cover.jpg",
+   "sha256": "c3c866973258670afb89a5e02a5e6ac365f160023a7582096ab6adc190d6fad8",
+   "bytes": 39113
+  },
+  {
+   "path": "/assets/books/498-cover.jpg",
+   "sha256": "ac31985b366a40405048c0fc9466e445a3625b025e9032a27427683134e86d17",
+   "bytes": 31115
+  },
+  {
+   "path": "/assets/books/498-back.jpg",
+   "sha256": "ac31985b366a40405048c0fc9466e445a3625b025e9032a27427683134e86d17",
+   "bytes": 31115
+  },
+  {
+   "path": "/assets/books/496-cover.jpg",
+   "sha256": "689d88640d2b8270a76758b0a0170449daba8bfb72babc43ecb6ffa0f8cec05e",
+   "bytes": 52536
+  },
+  {
+   "path": "/assets/books/493-cover.jpg",
+   "sha256": "2f464493faac7d4eafe1d2ad8e634b23befd52b7195caec727af11efae598935",
+   "bytes": 31947
+  },
+  {
+   "path": "/assets/books/491-cover.jpg",
+   "sha256": "d5efbdb3aa9f6a28744000e123523009c638eba32bef0577e1866c2ad4b4a97b",
+   "bytes": 28623
+  },
+  {
+   "path": "/assets/books/491-spine.jpg",
+   "sha256": "18122636d7299e6e42d5c30763b9126badd512b2c34eb09214b962fc84e13ca0",
+   "bytes": 2607
+  },
+  {
+   "path": "/assets/books/491-back.jpg",
+   "sha256": "a1c52e8d7c1c4d720915e2f37dc3172adeadd505af5869981ddb50be9821c052",
+   "bytes": 24822
+  },
+  {
+   "path": "/assets/books/743-cover.jpg",
+   "sha256": "27c5316891111170d94e518ef492d26f9c4af01c0aa43eb6f832ecd85ebe120d",
+   "bytes": 16592
+  },
+  {
+   "path": "/assets/books/486-cover.jpg",
+   "sha256": "5a3c2bca768dd8cb7d82ffbb78e4be6bceb84a78a724519914b75d4aafeb178d",
+   "bytes": 34866
+  },
+  {
+   "path": "/assets/books/486-spine.jpg",
+   "sha256": "0709d2d55111c13d1fc782a25324a793870344daf5821eb5be264c61961be58f",
+   "bytes": 3828
+  },
+  {
+   "path": "/assets/books/486-back.jpg",
+   "sha256": "9eae421836c749edd7bdb8c8a9cbbc9fc02bfc98659f77a80b23c929c0b18c8b",
+   "bytes": 15706
+  },
+  {
+   "path": "/assets/books/483-cover.jpg",
+   "sha256": "fe1cc2e34b299d77b90794e788f4df2e47d159156789d4ef8be93632f42ad4bf",
+   "bytes": 28333
+  },
+  {
+   "path": "/assets/books/482-cover.jpg",
+   "sha256": "724de1a8948d90073e520f12d39383947c7beefbad1df42d930f0815bcb764a3",
+   "bytes": 38618
+  },
+  {
+   "path": "/assets/books/482-spine.jpg",
+   "sha256": "77fc50be0b96ed1cc27c3a749af57013cccc2a8c694aa8d6ebf4e8724bcbe6d9",
+   "bytes": 3033
+  },
+  {
+   "path": "/assets/books/482-back.jpg",
+   "sha256": "554bd9d7ba50dbe94c0308c2f3cabd2618075a8c277654c7c5e360da23dc1326",
+   "bytes": 23525
+  },
+  {
+   "path": "/assets/books/475-cover.jpg",
+   "sha256": "d2c90457fc9fc61478053388d17847010a22ef397eb953e34e4825377005ea40",
+   "bytes": 39265
+  },
+  {
+   "path": "/assets/books/475-spine.jpg",
+   "sha256": "b2479adc14aeef32467c56fa93d1b0f3346260e7537bdbfe0f82f7e7ec02b403",
+   "bytes": 2316
+  },
+  {
+   "path": "/assets/books/475-back.jpg",
+   "sha256": "7cff6602cda0a97b0bb58604c11bf04170489d7f4ff44d93241b5a1b75e37c6f",
+   "bytes": 29180
+  },
+  {
+   "path": "/assets/books/474-cover.jpg",
+   "sha256": "767ed7c6f915e9e38a3831e505d997a1296b1df1d2eca3d6157891d928801a74",
+   "bytes": 36342
+  },
+  {
+   "path": "/assets/books/474-spine.jpg",
+   "sha256": "2bdaf2b0a2ac8f235e5e8b02fc88c193cc515f01e9780faf11cd9553ec373e09",
+   "bytes": 3538
+  },
+  {
+   "path": "/assets/books/474-back.jpg",
+   "sha256": "913db8888e74fd3f3e2fd4789af21d6af75e7be0dc522b2518d7623ec28c1e96",
+   "bytes": 19365
+  },
+  {
+   "path": "/assets/books/473-cover.jpg",
+   "sha256": "b1fd69d0aa39bfbccb3ebe09171f8cc5b45136a3fb346fafba46a52349d298e1",
+   "bytes": 27716
+  },
+  {
+   "path": "/assets/books/473-back.jpg",
+   "sha256": "59a46235ca7d1a7ebd819a28264bd8f351a97455350824f3ca00eb639d6e5cb7",
+   "bytes": 24731
+  },
+  {
+   "path": "/assets/books/470-cover.jpg",
+   "sha256": "07ca6c17c51d7b80a505af894eddb3a2c6f42df1e183d132e1f238a4b8273031",
+   "bytes": 24562
+  },
+  {
+   "path": "/assets/books/472-cover.jpg",
+   "sha256": "c2614d399448e52042f16210caa5fe267fa768c9912d4ec02bfd98507ee68247",
+   "bytes": 18542
+  },
+  {
+   "path": "/assets/books/472-spine.jpg",
+   "sha256": "4c9925d1982fd433d42a6275d0d2513b9f07299ef2bdac345a5dcee313ff0c7a",
+   "bytes": 3832
+  },
+  {
+   "path": "/assets/books/472-back.jpg",
+   "sha256": "1b7bf7a5cd8234b2b6b38f16d8277aa58276a695039e25b4d315d36537622bcb",
+   "bytes": 16275
+  },
+  {
+   "path": "/assets/books/471-cover.jpg",
+   "sha256": "262a3db4a9a392db5e317df81ba01a6cf4906d5626b12ea6b0fb4ac46f8c37aa",
+   "bytes": 23466
+  },
+  {
+   "path": "/assets/books/471-spine.jpg",
+   "sha256": "4aac06806cbbcffc9289e49bef2e57aefe987ec62a07d9d0240a70989fad03ee",
+   "bytes": 3956
+  },
+  {
+   "path": "/assets/books/471-back.jpg",
+   "sha256": "12ba2c86d95b4802a57af05aa8483e3005d025c1c45706d6b0f63b8dc800f0fe",
+   "bytes": 16368
+  },
+  {
+   "path": "/assets/books/467-cover.jpg",
+   "sha256": "d2c952ea59b67b3a03b2816c140341058a17f1c0a22c96633d1f0e2106fa0b79",
+   "bytes": 27229
+  },
+  {
+   "path": "/assets/books/467-spine.jpg",
+   "sha256": "07c34689a64ad313429297bfa3146e008efe9c0928ec52bcfc57c0e43d580763",
+   "bytes": 5734
+  },
+  {
+   "path": "/assets/books/467-back.jpg",
+   "sha256": "e0359e4557068b0082a0544c4f005afe23dd5e9d6eac26b3ae18bb20ecd19bb7",
+   "bytes": 22854
+  },
+  {
+   "path": "/assets/books/462-cover.jpg",
+   "sha256": "3ff34e6241a272fb80ae182043b5ed0cdbbea4a10ee894c2e8c26d40b540c347",
+   "bytes": 20893
+  },
+  {
+   "path": "/assets/books/461-cover.jpg",
+   "sha256": "22232d6c6499d11c12f2cf79dc7df79f27e40c950fb76d51adccaa2bc0aabfc2",
+   "bytes": 32144
+  },
+  {
+   "path": "/assets/books/461-spine.jpg",
+   "sha256": "3a64671d00247777efef5f2f8b062bb69fce810fa968c40757bcd65441c03978",
+   "bytes": 3835
+  },
+  {
+   "path": "/assets/books/461-back.jpg",
+   "sha256": "f6db2fbbd2fa7631ad527febd24e6219f2782011e09c943e7bd41acf19ecb57d",
+   "bytes": 26592
+  },
+  {
+   "path": "/assets/books/460-cover.jpg",
+   "sha256": "0626745e6c17d2a1b59b45f052af59b609b41f4a0b5ac4c05fd69035256fc7d7",
+   "bytes": 31547
+  },
+  {
+   "path": "/assets/books/460-spine.jpg",
+   "sha256": "a959a3d0e8d1b49273be3c464af59f66acccd67abb24b41a2e3895f4a8700e43",
+   "bytes": 4224
+  },
+  {
+   "path": "/assets/books/460-back.jpg",
+   "sha256": "691d73cacea842bf277ee16117de00affb2d1b260033728c40441a0614428fac",
+   "bytes": 25040
+  },
+  {
+   "path": "/assets/books/458-cover.jpg",
+   "sha256": "49f8f7fd09897189bb12d570c4e14a358ca539f6de2afb0c1bf3c106767bdb5f",
+   "bytes": 37305
+  },
+  {
+   "path": "/assets/books/458-spine.jpg",
+   "sha256": "0e8ce4c929fd5daa216e97c84dd3066e0f29aad6e56c7778d98c10f1a7750f3b",
+   "bytes": 4476
+  },
+  {
+   "path": "/assets/books/458-back.jpg",
+   "sha256": "4aafb9251a682a15ba74c4a2902bba3df75958ab0aa45c27193899b52d4f6611",
+   "bytes": 17640
+  },
+  {
+   "path": "/assets/books/457-cover.jpg",
+   "sha256": "f65a5e71ca42ebdb32573e5a72e080d4d9beaf2e810159bf33d49304e49d5b32",
+   "bytes": 29383
+  },
+  {
+   "path": "/assets/books/457-spine.jpg",
+   "sha256": "76319dcb741670f6bb15124c1811a47a00186e2f1e5ac821b19e8cdf6d7c6e29",
+   "bytes": 3597
+  },
+  {
+   "path": "/assets/books/457-back.jpg",
+   "sha256": "9ee3dfb84b4f0017a8b2fbae1a277794be527dab49b69e43c432fff859b73232",
+   "bytes": 20193
+  },
+  {
+   "path": "/assets/books/456-cover.jpg",
+   "sha256": "0b9f62ae95419bb391ff3e201eb9ddad588b9eb6cfe662227afe031570c29d3e",
+   "bytes": 21700
+  },
+  {
+   "path": "/assets/books/456-spine.jpg",
+   "sha256": "7d7595d6f52c4c5027b562e58d1ad2e03410eee2a343662c98d8078ff230df83",
+   "bytes": 3184
+  },
+  {
+   "path": "/assets/books/456-back.jpg",
+   "sha256": "72a2f61fe2925b9462906f6218caf56268f628a2460f7a5b5d912bb0d8439b8a",
+   "bytes": 21368
+  },
+  {
+   "path": "/assets/books/455-cover.jpg",
+   "sha256": "535b0211a94ef7d2eeed3922d7bfb4a29c881876cdb59d433c28a22e884250d2",
+   "bytes": 19834
+  },
+  {
+   "path": "/assets/books/454-cover.jpg",
+   "sha256": "ffada929e245fe492f95e188b9d5136dda9454fdffa3ed64231112b4ab8eab47",
+   "bytes": 22776
+  },
+  {
+   "path": "/assets/books/454-spine.jpg",
+   "sha256": "22c9b4628b33b3d926fccdb41a91ad4fb0639345bc6f3905b80c9823df374d25",
+   "bytes": 3737
+  },
+  {
+   "path": "/assets/books/454-back.jpg",
+   "sha256": "d654f787ac7f0a4b630d20a28a7043e065261f55ff535c7a78a8913010ed8e6e",
+   "bytes": 17048
+  },
+  {
+   "path": "/assets/books/453-cover.jpg",
+   "sha256": "b0dd1c67ca829da63d358170ecdd748afff6829360d7187ac446d6fe26b0a1f1",
+   "bytes": 19042
+  },
+  {
+   "path": "/assets/books/453-spine.jpg",
+   "sha256": "d826994951a617c1881a2cc0d9f5fb90a19dd222417361e35f7d8c0b036ecb95",
+   "bytes": 2861
+  },
+  {
+   "path": "/assets/books/453-back.jpg",
+   "sha256": "d82d241854f70fde01f35b5bcabdfa047b7535c8ebe14b3bd2eadc534158d8c4",
+   "bytes": 15632
+  },
+  {
+   "path": "/assets/books/452-cover.jpg",
+   "sha256": "8f4059b05ec3a2609b97d871276364e27f7367a0622e766cfc81e7a38a2070b5",
+   "bytes": 25512
+  },
+  {
+   "path": "/assets/books/452-spine.jpg",
+   "sha256": "ccedb65514b70ea91a848b16500c67d2ca21440e3d637301f1e88365958767e7",
+   "bytes": 3264
+  },
+  {
+   "path": "/assets/books/452-back.jpg",
+   "sha256": "a70706e9e45f0ba2cef91ef201d78fcf52ea22d9ca5b20cd6a3fed9992d83416",
+   "bytes": 17643
+  },
+  {
+   "path": "/assets/books/451-cover.jpg",
+   "sha256": "3be55932e4127afbb92ba868b8d45e9f89dd3df7a155ce623a16405a6e8c5cb3",
+   "bytes": 20946
+  },
+  {
+   "path": "/assets/books/451-spine.jpg",
+   "sha256": "2477602132017bcd436657a9e7fcb35491e1453282fb3f63464a0644573b41d7",
+   "bytes": 2731
+  },
+  {
+   "path": "/assets/books/451-back.jpg",
+   "sha256": "12a25cc75b8aff5cd75afaacc46f6354664578b12232ae1f857301e859274dcc",
+   "bytes": 16713
+  },
+  {
+   "path": "/assets/books/450-cover.jpg",
+   "sha256": "a6d10bf73bf512bd1dbf01789deae25a85baf2dafaf38a89291fd02078132463",
+   "bytes": 26887
+  },
+  {
+   "path": "/assets/books/450-spine.jpg",
+   "sha256": "c44f527e8b07df9af07b03fb77360248b306a38dd0caba6a30c6d8357ac2d902",
+   "bytes": 4339
+  },
+  {
+   "path": "/assets/books/450-back.jpg",
+   "sha256": "b98398a54747973813708a1557ae01c0e8a410e3f42f5a7689bfd3dfbfcd19cf",
+   "bytes": 14791
+  },
+  {
+   "path": "/assets/books/438-cover.jpg",
+   "sha256": "b7bcc9f833d84ec5d5a224a926a38196711055cd6b1680985f4fe9591c05b03c",
+   "bytes": 32532
+  },
+  {
+   "path": "/assets/books/438-spine.jpg",
+   "sha256": "5309b274472a41e978a1035327cfbbbb90d4ed47958c6dd53402100c1b4863b4",
+   "bytes": 2686
+  },
+  {
+   "path": "/assets/books/438-back.jpg",
+   "sha256": "485c606087c4fa7889e3fa0992fa3219a48f104b68f9d5fab8a1fbaa15cf58e1",
+   "bytes": 6187
+  },
+  {
+   "path": "/assets/books/439-cover.jpg",
+   "sha256": "ca6c08f9fe7b1ea4cdb741c96bd7da2bebafdbce723b6819aa3e322fc3c477f0",
+   "bytes": 26984
+  },
+  {
+   "path": "/assets/books/439-spine.jpg",
+   "sha256": "c0e53037a996b72427f589d91031620da43ada7710732900bfd29522365ef585",
+   "bytes": 4571
+  },
+  {
+   "path": "/assets/books/439-back.jpg",
+   "sha256": "3bdbaafee2dd52f4992dfa53aca20792da2536ae802012a72b5e7ee10a90c3eb",
+   "bytes": 6640
+  },
+  {
+   "path": "/assets/books/437-cover.jpg",
+   "sha256": "051f5d8b786484d794580c27f09a0b162b45d85b3058d438268d6009a24ca285",
+   "bytes": 30298
+  },
+  {
+   "path": "/assets/books/436-cover.jpg",
+   "sha256": "dfc2afa2b5991afd8c77139a60c993f94aecf9691a1e0820f43a07e1fb2e3b47",
+   "bytes": 25977
+  },
+  {
+   "path": "/assets/books/435-cover.jpg",
+   "sha256": "02941f4e9732df1080d73cb2d4348907d2695ee747af3cf926ed234c980ce42f",
+   "bytes": 27731
+  },
+  {
+   "path": "/assets/books/434-cover.jpg",
+   "sha256": "d5bd24b6afb612da2b2f7880618bfc98888426d58822186e2e64c3c6a2b6feb2",
+   "bytes": 30786
+  },
+  {
+   "path": "/assets/books/434-spine.jpg",
+   "sha256": "5c16fc871f3cddf1dea7b3a0f7e3af6ace62685b20773c61ee13559396162a83",
+   "bytes": 2370
+  },
+  {
+   "path": "/assets/books/434-back.jpg",
+   "sha256": "d0298213c5dc3f9ecd4133403956361e4ca5206de0c915cec6f2ae1cce634254",
+   "bytes": 17030
+  },
+  {
+   "path": "/assets/books/433-cover.jpg",
+   "sha256": "cae8c9285fdf9b85e25f7bddb53ea71897cce3daef6e2a62f11999d49dbadab7",
+   "bytes": 32830
+  },
+  {
+   "path": "/assets/books/433-spine.jpg",
+   "sha256": "a40329a460d29242a5c20bf1cbec3be37975a23367f4766a880156ac7ba7fe8e",
+   "bytes": 3276
+  },
+  {
+   "path": "/assets/books/433-back.jpg",
+   "sha256": "417ce3629d1f360cbcf1beaa42573cc89874f4af17638279c0fbd8b608e8b093",
+   "bytes": 19079
+  },
+  {
+   "path": "/assets/books/432-cover.jpg",
+   "sha256": "ab2623aea1f83d875526c02b503ff3a896db135d0941a0f094a71cc15ffeabe5",
+   "bytes": 27703
+  },
+  {
+   "path": "/assets/books/432-spine.jpg",
+   "sha256": "6b6932759e444965b5dca692978abf662ddce467045de7e06f5c99c847a10f5b",
+   "bytes": 2375
+  },
+  {
+   "path": "/assets/books/432-back.jpg",
+   "sha256": "aba54cd2ac04b1ea5a0dc08c97525fc3cdf97db6360467c06fee2b362365ca8a",
+   "bytes": 27105
+  },
+  {
+   "path": "/assets/books/431-cover.jpg",
+   "sha256": "39463db6b638bea98fc1ac3cd0ce015320646bd054c9d9a09910a3754ddb14eb",
+   "bytes": 35858
+  },
+  {
+   "path": "/assets/books/431-spine.jpg",
+   "sha256": "1cb5c87817f840efcaafaccedfee3d2f903db9d050505d71a40d6e9d7c1ffc6a",
+   "bytes": 3002
+  },
+  {
+   "path": "/assets/books/431-back.jpg",
+   "sha256": "fe6fe6a579030595002344f8e13f775bda477fc582ba965d3df9accbebaa3502",
+   "bytes": 29439
+  },
+  {
+   "path": "/assets/books/429-cover.jpg",
+   "sha256": "87acba93e4ad47b252556507af473557d3ef74fcf3e110c9192ddd40e42dbd85",
+   "bytes": 21247
+  },
+  {
+   "path": "/assets/books/429-spine.jpg",
+   "sha256": "ab86fbb07f06a54ceec0b87d83b6bda4d754b6f93d805a054113a908ed3a3b11",
+   "bytes": 2114
+  },
+  {
+   "path": "/assets/books/429-back.jpg",
+   "sha256": "9b57fb996184dead8142ce2158c95a4f6e263664699e4f4f265d68ce1e2351a5",
+   "bytes": 20332
+  },
+  {
+   "path": "/assets/books/430-cover.jpg",
+   "sha256": "1a69cae5e86ede1bfda65c73ddefea4556aa85540ac1e0e946feb06cbfe03dbf",
+   "bytes": 29174
+  },
+  {
+   "path": "/assets/books/430-spine.jpg",
+   "sha256": "64e8bc1479599128379a7e087ad6469806d6c109ce01d43e6d5c9b6dc429539e",
+   "bytes": 2660
+  },
+  {
+   "path": "/assets/books/430-back.jpg",
+   "sha256": "3c9fd9849a09fca2d9d8eb27dc59b129f1fe870deaf5193b4a210392239dc82f",
+   "bytes": 24669
+  },
+  {
+   "path": "/assets/books/428-cover.jpg",
+   "sha256": "456cb1e6af9022794e07f01bf6c2ff3ba50117e5bca53f5c7c1b2d06771e960a",
+   "bytes": 22832
+  },
+  {
+   "path": "/assets/books/428-spine.jpg",
+   "sha256": "43fcfa258222b8d0f8bd0e6d1060235aa822fb22bd271094fd36bfcf6796f95f",
+   "bytes": 2181
+  },
+  {
+   "path": "/assets/books/428-back.jpg",
+   "sha256": "b2edf919bc41b6b29ef0ea6f8c38404f39ceac1fef0db982462fabd1b36e13f9",
+   "bytes": 19616
+  },
+  {
+   "path": "/assets/books/427-cover.jpg",
+   "sha256": "492d9139331de69bbacb2433fff8ac3cd0afe32da8ba395b46ebd1b15ee62d39",
+   "bytes": 21243
+  },
+  {
+   "path": "/assets/books/426-cover.jpg",
+   "sha256": "38730c64db38d33651d48b72173032a47793b97b406fc9400a2bddda7291320b",
+   "bytes": 19920
+  },
+  {
+   "path": "/assets/books/426-spine.jpg",
+   "sha256": "3fe6bdac69e179dbbae7bdc4e34c7434d666aa978d845e3982ca3926aa3c8c29",
+   "bytes": 2917
+  },
+  {
+   "path": "/assets/books/426-back.jpg",
+   "sha256": "a603e9f2de10922a7567e694791261968f0d56f70f76c0fc9385e2ab477f0fd5",
+   "bytes": 17657
+  },
+  {
+   "path": "/assets/books/425-cover.jpg",
+   "sha256": "c4f4f52de2b0b4d55a7774a89a859eef6383e5063de660791d07ecb70e0f0088",
+   "bytes": 18260
+  },
+  {
+   "path": "/assets/books/425-spine.jpg",
+   "sha256": "56be33ed8f26b4f0b64f252dc41ef0533018decbd646929160c0f9110a107bc0",
+   "bytes": 3097
+  },
+  {
+   "path": "/assets/books/425-back.jpg",
+   "sha256": "cd8976cbba828a6d8b72465a66fe4b62a6dee345147b4e6a95f52b59acae924d",
+   "bytes": 12634
+  },
+  {
+   "path": "/assets/books/424-cover.jpg",
+   "sha256": "2e316f13d0d4bee3a7b431306298265cc1a451b77dca306facea09944bc7a872",
+   "bytes": 19292
+  },
+  {
+   "path": "/assets/books/422-cover.jpg",
+   "sha256": "7980283ca0672139e886c6956e354702a65aca87ddcc14504eb985ca05883822",
+   "bytes": 14674
+  },
+  {
+   "path": "/assets/books/403-cover.jpg",
+   "sha256": "de14e3b7468373864c82647184b4f9d8b6510f53b67f109eef6fe77c1cddb752",
+   "bytes": 81527
+  },
+  {
+   "path": "/assets/books/403-spine.jpg",
+   "sha256": "ff0763e716bb5685d666d3ef3b404cd2779e288e5873eb311c37d18e2541a723",
+   "bytes": 6997
+  },
+  {
+   "path": "/assets/books/403-back.jpg",
+   "sha256": "cd5ceb7e5a4e79de9abe366fc0bcf2d15d49612e30ef102fead2c98c1f7b71b2",
+   "bytes": 97140
+  },
+  {
+   "path": "/assets/books/402-cover.jpg",
+   "sha256": "836cac125325358a226a86da3248d51fa5c88d45ad837ed6e45345933727994e",
+   "bytes": 175636
+  },
+  {
+   "path": "/assets/books/402-spine.jpg",
+   "sha256": "27d4466d14eae0361534b2f0f17d902a3ee29f4d1b098d479a6366e3341e13ed",
+   "bytes": 8271
+  },
+  {
+   "path": "/assets/books/402-back.jpg",
+   "sha256": "d0fd5b6985280ba16ec787769079021c61524c2c92a7301a80027024356ad774",
+   "bytes": 180674
+  },
+  {
+   "path": "/assets/books/682-cover.jpg",
+   "sha256": "7f772e08fb164ef2287f45d3646fd930d2d2137b8f26abadfaddaf0facf7c624",
+   "bytes": 32618
+  },
+  {
+   "path": "/assets/books/683-cover.jpg",
+   "sha256": "b31db332e528071174a93af67e9b815f2704f5e546f99b9c0b9ab500cbb377ca",
+   "bytes": 1375
+  },
+  {
+   "path": "/assets/books/681-cover.jpg",
+   "sha256": "4b78f642ded53a319d6ac4beef9f97386d2189cca5d58e6d1627b6713ac76c18",
+   "bytes": 32959
+  },
+  {
+   "path": "/assets/books/679-cover.jpg",
+   "sha256": "31ae39f575184456d370b16534cf04b330d19c59dba3a0b3c2e9ec30fc8361a1",
+   "bytes": 26180
+  },
+  {
+   "path": "/assets/books/678-cover.jpg",
+   "sha256": "d32c946ffd2acd893f4bf400864e8b2624b1b5e6e533084037fa7322ec2cec49",
+   "bytes": 25714
+  },
+  {
+   "path": "/assets/books/659-cover.jpg",
+   "sha256": "69f716ec025b7b7f4921f79df7875a03bc3af21847b656c9448ede394afbfdfb",
+   "bytes": 25196
+  },
+  {
+   "path": "/assets/books/657-cover.jpg",
+   "sha256": "c1607cc82cde773c0801043a9e06a580c087e9ead65053575e4126a7a0ce6136",
+   "bytes": 21346
+  },
+  {
+   "path": "/assets/books/654-cover.jpg",
+   "sha256": "9ef28a200f2e934deb032c0c5eee81d586d7aafb48e6925d115657a93a3e6372",
+   "bytes": 23574
+  },
+  {
+   "path": "/assets/books/649-cover.jpg",
+   "sha256": "57ed3680cfba72f499b7556ab6fa56c3fcf75c687aedf306bf066279623c100d",
+   "bytes": 16323
+  },
+  {
+   "path": "/assets/books/648-cover.jpg",
+   "sha256": "9cbefd6a90b8b0b18be46157fb2f5479bab6c98f41f60fdc9ac23e912c4e7f82",
+   "bytes": 16269
+  },
+  {
+   "path": "/assets/books/647-cover.jpg",
+   "sha256": "460a9a8134d2e33ba8b6bb54383400b1150991ffc7b8350e95a8ec80d060528e",
+   "bytes": 19396
+  },
+  {
+   "path": "/assets/books/647-spine.jpg",
+   "sha256": "d6cee6ee5b69aa18d9efa03336a41081bcf1bad58953317d8cb4a462fa2455da",
+   "bytes": 6547
+  },
+  {
+   "path": "/assets/books/647-back.jpg",
+   "sha256": "1d7615d2a9efc60e3f009193c0befe33239d2df3e8b466bcc00d53853907d20c",
+   "bytes": 16311
+  },
+  {
+   "path": "/assets/books/646-cover.jpg",
+   "sha256": "e4a000acffbf75f8edd56029cec3fd635c45345ed6b59813bcba3067f2b21c45",
+   "bytes": 18291
+  },
+  {
+   "path": "/assets/books/643-cover.jpg",
+   "sha256": "de5054116b55f3c46d2f90d88584b10857fa90974608cbf3647fb5ef2a629b49",
+   "bytes": 31460
+  },
+  {
+   "path": "/assets/books/641-cover.jpg",
+   "sha256": "211495cf2ccebb62bd51519e335f5f355775372a8bb6c9f58a9bc5fa6e7ed8aa",
+   "bytes": 35315
+  },
+  {
+   "path": "/assets/books/638-cover.jpg",
+   "sha256": "1a9e6d2136d9293de318631287c981a4f75c4bb5c093f17642a1e372a567be62",
+   "bytes": 15049
+  },
+  {
+   "path": "/assets/books/635-cover.jpg",
+   "sha256": "8fa4e91c5e8c038eebd18f978b15846bf96b1851bffff8b11b46c2ebb7da22e7",
+   "bytes": 22969
+  },
+  {
+   "path": "/assets/books/634-cover.jpg",
+   "sha256": "edf090bbae32442ebf3d03ec549dcb7291b24a99e4411ce6e4941c561c7956c1",
+   "bytes": 24912
+  },
+  {
+   "path": "/assets/books/631-cover.jpg",
+   "sha256": "bbe37a85de1731858462174ee89d8ecc106c15ae1f06d41f75fdd24ba700132c",
+   "bytes": 33578
+  },
+  {
+   "path": "/assets/books/631-spine.jpg",
+   "sha256": "ceab53ff99c170e91b3aa80a2c4d8517ce7f65502355ef853090859316e984b6",
+   "bytes": 5078
+  },
+  {
+   "path": "/assets/books/631-back.jpg",
+   "sha256": "10b8a1746e20febd8794956de73ebe654c13015a25fec67e0a5a774a50349d7b",
+   "bytes": 26805
+  },
+  {
+   "path": "/assets/books/630-cover.jpg",
+   "sha256": "78b69c8e69a586cb30c826700f616f42d3f9bde07a3ed80d144fa48a39aa6c8b",
+   "bytes": 30990
+  },
+  {
+   "path": "/assets/books/629-cover.jpg",
+   "sha256": "63aca3b948bbc4acf2a9eb779f038d0e8a5272d3672a3ad9b2d7bc97e3dabae0",
+   "bytes": 28976
+  },
+  {
+   "path": "/assets/books/628-cover.jpg",
+   "sha256": "53097e8b4a7b1d8e3d7655d8b0de34f54fb028e82db7d10227fd24e3b32cd747",
+   "bytes": 26696
+  },
+  {
+   "path": "/assets/books/627-cover.jpg",
+   "sha256": "f0997ccd0d2b06512d8db26aa5be321e1bf73e01215dbc6efad7b176f17b4401",
+   "bytes": 12281
+  },
+  {
+   "path": "/assets/books/626-cover.jpg",
+   "sha256": "f75c25f4bcf4abc60b1b6fb9161503889112949f1a2fbc25183169ff5165abb6",
+   "bytes": 12328
+  },
+  {
+   "path": "/assets/books/625-cover.jpg",
+   "sha256": "094c4b3b74fc85215d6741c5a78eee88c32794d93114ed461ca9d6e5d19ef54e",
+   "bytes": 13660
+  },
+  {
+   "path": "/assets/books/624-cover.jpg",
+   "sha256": "53adb9631f314dda04b2fa287913e8452df244505eb06a96f09d6d899e13669d",
+   "bytes": 24807
+  },
+  {
+   "path": "/assets/books/623-cover.jpg",
+   "sha256": "fedeac69f6deab2cc16788e61e62b840f2265846546667c27261406a736eaf1f",
+   "bytes": 25398
+  },
+  {
+   "path": "/assets/books/622-cover.jpg",
+   "sha256": "16e9c16e2b50ef4d1642a30d5662632bfec71ed615396f2c78f6913643041563",
+   "bytes": 25521
+  },
+  {
+   "path": "/assets/books/622-spine.jpg",
+   "sha256": "57dae391ca279f76d5f4ba1f7155aaa538d06ec2928045dbb0a353347ffd0488",
+   "bytes": 3678
+  },
+  {
+   "path": "/assets/books/622-back.jpg",
+   "sha256": "43cce97a5abe174e68fbc69db0e5367c6005c623d25b950bebf893d6952ab004",
+   "bytes": 17840
+  },
+  {
+   "path": "/assets/books/621-cover.jpg",
+   "sha256": "932203fefab9efd208ff783c249bf024f9b9f4c448ead2728d970c90b352f4a2",
+   "bytes": 25455
+  },
+  {
+   "path": "/assets/books/620-cover.jpg",
+   "sha256": "df8d26b88f26d83b99b073e024c4a283b2148b9b2332cf6cd7508d591f46002a",
+   "bytes": 39776
+  },
+  {
+   "path": "/assets/books/619-cover.jpg",
+   "sha256": "cdb6593c41aaeccb6fef72b1f6440ecc6f2de02db12a42f3d24d1fc70688380c",
+   "bytes": 35394
+  },
+  {
+   "path": "/assets/books/618-cover.jpg",
+   "sha256": "109f5989d4bae5f0636178e2fc5f3d436c1a0c19e87562a88a5167813cdb9cbe",
+   "bytes": 36491
+  },
+  {
+   "path": "/assets/books/618-spine.jpg",
+   "sha256": "fe2359fd355aed58e4b7a79f4f9d35fb14a43dfb016ff58c3b6a17831d98c29b",
+   "bytes": 4410
+  },
+  {
+   "path": "/assets/books/618-back.jpg",
+   "sha256": "ae296a012944a873d6b37b0a9d77cd04f3865aef3b9e454f3a7ac69e250630eb",
+   "bytes": 31172
+  },
+  {
+   "path": "/assets/books/615-cover.jpg",
+   "sha256": "134f468f70c3065d67de921a9f67b63f4874ed2aa6e16276da4638f19efc2e5e",
+   "bytes": 71058
+  },
+  {
+   "path": "/assets/books/602-cover.jpg",
+   "sha256": "876a40feee289d192e3204693c3f01d51c2ef5a1872c0ec3f156cfad0458899b",
+   "bytes": 26248
+  },
+  {
+   "path": "/assets/books/613-cover.jpg",
+   "sha256": "79edc4a65f963c63a65845c72719e70cae4ea77319cfb04f9f733dbd1ee994ee",
+   "bytes": 30780
+  },
+  {
+   "path": "/assets/books/612-cover.jpg",
+   "sha256": "d5cc908edd05bf8d2bfd0d0dda04478d3a4e5affd3a9238c3a5ccbe8e03fb840",
+   "bytes": 31129
+  },
+  {
+   "path": "/assets/books/611-cover.jpg",
+   "sha256": "f99e4bcd7931a4d0cf0566267cde02ac9e98d4f3d9857d1317df6d14b9f39f67",
+   "bytes": 29820
+  },
+  {
+   "path": "/assets/books/610-cover.jpg",
+   "sha256": "f0efcd08e60e1818961fe04fc7e097a3324dcef002c6795752ea67bf7edb27f3",
+   "bytes": 26745
+  },
+  {
+   "path": "/assets/books/609-cover.jpg",
+   "sha256": "b36a5bc2ea0e0dbb59e77af32d3a4a135d0cc10d58669e41250624c240d936d2",
+   "bytes": 31408
+  },
+  {
+   "path": "/assets/books/614-cover.jpg",
+   "sha256": "42e57121bedb72b956d5833c65422d1dd9d5d03230842059f349d1c26d434631",
+   "bytes": 32575
+  },
+  {
+   "path": "/assets/books/636-cover.jpg",
+   "sha256": "ba444d67bcb133a981c185e4062841cf7baa1ea214a7cccc470be989d86c423a",
+   "bytes": 31629
+  },
+  {
+   "path": "/assets/books/605-cover.jpg",
+   "sha256": "64d4333f302a534c1509f2cea890c179650b2d52d7bbbdbcf1b46f6e15dca2ef",
+   "bytes": 45412
+  },
+  {
+   "path": "/assets/books/607-cover.jpg",
+   "sha256": "b387c20e8d023c2d90611439445d83adeaee346a3ec9ac58f56eb0af563e815a",
+   "bytes": 40536
+  },
+  {
+   "path": "/assets/books/604-cover.jpg",
+   "sha256": "945125e2f42bfa21adfe1893dd6c36cafa5f8698f7ea3278eb9234b548cb727c",
+   "bytes": 29412
+  },
+  {
+   "path": "/assets/books/603-cover.jpg",
+   "sha256": "bb6d464e9341f91e26dfad23ec0d73a13ed46fe294dc821714dea13dd637371d",
+   "bytes": 33503
+  },
+  {
+   "path": "/assets/books/603-spine.jpg",
+   "sha256": "763f973b25d917a0f45e8835087ce922834a8f864fd85442048e2e3c094194e7",
+   "bytes": 2586
+  },
+  {
+   "path": "/assets/books/603-back.jpg",
+   "sha256": "e84557335c6ab2dcb3213a6bd698ca1d7a35d20cac696693d9b0f3ecff5f95f3",
+   "bytes": 24657
+  },
+  {
+   "path": "/assets/books/601-cover.jpg",
+   "sha256": "9a5c5112221bba5f1f396751480fa203638006ad0cc243cfb499ad0ed8a50a5c",
+   "bytes": 38266
+  },
+  {
+   "path": "/assets/books/600-cover.jpg",
+   "sha256": "7363bc3eaf408ac7077d476375f4f354eab27ee796ed87b35315471cdd2b5fb7",
+   "bytes": 32741
+  },
+  {
+   "path": "/assets/books/599-cover.jpg",
+   "sha256": "6486a09e73fd884c100dbc7f7769cfc7e445cb3d32976dabfe8f82bf36153a0b",
+   "bytes": 37422
+  },
+  {
+   "path": "/assets/books/598-cover.jpg",
+   "sha256": "7ccd03fefa41fc35f05b82f463354404854a0bf9f5c205653138ece5d9539129",
+   "bytes": 32162
+  },
+  {
+   "path": "/assets/books/637-cover.jpg",
+   "sha256": "4c8dbb8966162b61d24494c1f1e8d16a7aa0150781e585c8fdf59f11c439f700",
+   "bytes": 33824
+  },
+  {
+   "path": "/assets/books/597-cover.jpg",
+   "sha256": "97b9b9a6c7fb4fdae2ad130a8db329030a26455fb76bf9711728f8be80ec01f9",
+   "bytes": 13525
+  },
+  {
+   "path": "/assets/books/592-cover.jpg",
+   "sha256": "aac0ac64aa48218867641abe5dd859a5ea01c43c4297e5aae202c52cf9150ecd",
+   "bytes": 33321
+  },
+  {
+   "path": "/assets/books/591-cover.jpg",
+   "sha256": "0347423cef4c619bb866dec7ac42460e3e57718594dac5473c0de8460ab40a59",
+   "bytes": 19108
+  },
+  {
+   "path": "/assets/books/741-cover.jpg",
+   "sha256": "ab60be3c5e34b68b56fea00c6d8c78975f996c0ec609e05517a68c7c04853867",
+   "bytes": 18135
+  },
+  {
+   "path": "/assets/books/741-spine.jpg",
+   "sha256": "2f54ad81d2f024a55b6bdf409ea35a5a534430dada45a18d6ac0568a2224982f",
+   "bytes": 5206
+  },
+  {
+   "path": "/assets/books/741-back.jpg",
+   "sha256": "5b25623f7ed1431907c4945bf20366660c956127d8c1ee1aa10e0745c6d5adbc",
+   "bytes": 16693
+  },
+  {
+   "path": "/assets/books/740-cover.jpg",
+   "sha256": "f311e0f6b097d0e26abfbd952f68260a6df37233b86e888d3bea8783ade6116d",
+   "bytes": 23782
+  },
+  {
+   "path": "/assets/books/590-cover.jpg",
+   "sha256": "7cd84a0365b4f186e567a2ec95cb7e48140812b9239f0e275cfafccf408542a4",
+   "bytes": 28446
+  },
+  {
+   "path": "/assets/books/739-cover.jpg",
+   "sha256": "6be4be812acda292354363dcefc844e532e17550f60ed4b3417c8bcdc961d2d0",
+   "bytes": 31325
+  },
+  {
+   "path": "/assets/books/738-cover.jpg",
+   "sha256": "e294088d60f140b04c6eaa05b0f36b47a8e63e0dae7afad26356b1d61494884d",
+   "bytes": 12161
+  },
+  {
+   "path": "/assets/books/738-spine.jpg",
+   "sha256": "8b79414dd5129685fef95186c9e70077f8e2fc18850e794584583a74c222ca94",
+   "bytes": 4502
+  },
+  {
+   "path": "/assets/books/738-back.jpg",
+   "sha256": "6ac849ebebdb0bcd16d15fb8e2628b0c6b9c2408fe152ba84c1f5046e8a35d66",
+   "bytes": 15123
+  },
+  {
+   "path": "/assets/books/737-cover.jpg",
+   "sha256": "55a33fb2617cace6a176f544f0aca1855c321074b432a1f5d49fdb279e66607a",
+   "bytes": 13629
+  },
+  {
+   "path": "/assets/books/737-spine.jpg",
+   "sha256": "f880be4b8be6b9ef2a28d015a2057930fc5b3aa75d6b201d6920df61e986efbb",
+   "bytes": 4646
+  },
+  {
+   "path": "/assets/books/737-back.jpg",
+   "sha256": "5114cab0635533fce975cb22547f680c38c502789584bafc5cbb371891d8e3c2",
+   "bytes": 9191
+  },
+  {
+   "path": "/assets/books/584-cover.jpg",
+   "sha256": "4a9c0f7fb3aee237b66ed94f76f5e84e32a99126209730243a3f88114819b4fe",
+   "bytes": 27521
+  },
+  {
+   "path": "/assets/books/583-cover.jpg",
+   "sha256": "c371478e415bdd0e2b4f15f6a9a81bc4782575f0ec6ba9fc9daf75fdd7710345",
+   "bytes": 44374
+  },
+  {
+   "path": "/assets/books/583-spine.jpg",
+   "sha256": "49803eaba466ad1c5b8be2d60f0fbfa5f523c137293654ea9179593a6bb1949b",
+   "bytes": 2528
+  },
+  {
+   "path": "/assets/books/583-back.jpg",
+   "sha256": "d00f9628a88e8958577cf6354d5d77da0c4a76fde0c6412b9295ec4df871966d",
+   "bytes": 31131
+  },
+  {
+   "path": "/assets/books/732-cover.jpg",
+   "sha256": "b98ce04f796eb2ebaee9bfcb2dbcc90738d61462f45ed2dcec8ec1b0d42f6ab0",
+   "bytes": 11357
+  },
+  {
+   "path": "/assets/books/732-spine.jpg",
+   "sha256": "5c8cd50e1eaef5cc7f110e66b6a714da9e7a02f9fa39f7c3719f4f5d944404dc",
+   "bytes": 3880
+  },
+  {
+   "path": "/assets/books/732-back.jpg",
+   "sha256": "8265b511439998893f122ce50578921a8d5e24276a36e2044422fa02e14d90f5",
+   "bytes": 11748
+  },
+  {
+   "path": "/assets/books/579-cover.jpg",
+   "sha256": "b3303df52e15213201c285ed9269f32f3030468487b7b6de6d6deafaf58dd058",
+   "bytes": 28691
+  },
+  {
+   "path": "/assets/books/578-cover.jpg",
+   "sha256": "99270b22ef5183a6e6b9dd0bfaf1a80c4c7a8e0d11a2030737471b4112979f72",
+   "bytes": 47926
+  },
+  {
+   "path": "/assets/books/581-cover.jpg",
+   "sha256": "3a1e520e975d9bd9f09361c571c801d7e42ab28b507bdd463a1f9532761d38b7",
+   "bytes": 51990
+  },
+  {
+   "path": "/assets/books/736-cover.jpg",
+   "sha256": "9353ebe087687607d3d61b6913313534bec203f93ac65c20cba9973968769021",
+   "bytes": 20512
+  },
+  {
+   "path": "/assets/books/577-cover.jpg",
+   "sha256": "deceb15f8df3365668a25f2b0c8d81c09c5b11afeec6a424d87321872b1cb4fb",
+   "bytes": 34437
+  },
+  {
+   "path": "/assets/books/729-cover.jpg",
+   "sha256": "e068febac9ae9b806570490258a934689bcddd0fb3e15238b7c53d657a9be1e0",
+   "bytes": 25512
+  },
+  {
+   "path": "/assets/books/560-cover.jpg",
+   "sha256": "fafcde0be346f67a6afc5ff71c39f95196f404872b173743450b86da597bc834",
+   "bytes": 39439
+  },
+  {
+   "path": "/assets/books/494-cover.jpg",
+   "sha256": "1a9899e4596cbe8e1a3b6e51befa42cb11a75dc54a4b49b0efbeb875f8dda60c",
+   "bytes": 22697
+  },
+  {
+   "path": "/assets/books/494-spine.jpg",
+   "sha256": "81eb1ea716d338272df7d10232ec886d29bba1470c65979d41bcecb1b954e6ce",
+   "bytes": 2549
+  },
+  {
+   "path": "/assets/books/494-back.jpg",
+   "sha256": "c8065aa8f7bee9f86326968a42a016d7983a1aff5f57edcebf12f3f844ccfb0e",
+   "bytes": 27848
+  },
+  {
+   "path": "/assets/books/490-cover.jpg",
+   "sha256": "c76cde23a81c72eb7bfaf0740d3d3d99c774165d2a0ad46a39a53eb625e5236d",
+   "bytes": 21856
+  },
+  {
+   "path": "/assets/books/490-spine.jpg",
+   "sha256": "cc4c4d07d2b1a1b31062d41c10c6f82a0d84dc2ac82fdfe669f7fc9bb5e51685",
+   "bytes": 2590
+  },
+  {
+   "path": "/assets/books/490-back.jpg",
+   "sha256": "9cc6a54e1a46b9726edcab3bb46004c036c8f75684a20cc3d43d07a687de9f78",
+   "bytes": 15817
+  },
+  {
+   "path": "/assets/books/485-cover.jpg",
+   "sha256": "f55f0b4ad921bc47333291ec5ef09f06c32b80cb3246fa703b6aefe24e74e527",
+   "bytes": 20747
+  },
+  {
+   "path": "/assets/books/485-spine.jpg",
+   "sha256": "e9abeee09a6a6d8ae88c61d8421e43312de5593cefff1c756c05bb21d2f6fa4c",
+   "bytes": 3232
+  },
+  {
+   "path": "/assets/books/485-back.jpg",
+   "sha256": "86ce07fd06f81156c1e29ca836b547343edbdf16e8cf1be90f879c4cfc2dea53",
+   "bytes": 26217
+  },
+  {
+   "path": "/assets/books/484-cover.jpg",
+   "sha256": "9b0c42579220719fb7fa506edc6289df0d27e3c16257f9f61afb1ee0a2655a8f",
+   "bytes": 42582
+  },
+  {
+   "path": "/assets/books/479-cover.jpg",
+   "sha256": "bd2c7eddf977f482fa56cf236ca5bf9ecd9e8394a0d981bf6f1885e81b66664d",
+   "bytes": 21235
+  },
+  {
+   "path": "/assets/books/478-cover.jpg",
+   "sha256": "4de113600d146ace4fa4b3e0ac865a2d5f79fcbf39761409b4a0722c4620960b",
+   "bytes": 36545
+  },
+  {
+   "path": "/assets/books/463-cover.jpg",
+   "sha256": "74085780fe79003ad7ce6259819ecb3b0b7063e580b38f21a971e75b37744d12",
+   "bytes": 15947
+  },
+  {
+   "path": "/assets/books/466-cover.jpg",
+   "sha256": "a98d4788ff020d041599f17817eca7783d7a1db9544d75eaba10169a92b0f479",
+   "bytes": 25813
+  },
+  {
+   "path": "/assets/books/465-cover.jpg",
+   "sha256": "9b70646f141b93c0a4469b66fd26946dac915f78fa9b7eb71dfaa4073ad4eb0d",
+   "bytes": 22514
+  },
+  {
+   "path": "/assets/books/464-cover.jpg",
+   "sha256": "6106e75b518c6fd40182d631ae48b732846cb86566e7cd80295bd461c60f3717",
+   "bytes": 26935
+  },
+  {
+   "path": "/assets/books/477-cover.jpg",
+   "sha256": "f8cd1b9aa3323c09048426546165f2081be36b05b3cf2bf919535f7964ba39b8",
+   "bytes": 20836
+  },
+  {
+   "path": "/assets/books/477-spine.jpg",
+   "sha256": "1b6047bfa624d60f651610d627fac6eb179b7b7d8e322281a1f8809024ff36f8",
+   "bytes": 4137
+  },
+  {
+   "path": "/assets/books/477-back.jpg",
+   "sha256": "8576c1f7d05a025f3c2851f298d95f7cd1b014691558c748dfa3645e5c30fe26",
+   "bytes": 13515
+  },
+  {
+   "path": "/assets/books/468-cover.jpg",
+   "sha256": "69abc5e6cc44be44e9940d8e620dbcb9a277d8f6e3993c8cf1802d74e78e6653",
+   "bytes": 44225
+  },
+  {
+   "path": "/assets/books/468-spine.jpg",
+   "sha256": "5ed9ebe778f6a9d60825ea2a72b2b77170f589f0def42c666945686eb3953849",
+   "bytes": 4593
+  },
+  {
+   "path": "/assets/books/468-back.jpg",
+   "sha256": "13bec11325f6d126903501352418a716479be8c8a8f374a29cb9eaa92bf6c7ea",
+   "bytes": 29128
+  },
+  {
+   "path": "/assets/books/447-cover.jpg",
+   "sha256": "dd9cbd55759bdcfc04630a6409164f223c736d76c89187150a1247ce18c1e68e",
+   "bytes": 23084
+  },
+  {
+   "path": "/assets/books/447-spine.jpg",
+   "sha256": "7b7f169a5f48dab2dadffe8579bc631fa540daf566e6e8dfeeb269c3e7a19a5a",
+   "bytes": 3917
+  },
+  {
+   "path": "/assets/books/447-back.jpg",
+   "sha256": "7cb35d7e77db26600ea981a68cf52194f489397bd4cec8dd3abb859794ac3c5b",
+   "bytes": 13069
+  },
+  {
+   "path": "/assets/books/446-cover.jpg",
+   "sha256": "9131bf5c99f2c77aa47e57a991224488727f8e7fd19435ec1a1b3e1c7d326713",
+   "bytes": 20375
+  },
+  {
+   "path": "/assets/books/444-cover.jpg",
+   "sha256": "e4db3ffbd3be002498986ef4266a766e8f22a19db09600c0f913792556752b54",
+   "bytes": 24926
+  },
+  {
+   "path": "/assets/books/444-spine.jpg",
+   "sha256": "c6b79f254cfa497c250cbdddc4527c2cfdd87bc56441f344c9ba7431a3c3c3e4",
+   "bytes": 2793
+  },
+  {
+   "path": "/assets/books/444-back.jpg",
+   "sha256": "2d006b2fffa15645978c229db32eef735b444a112e0c4ec0ed32836195361ebb",
+   "bytes": 4822
+  },
+  {
+   "path": "/assets/books/443-cover.jpg",
+   "sha256": "7b1d7e15ba0aa3c545374c859ebc3aa1c005b50ba9bc04b550c542ccccfff5af",
+   "bytes": 28388
+  },
+  {
+   "path": "/assets/books/443-spine.jpg",
+   "sha256": "7d21d7b484c498be1171880a3ce9315fdef592228b463c66cbdcb090948ade70",
+   "bytes": 3656
+  },
+  {
+   "path": "/assets/books/443-back.jpg",
+   "sha256": "f33f474edaae3d929cba523fefc66943575b261e7759ed288aac0579d5d4bb93",
+   "bytes": 9820
+  },
+  {
+   "path": "/assets/books/442-cover.jpg",
+   "sha256": "f3a320ef7454cc3e376b1040c4ba23745b7a28c56e42525ccdf9a432b2221b26",
+   "bytes": 30202
+  },
+  {
+   "path": "/assets/books/442-spine.jpg",
+   "sha256": "9c4c1ddd9f5b2debe05e589de5000ed7ce218ffbcbccf1734345a8bb3ad9f2f9",
+   "bytes": 4010
+  },
+  {
+   "path": "/assets/books/442-back.jpg",
+   "sha256": "78cee04cb6b535e77a25eaf946f59d71466d738ef94e68353e1e2347ef9c966c",
+   "bytes": 8150
+  },
+  {
+   "path": "/assets/books/441-cover.jpg",
+   "sha256": "8b9dc00378951fbfb9726584960dc8474f901bc11acbcb98be0c9f8679f4b772",
+   "bytes": 27894
+  },
+  {
+   "path": "/assets/books/423-cover.jpg",
+   "sha256": "57fc490c1e54570bbec17ca54e69e49a84e0ecb38f6f2057e0ae66d47f022f0d",
+   "bytes": 23629
+  },
+  {
+   "path": "/assets/books/440-cover.jpg",
+   "sha256": "2d805251071aeeb700b504efc6d147f3ccae15c89706143cb24b177e5c113355",
+   "bytes": 33030
+  },
+  {
+   "path": "/assets/books/421-cover.jpg",
+   "sha256": "0d2dd61e062e6f4f35fb84fc338de071308283ad3b68063763ff4f281320c540",
+   "bytes": 25105
+  },
+  {
+   "path": "/assets/books/411-cover.jpg",
+   "sha256": "bf9a8f506811359f103295dde4b8a80cd1335a322f3f0484139854b291836113",
+   "bytes": 14604
+  },
+  {
+   "path": "/assets/books/416-cover.jpg",
+   "sha256": "dee03e8590c8932f2451cf52a1e7aa247fa300f3e206383f1114194d3514ef6a",
+   "bytes": 21432
+  },
+  {
+   "path": "/assets/books/417-cover.jpg",
+   "sha256": "d61fe954b8a04f23b01d410c76c3ff3c6605868be6d78cebd4f1c87f0087d4e8",
+   "bytes": 22141
+  },
+  {
+   "path": "/assets/books/417-spine.jpg",
+   "sha256": "9313b7651d0139468ed84e93e408163d054e307ecc4a72202104a214940f5950",
+   "bytes": 5579
+  },
+  {
+   "path": "/assets/books/417-back.jpg",
+   "sha256": "048b872d612603dfbf18d8168a97cc532663b36d6b2a2be40f70551ee07898b6",
+   "bytes": 22395
+  },
+  {
+   "path": "/assets/books/415-cover.jpg",
+   "sha256": "d02adbf38b78d128a2082d8491e0e18d98b264fe960a0f16cbd53ca70cc98879",
+   "bytes": 25028
+  },
+  {
+   "path": "/assets/books/415-spine.jpg",
+   "sha256": "9313b7651d0139468ed84e93e408163d054e307ecc4a72202104a214940f5950",
+   "bytes": 5579
+  },
+  {
+   "path": "/assets/books/415-back.jpg",
+   "sha256": "8c0a5106cf59cd3380816d64e84b74a640a6ba7e905c0197b4b06e894f2f68b5",
+   "bytes": 22731
+  },
+  {
+   "path": "/assets/books/420-cover.jpg",
+   "sha256": "965cf67dd096186a18c6e902fe444b75208f93bed91869ad05313dc7da313672",
+   "bytes": 57716
+  },
+  {
+   "path": "/assets/books/419-cover.jpg",
+   "sha256": "e80569ab9783ec762553a0b93e74e69dedae82e492b184e983a5be196c43824c",
+   "bytes": 22982
+  },
+  {
+   "path": "/assets/books/418-cover.jpg",
+   "sha256": "9e1ce9686d27a35391029f87a3e22b4778d4845fd4c8f4532f60e6fa5513d473",
+   "bytes": 53996
+  },
+  {
+   "path": "/assets/books/413-cover.jpg",
+   "sha256": "9188bda0095d3cec68497f8d4e305926e674211566d305bf15fa036e37ac7cc9",
+   "bytes": 33585
+  },
+  {
+   "path": "/assets/books/412-cover.jpg",
+   "sha256": "f5e92faed3450c58527ea1bc1d9e8bd561acd8426d66bf5d952f00a602351da7",
+   "bytes": 31733
+  },
+  {
+   "path": "/assets/books/414-cover.jpg",
+   "sha256": "16377482feee76dce605627bbade4c5de7ca1fdcf6cb45c961214e4f6c4aeaf6",
+   "bytes": 38719
+  },
+  {
+   "path": "/assets/books/410-cover.jpg",
+   "sha256": "c8ef12ccac3ce97fc72d8a1636246b5b59b65b697c8b3dfcc27a283e18a972c1",
+   "bytes": 109374
+  },
+  {
+   "path": "/assets/books/410-spine.jpg",
+   "sha256": "87cf3ef016d39733277eb9bf69d72f0142ccc89e68618ba2a067f52deba01926",
+   "bytes": 6153
+  },
+  {
+   "path": "/assets/books/410-back.jpg",
+   "sha256": "28cc156a5f6c7688349b13ea2473a6722d5b7624700038920494b60a7ca65111",
+   "bytes": 119968
+  },
+  {
+   "path": "/assets/books/409-cover.jpg",
+   "sha256": "e2f56827615d2a346ef7d979e50bdc28c31a9da5373c76c1550a77d68436549e",
+   "bytes": 113715
+  },
+  {
+   "path": "/assets/books/409-spine.jpg",
+   "sha256": "6555c4b37c5e219dea71c2d09f6077503adf16a87cc9a7e2cf5b32e2ba301160",
+   "bytes": 6536
+  },
+  {
+   "path": "/assets/books/409-back.jpg",
+   "sha256": "ccfbf344f5dd7cea28f2c1be2874188c23d6d5bf5f129778d3971ed12c1a980c",
+   "bytes": 127107
+  },
+  {
+   "path": "/assets/books/407-cover.jpg",
+   "sha256": "a133d7e3f0683c3c7aa67f902675b6fd398ace7052009ce63af013d4caad78b5",
+   "bytes": 125219
+  },
+  {
+   "path": "/assets/books/407-spine.jpg",
+   "sha256": "125f745eb27cb4418ec0bfa5b495b3ec614d86a1ec06698c1d6677980f0c3eae",
+   "bytes": 9207
+  },
+  {
+   "path": "/assets/books/407-back.jpg",
+   "sha256": "7379393e47ae709af5152bf9d193216f9ae5bf236d065da0b2272849c3f4bac0",
+   "bytes": 110547
+  },
+  {
+   "path": "/assets/books/408-cover.jpg",
+   "sha256": "393424a0e09b2371101a340e0eb5cac4dc8954a3c141123a45cab0a2719a1021",
+   "bytes": 167789
+  },
+  {
+   "path": "/assets/books/408-spine.jpg",
+   "sha256": "807f3887fe0c7aa59a8c9cbddb5dfd9f7e0eeba360bf3424935a6158b7a814b3",
+   "bytes": 9171
+  },
+  {
+   "path": "/assets/books/408-back.jpg",
+   "sha256": "549c3efd59d82beb98c7939a677d7cedb441f1b47b935b1e140b5d27060960b8",
+   "bytes": 118991
+  },
+  {
+   "path": "/assets/books/406-cover.jpg",
+   "sha256": "3493c13faa2e427005b64557636a387658f6a75ec848abd4dd132717f9838058",
+   "bytes": 136281
+  },
+  {
+   "path": "/assets/books/406-spine.jpg",
+   "sha256": "f692b3ace0b98d890ded592f5f7df4e67feb8a145393e2fa283576e8b5c18d01",
+   "bytes": 4825
+  },
+  {
+   "path": "/assets/books/406-back.jpg",
+   "sha256": "443d8941979857146860df3fb80196abb165b11ae85beb9948273f24c617e625",
+   "bytes": 27567
+  },
+  {
+   "path": "/assets/books/405-cover.jpg",
+   "sha256": "fdfddbbad0bc869ac9a5ebd099638165e440d8baebaa65a6ced668d8300272b3",
+   "bytes": 106613
+  },
+  {
+   "path": "/assets/books/405-spine.jpg",
+   "sha256": "4c4347ff3f149ec2b162c869d264a09380a30a28d4520bc4cba1e47f294c6a63",
+   "bytes": 5853
+  },
+  {
+   "path": "/assets/books/405-back.jpg",
+   "sha256": "f140d89ae48a2f96a47f4cc07d9f917203c635c287038265d2db58ac70f27d18",
+   "bytes": 118371
+  },
+  {
+   "path": "/assets/books/404-cover.jpg",
+   "sha256": "458db562676791dc535260f5a92913f4bcb76fe0af3799e78fe2f585dbbfbe2d",
+   "bytes": 106825
+  },
+  {
+   "path": "/assets/books/404-spine.jpg",
+   "sha256": "7200a6ee4ff4856e6611e984796271908b31a55f70f748ba6f9c5f5f3420108d",
+   "bytes": 6308
+  },
+  {
+   "path": "/assets/books/404-back.jpg",
+   "sha256": "195da6a545468a1b80d2e6267ead5e0c62f368a1926c4462a15e67fc5ccf99d8",
+   "bytes": 122635
+  },
+  {
+   "path": "/assets/books/401-cover.jpg",
+   "sha256": "c0c27c6477a4e417b4e3da51fbbee98ec4de17a60bd62a7e4dca231f27a65f4d",
+   "bytes": 133335
+  },
+  {
+   "path": "/assets/books/401-back.jpg",
+   "sha256": "33eeacfd4a835a6fe57b781ef4991003fbf4b50a2a2ba5646580b0527fe58422",
+   "bytes": 24495
+  },
+  {
+   "path": "/assets/books/448-cover.jpg",
+   "sha256": "501d9880c888b1633be844dc72df53bdf9a35f0873fdfba1d8e8af06d36f864b",
+   "bytes": 26329
+  },
+  {
+   "path": "/assets/books/722-cover.jpg",
+   "sha256": "ccfe21179681006343a182d500e6fec84281e70b70bace0af0d50e19f3eb723c",
+   "bytes": 31865
+  },
+  {
+   "path": "/assets/books/720-cover.jpg",
+   "sha256": "7b1bbb2c28454bc6292b38ed8d4cdef9557b18bc945d78f2abd5a5b54154b69e",
+   "bytes": 23710
+  },
+  {
+   "path": "/assets/books/719-cover.jpg",
+   "sha256": "11756b4aacb36739326cf3db67d5675859cff82345d11749043b6d80fed5aeb5",
+   "bytes": 42745
+  },
+  {
+   "path": "/assets/books/718-cover.jpg",
+   "sha256": "553aa66e8c458ec84c516422f79cbfe0ea17d643a938ecb4f6e50ffefc00efac",
+   "bytes": 42026
+  },
+  {
+   "path": "/assets/books/717-cover.jpg",
+   "sha256": "60c264d2113fb39b832c2f9d7df12e88485aaaaa5ce4d46b219f5aa50a816c6a",
+   "bytes": 48633
+  },
+  {
+   "path": "/assets/books/716-cover.jpg",
+   "sha256": "63300520bae6957f79bcc05cb50b9c5af15ee037a8a036f38eeb61f8aa2a7d0e",
+   "bytes": 26568
+  },
+  {
+   "path": "/assets/books/715-cover.jpg",
+   "sha256": "725d286a096b298b2f505c1b1e104b12212dbab627a66bc9b22812244eef931c",
+   "bytes": 49877
+  },
+  {
+   "path": "/assets/books/714-cover.jpg",
+   "sha256": "a8b19cf96b46d81780701a9a3fe14e408314f9a4823419865882d58892e5c1fe",
+   "bytes": 50000
+  },
+  {
+   "path": "/assets/books/713-cover.jpg",
+   "sha256": "4bb9eaed9f38aa73d7d26d7a85362c54fa431fdd1eee9ae9ea7f383fc98ae978",
+   "bytes": 14478
+  },
+  {
+   "path": "/assets/books/713-spine.jpg",
+   "sha256": "2e355518d5948ad7e27c603eb92c4256e03fb44c948b71dccc09b86758368dae",
+   "bytes": 3819
+  },
+  {
+   "path": "/assets/books/713-back.jpg",
+   "sha256": "dbe4904d1537b0215fced498acc41f9bf090f3c18b908b4741c82d73f13c38c2",
+   "bytes": 13825
+  },
+  {
+   "path": "/assets/books/712-cover.jpg",
+   "sha256": "2f611a2d97fa1e7d96081d2a35b34f68afb0c80ba56f8bca78eb0c8d246f8b63",
+   "bytes": 21587
+  },
+  {
+   "path": "/assets/books/711-cover.jpg",
+   "sha256": "f01adc41179c347e0fc9e342ac686e2c6e77492fa45a04f185854720a004a51b",
+   "bytes": 16266
+  },
+  {
+   "path": "/assets/books/710-cover.jpg",
+   "sha256": "05f6e115830d2710cd48149f7ad7ed5cbe1e522a29777939ba9c04a6c7a4c74b",
+   "bytes": 23302
+  },
+  {
+   "path": "/assets/books/616-cover.jpg",
+   "sha256": "19a53446c8f3a5c5c64fc33421b504b503fdd39626bce3b25f84a1b5853f1937",
+   "bytes": 37291
+  },
+  {
+   "path": "/assets/books/709-cover.jpg",
+   "sha256": "e8fea2ed0a67f1f8ca6bd4442e9e4df11c2ae5d306757638c5ff7716057cbf9b",
+   "bytes": 29722
+  },
+  {
+   "path": "/assets/books/708-cover.jpg",
+   "sha256": "891e12f71eebb5feffcf338a189633f7ad61a229e204695de1db18965235f7e4",
+   "bytes": 33376
+  },
+  {
+   "path": "/assets/books/707-cover.jpg",
+   "sha256": "86b9e90b52bcbffd0b0ba3432a2e88a8e1471f3860b636361262dbcdbbd3e5aa",
+   "bytes": 26572
+  },
+  {
+   "path": "/assets/books/700-cover.jpg",
+   "sha256": "cefa380b9c05bed3f602ad9616dc34a7f3de157388ef92dc957317d04d03a59c",
+   "bytes": 15475
+  },
+  {
+   "path": "/assets/books/706-cover.jpg",
+   "sha256": "3389c05a9f4e64881f24b1a72c34006c12afe5f4b440e4120c002f9b25223312",
+   "bytes": 16105
+  },
+  {
+   "path": "/assets/books/703-cover.jpg",
+   "sha256": "79764621a685b640d66576e8e86df47db4222cbcec9104914028fe0c84f047b8",
+   "bytes": 19220
+  },
+  {
+   "path": "/assets/books/702-cover.jpg",
+   "sha256": "dcb2ebf8a41c7c934daec1e819e934ff1bdd22118dd5d45cec024affa1a8fb9a",
+   "bytes": 19826
+  },
+  {
+   "path": "/assets/books/699-cover.jpg",
+   "sha256": "0513cddc876eb841b285757325347256777b1a59a760de9d48ba5900ed57ed51",
+   "bytes": 23354
+  },
+  {
+   "path": "/assets/books/697-cover.jpg",
+   "sha256": "4a2f44292146ddd9bd4f040d51bcc9da41e3643a754c405c9fec25c168c35b5a",
+   "bytes": 38102
+  },
+  {
+   "path": "/assets/books/698-cover.jpg",
+   "sha256": "82c836ffb2a21a63dace5d04e6f55a326e8c3991247b95dd9633b32eccdebaf6",
+   "bytes": 20793
+  },
+  {
+   "path": "/assets/books/696-cover.jpg",
+   "sha256": "69663b73ff16b77f0e588258a911fd37a410558265d1f78475071cdf9716869d",
+   "bytes": 30127
+  },
+  {
+   "path": "/assets/books/696-spine.jpg",
+   "sha256": "5c5da9f1f882be1fe8e7f05276ff09b1abc0bcc841698025d66fa27442be4d43",
+   "bytes": 4497
+  },
+  {
+   "path": "/assets/books/696-back.jpg",
+   "sha256": "6cf9512e3da22d20c12fa79077a5cc6cc09d48438aefc6a04a92d7a479631c31",
+   "bytes": 25116
+  },
+  {
+   "path": "/assets/books/695-cover.jpg",
+   "sha256": "3dd7095bb3b87c620c35cc9e1a30cc4ae19d8ceea43439a1073bf9933c388181",
+   "bytes": 46991
+  },
+  {
+   "path": "/assets/books/691-cover.jpg",
+   "sha256": "9e7300183877731e4f7d05b012d586f3376fa184cad6bbf3d1b9f921d5e66b71",
+   "bytes": 29512
+  },
+  {
+   "path": "/assets/books/691-spine.jpg",
+   "sha256": "102e0c5ed0b76bf5da1a31de9a1bbe206e7cb3b2f7d9b9e56eede1006fe1cca2",
+   "bytes": 4449
+  },
+  {
+   "path": "/assets/books/691-back.jpg",
+   "sha256": "55b078866f2418dfbca6589538ec9e0e2b1b0e051d153def712be5bb12c2a5e0",
+   "bytes": 22698
+  },
+  {
+   "path": "/assets/books/694-cover.jpg",
+   "sha256": "f4cea1969a8549f0a46f7b4322931ae579feaac9dbd06f034cb451054c4085f5",
+   "bytes": 38139
+  },
+  {
+   "path": "/assets/books/693-cover.jpg",
+   "sha256": "dfb3e9e9dcd0089cc8a06b04184a6cd2f19c76b92b7be304c6f84ee9f3c0cc31",
+   "bytes": 35184
+  },
+  {
+   "path": "/assets/books/692-cover.jpg",
+   "sha256": "7135db531d4a2144236e839ba224c898b17fa17a28c591b1719d00ae1fecc9b1",
+   "bytes": 38759
+  },
+  {
+   "path": "/assets/books/690-cover.jpg",
+   "sha256": "ebfb94659bb963d36b9d870c00deadf65af92cfae94c4a87af98ac78635fcdf5",
+   "bytes": 27853
+  },
+  {
+   "path": "/assets/books/689-cover.jpg",
+   "sha256": "ece0b136b31cf4c33a4defb821e293253944c16ac712a670790cec7b5bdf6402",
+   "bytes": 31084
+  },
+  {
+   "path": "/assets/books/686-cover.jpg",
+   "sha256": "4cbfbac302c2b75e007d2831c91c50d366d1555fdc50b1f71cdf9a88ba48ce96",
+   "bytes": 23477
+  },
+  {
+   "path": "/assets/books/684-cover.jpg",
+   "sha256": "695b093457e451e89dc699d02100c51efab1b8bc0a1d42f987c2e799ca0869c6",
+   "bytes": 26733
+  },
+  {
+   "path": "/assets/books/684-spine.jpg",
+   "sha256": "d27d432d29af9a61f6026e3b8312c43808fc6346030ea6918d02431a937cbd9b",
+   "bytes": 5039
+  },
+  {
+   "path": "/assets/books/684-back.jpg",
+   "sha256": "14b0e3b9a3d91dd0144086064d1ee74c939f97b37297e0f2ef0bbbfd1e8fe95b",
+   "bytes": 17636
+  },
+  {
+   "path": "/assets/books/723-cover.jpg",
+   "sha256": "74ea18fc8214f81e5b9f8c582d7237387824b7dc1f6ac51b4eb0f4dfaeb3c45f",
+   "bytes": 31134
+  }
+ ]
+}

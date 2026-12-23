@@ -1,0 +1,1 @@
+{"$schema":"https://openapi.vercel.sh/vercel.json","headers":[{"headers":[{"key":"Cache-Control","value":"public, max-age=31536000, immutable"}],"source":"/assets/(.*)"},{"headers":[{"key":"Cache-Control","value":"public, max-age=300"}],"source":"/data/(.*)"}],"rewrites":[{"destination":"/api/go?isbn=:isbn","source":"/go/:isbn"}]}

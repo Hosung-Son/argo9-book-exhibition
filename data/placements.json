@@ -1,0 +1,2433 @@
+{
+ "schemaVersion": 1,
+ "copyCountNote": "진열 총 권수(6,241권)는 클라이언트 배치 알고리즘이 실행 시 계산한다. 원본 데이터의 displayQty는 전부 0이라 권별 복본 수는 지어내지 않고 copies=null로 둔다.",
+ "shelves": [
+  {
+   "shelfId": "house-봄봄스쿨",
+   "name": "봄봄스쿨 전용 서가",
+   "kind": "house",
+   "seed": true,
+   "levels": [
+    {
+     "level": 1,
+     "slots": [
+      {
+       "isbn": "9791158952082",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "8809332974766",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "가정 살림"
+      },
+      {
+       "isbn": "8809332974759",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "가정 살림"
+      },
+      {
+       "isbn": "9791158952075",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "9791158952068",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "9791158952051",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "9791158952044",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "예술"
+      },
+      {
+       "isbn": "9791158952037",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "예술"
+      },
+      {
+       "isbn": "9791158952013",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "9791158952006",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "9791158951870",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "어린이"
+      },
+      {
+       "isbn": "9791158951979",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "9791158951962",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "9791158951993",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "어린이"
+      },
+      {
+       "isbn": "9791158951900",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "어린이"
+      },
+      {
+       "isbn": "9791158951887",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "어린이"
+      },
+      {
+       "isbn": "9791158951894",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "어린이"
+      },
+      {
+       "isbn": "9791158951948",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "9791158951931",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "9791158951924",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "9791158951863",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "8809332974735",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "어린이"
+      },
+      {
+       "isbn": "9791158951849",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "8809332974728",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "8809332974711",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "예술"
+      },
+      {
+       "isbn": "8809332974698",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332974681",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332974674",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332974650",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332974667",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "8809332974643",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "8809332974612",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "8809332974605",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "8809332974599",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "8809332974582",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "예술"
+      },
+      {
+       "isbn": "8809332974575",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "예술"
+      },
+      {
+       "isbn": "8809332974568",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "예술"
+      },
+      {
+       "isbn": "8809332974544",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "8809332974551",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "9791158951856",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "9791158951825",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "9791158951818",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "9791158951801",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "9791158951795",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "8809332974537",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "9791158951788",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "자기계발"
+      },
+      {
+       "isbn": "9791158951771",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "9791185070629",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "역사"
+      },
+      {
+       "isbn": "8809332974490",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "8809332974483",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "8809332974476",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "예술"
+      },
+      {
+       "isbn": "8809332974469",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "예술"
+      },
+      {
+       "isbn": "8809332974452",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "예술"
+      },
+      {
+       "isbn": "8809332974445",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "예술"
+      },
+      {
+       "isbn": "8809332974438",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "예술"
+      },
+      {
+       "isbn": "8809332974421",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "8809332974414",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "8809332974407",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "8809332974377",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "8809332974391",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "8809332974384",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "8809332974360",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "9791158951702",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "9791158951733",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "9791158951726",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "9791158951719",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "8809332974308",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "9791158951757",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332974292",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332974261",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332974285",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "8809332974278",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "8809332974254",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "8809332974247",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "어린이"
+      },
+      {
+       "isbn": "8809332974209",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "어린이"
+      },
+      {
+       "isbn": "8809332974353",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "9791158951740",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "예술"
+      },
+      {
+       "isbn": "9791158951696",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "9791158951689",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "8809332973646",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "8809332974162",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "8809332974155",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "예술"
+      },
+      {
+       "isbn": "8809332974148",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "9791158951672",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "9791158951665",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "8809332974100",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "어린이"
+      },
+      {
+       "isbn": "8809332974094",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "8809332972380",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332972366",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "9791158951634",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "8809332973677",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "어린이"
+      },
+      {
+       "isbn": "8809332973660",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "어린이"
+      },
+      {
+       "isbn": "8809332973639",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "어린이"
+      },
+      {
+       "isbn": "9791158951627",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "8809332973622",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "8809332973615",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "8809332973486",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "어린이"
+      },
+      {
+       "isbn": "8809332973578",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "어린이"
+      },
+      {
+       "isbn": "8809332973561",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332973554",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332973479",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "8809332973462",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332973448",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "어린이"
+      },
+      {
+       "isbn": "8809332973431",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "어린이"
+      },
+      {
+       "isbn": "8809332973424",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "어린이"
+      },
+      {
+       "isbn": "8809332973417",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "어린이"
+      },
+      {
+       "isbn": "8809332973400",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "예술"
+      },
+      {
+       "isbn": "8809332973394",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332973387",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332973370",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332973363",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332973356",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "어린이"
+      },
+      {
+       "isbn": "8809332973349",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "어린이"
+      },
+      {
+       "isbn": "8809332973332",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332973325",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332973318",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332973288",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332973271",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332973264",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332973257",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332973240",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "8809332973233",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332973226",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332973219",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "8809332973103",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "어린이"
+      },
+      {
+       "isbn": "8809332973189",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332973172",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332973165",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332973158",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332973141",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332973134",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332973127",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332973110",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "어린이"
+      },
+      {
+       "isbn": "8809332973097",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "어린이"
+      },
+      {
+       "isbn": "8809332973080",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "어린이"
+      },
+      {
+       "isbn": "8809332973073",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "어린이"
+      },
+      {
+       "isbn": "8809332973066",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "어린이"
+      },
+      {
+       "isbn": "8809332973059",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "어린이"
+      },
+      {
+       "isbn": "8809332973042",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "어린이"
+      },
+      {
+       "isbn": "8809332972892",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "어린이"
+      },
+      {
+       "isbn": "8809332973028",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332973011",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "8809332972953",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "8809332973035",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "8809332973004",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332972991",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332972908",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332972885",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "어린이"
+      },
+      {
+       "isbn": "8809332972878",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "어린이"
+      },
+      {
+       "isbn": "8809332972861",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "어린이"
+      },
+      {
+       "isbn": "8809332972854",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "어린이"
+      },
+      {
+       "isbn": "8809332972847",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332972830",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "어린이"
+      },
+      {
+       "isbn": "8809332972823",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332972816",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "예술"
+      },
+      {
+       "isbn": "8809332972809",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "8809332972793",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "8809332972786",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "8809332972137",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "어린이"
+      },
+      {
+       "isbn": "9791158951597",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "8809332972472",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "8809332972465",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332972458",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332972441",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332972434",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332972489",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332972762",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "8809332972748",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "8809332972403",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332972397",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332972670",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332972069",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "8809332972625",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "예술"
+      },
+      {
+       "isbn": "8809332972618",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "예술"
+      },
+      {
+       "isbn": "8809332972519",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332972502",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "9791158951528",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "9791158951474",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "9791158951467",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332972656",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "9791158951481",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332972373",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "9791158951443",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "9791158951436",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332972311",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "어린이"
+      },
+      {
+       "isbn": "8809332972304",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332972298",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332972281",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "8809332972274",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "9791158951375",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "9791158951344",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "어린이"
+      },
+      {
+       "isbn": "9791158951337",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "8809332972229",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "8809332972205",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "8809332972199",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "8809332972182",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "9791158951306",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "9791158951283",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "어린이"
+      },
+      {
+       "isbn": "9791158951276",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "9791158951252",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "9791158951238",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "9791158951030",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "9791158951221",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "가정 살림"
+      },
+      {
+       "isbn": "9791158951214",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "9791158951160",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "8809332972151",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "9791158951184",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "8809332972144",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "9791158951122",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "9791158951115",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "9791158951108",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "9791158951092",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "9791158951085",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "9791158951139",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "9791158950996",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "9791185423272",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "8809332972120",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "9791158950972",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "어린이"
+      },
+      {
+       "isbn": "9791158950958",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "어린이"
+      },
+      {
+       "isbn": "9791158950934",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "9791158950927",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "9791158950910",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "9791158950903",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "9791158950859",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "9791158950835",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "9791158950828",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "9791158950811",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "9791158950774",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "9791158950743",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "9791158950705",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "9791158950644",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "8809332972052",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332972045",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "9791158950637",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "9791158950620",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "9791158951146",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "어린이"
+      },
+      {
+       "isbn": "9791158951290",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "9791158950590",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "8809332972038",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "8809332972014",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "9791158950514",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "8809332971994",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "9791158950446",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "8809332971925",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "8809332971918",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "9791158950439",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "어린이"
+      },
+      {
+       "isbn": "9791158950422",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "어린이"
+      },
+      {
+       "isbn": "9791158950415",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "어린이"
+      },
+      {
+       "isbn": "9791158950408",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "어린이"
+      },
+      {
+       "isbn": "8809332971901",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "8809332971895",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "8809332971888",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "9791158950262",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "9791158950255",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "8809332971871",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "8809332971864",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "9791158950231",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332971833",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "9791158950200",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "8809332971796",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "8809332971819",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "8809332971710",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "8809332971680",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332971666",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332971659",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332971642",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332971635",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332971628",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332971611",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332971604",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332971598",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332971581",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332971574",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332971567",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332971550",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "8809332971543",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332971536",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "9791158950149",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "가정 살림"
+      },
+      {
+       "isbn": "9791158950132",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "가정 살림"
+      },
+      {
+       "isbn": "9791158950095",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "9791158950088",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "9791158950033",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "9791158950064",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "9791185423975",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "어린이"
+      },
+      {
+       "isbn": "8809332971390",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "9791185423968",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "8809332971314",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332971307",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "9791185423906",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "9791185423845",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "예술"
+      },
+      {
+       "isbn": "9791185423715",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "9791185423760",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "9791185423753",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "9791185423746",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "9791185423708",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "어린이"
+      },
+      {
+       "isbn": "9791185423623",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "자연과학"
+      },
+      {
+       "isbn": "9791185423579",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "9791185423593",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "9791185423456",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "9791185423371",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "8809332971826",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "9791185423425",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "9791185423418",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "8809332971239",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "자기계발"
+      },
+      {
+       "isbn": "8809332971765",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "9791185423388",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "9791185423364",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "9791185423340",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "9791185423333",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "9791185423227",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "어린이"
+      },
+      {
+       "isbn": "9791185423197",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "9791185423173",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "9791185423166",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "9791185423142",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "9791185423128",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "9791185423104",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "9791185423081",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "9791185423067",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "어린이"
+      },
+      {
+       "isbn": "9791185423050",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "어린이"
+      },
+      {
+       "isbn": "9791185423012",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "8809332971215",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "자기계발"
+      },
+      {
+       "isbn": "9791185423005",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "9791195014521",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "어린이"
+      },
+      {
+       "isbn": "8809332972076",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "8809332973547",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "어린이"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "shelfId": "house-a9press",
+   "name": "a9press 전용 서가",
+   "kind": "house",
+   "seed": true,
+   "levels": [
+    {
+     "level": 1,
+     "slots": [
+      {
+       "isbn": "8809332974186",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "8809332973455",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "건강 취미"
+      },
+      {
+       "isbn": "8809332972779",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "에세이"
+      },
+      {
+       "isbn": "9791158951573",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "어린이"
+      },
+      {
+       "isbn": "8809332972731",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "8809332972717",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "어린이"
+      },
+      {
+       "isbn": "9791158951450",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "예술"
+      },
+      {
+       "isbn": "8809332972571",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332972342",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "8809332972335",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "9791158951511",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "유아"
+      },
+      {
+       "isbn": "9791158951429",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "인문"
+      },
+      {
+       "isbn": "9791158951412",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "에세이"
+      },
+      {
+       "isbn": "9791158951405",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "에세이 시"
+      },
+      {
+       "isbn": "9791158951368",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      },
+      {
+       "isbn": "9791158951351",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "예술"
+      },
+      {
+       "isbn": "8809332973493",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": "예술"
+      },
+      {
+       "isbn": "8809332974087",
+       "copies": null,
+       "display": "spine",
+       "rank": null,
+       "category": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
