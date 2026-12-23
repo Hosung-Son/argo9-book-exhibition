@@ -26,6 +26,7 @@ curl -fsSL https://raw.githubusercontent.com/Hosung-Son/argo9-book-exhibition/ma
    (`sudo bash scripts/install-vm.sh 8000`)
 
 어느 방식이든 기본 책은 우리 책 343종 전부로 시작하고, 자기 책은 그 위에 추가한다.
+내부 시스템을 외부 전시장에 연결하는 방법은 [`docs/external-connection.md`](docs/external-connection.md)에 있다.
 
 ## 구조
 
