@@ -1298,7 +1298,7 @@ function isSafeImageData(v){
 }
 function isUsableImage(v){
   return isSafeImageData(v)||(typeof v==="string"&&
-    /^(\/bstore\/)?assets\/books\/\d{2,3}-(cover|spine|back)\.(webp|jpg)$/.test(v));
+    /^(\.\.\/|\/bstore\/|\/)?assets\/books\/\d{2,3}-(cover|spine|back)\.(webp|jpg)$/.test(v));
 }
 function missingText(b){
   var m=(b&&b.missing)||[];
