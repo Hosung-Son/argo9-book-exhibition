@@ -1948,6 +1948,17 @@ var sceneryTex=canvasTex(512,320,function(g,w,h){
     new THREE.MeshStandardMaterial({map:signTex("비상구 EXIT"),emissive:0x1a7a3a,emissiveIntensity:0.7,roughness:0.6}));
   exit.position.set(0,2.45,0.05);g.add(exit);
 })();
+/* 소방시설: 소화기·화재경보기·스프링클러 */
+(function fireSafety(){
+  var red=new THREE.MeshStandardMaterial({color:0xc1272d,roughness:0.45});
+  [[-ROOM.w/2+0.35,ROOM.d/2-0.35],[ROOM.w/2-0.35,-ROOM.d/2+0.35]].forEach(function(pt){
+    cyl(0.09,0.09,0.42,red,pt[0],0.21,pt[1],scene,16);
+    cyl(0.02,0.02,0.12,M.black,pt[0],0.48,pt[1],scene,8);
+  });
+  var alarm=new THREE.Mesh(new THREE.BoxGeometry(0.22,0.3,0.06),red);
+  alarm.position.set(1.0,1.5,ROOM.d/2-0.08);scene.add(alarm);
+  for(var x=-4;x<=4;x+=2)cyl(0.05,0.09,0.08,M.black,x,ROOM.h-0.05,0,scene,12);
+})();
 /* 포스터 + 시계 */
 function poster(x,y,z,rotY,tex){
   var g=new THREE.Group();g.position.set(x,y,z);g.rotation.y=rotY;scene.add(g);
