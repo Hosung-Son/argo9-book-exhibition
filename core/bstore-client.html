@@ -751,7 +751,7 @@ render();
 
 <section id="welcome" class="panel" aria-label="서점 안내">
   <h1>기차 북카페에서<br><em>책장 사이를</em> 걸어요</h1>
-  <p>전시장의 <b>절반 면적</b>으로 줄인 작은 서점 겸 북카페, <b>기차 객차</b>예요. 벽쪽 서가 18대(카테고리 16대 + 봄봄스쿨·a9press 전용 2대)에 고유 도서 <b id="welcomeCount">20종</b>을 꽂고, 가운데는 창가 부스·카페 테이블 좌석으로 비웠어요. 진열 수량은 <b id="welcomeCopies">총 6,241권</b>예요. 입구는 <b>봄봄역 역사</b>예요. 서점거리 1층에서 엘리베이터를 타고 내려오면 개찰구 뒤 문이 열리고, 승강장 표시를 따라 들어오면 <b>프론트 진열</b> 봄봄스쿨 신간 10종(출판일 순, 표지 실이미지)이 있고, 책을 누르면 Yes24 제휴 페이지가 새 탭으로 열려요. 카페 천장 레일로는 <b>작은 기차</b>가 지나가고, 개찰구 옆 <b>역무원 직원</b>, 산타 복장 안내인 <b>봄이</b>, 봄이보다 작은 <b>요정 직원들</b>, 계산대 <b>결제 근무자</b>와 a1bbs Muse 게시판 새 글을 가져오는 <b>방명록</b>이 맞이하고, 가운데에는 봄봄스쿨 도서만 쌓은 <b>크리스마스 책 트리</b>가 있어요. 동쪽에는 입점할 수 있는 <b>빈 서가</b>도 마련했어요. 월드 채팅으로 접속한 손님은 아바타로 나타나요.</p>
+  <p>엘리베이터 문을 열면 <b>나만의 책장</b>이 있는 <b>책읽는 쉼터</b>예요. 우리 책 <b id="welcomeCount">20종</b>이 꽂혀 있고, 책을 누르면 바로 볼 수 있어요.</p>
   <div class="keys">
     <div><b>걷기</b>W A S D · 방향키<br>휴대폰은 왼쪽 조이스틱</div>
     <div><b>엘리베이터 입구</b>서점거리 1F ↔ 지하서점 B1<br>개찰구 뒤 문 · 역무원 직원</div>
@@ -762,7 +762,7 @@ render();
     <label for="worldName">월드 채팅 이름</label>
     <input id="worldName" type="text" maxlength="12" placeholder="서점손님" autocomplete="off" aria-label="월드 채팅 이름, 비우면 서점손님">
   </div>
-  <button id="enterBtn">엘리베이터 문 열고 들어가기</button>
+  <button id="enterBtn">엘리베이터 열고 쉼터로</button>
 </section>
 
 <aside id="bookPanel" class="panel" aria-label="책 정보">
@@ -1084,7 +1084,7 @@ render();
 <section id="elevatorPanel" class="panel modal" aria-label="엘리베이터 층 선택">
   <button class="x" data-close="elevatorPanel" aria-label="엘리베이터 안내 닫기">✕</button>
   <h2>엘리베이터</h2>
-  <p class="sub">개찰구 뒤 엘리베이터가 서점거리 1층과 봄봄스쿨 지하서점 B1을 이어요. 서점거리에서 서점을 보고 들어오면 이 문이 열리며 지하서점으로 뿅 이동해요.</p>
+  <p class="sub">엘리베이터 문을 열면 나만의 책장이 있는 책읽는 쉼터로 이어져요.</p>
   <div class="floorBtns">
     <button id="floorB1Btn" type="button">B1 · 봄봄스쿨 지하서점<small>현재 층 · 문 열고 서점 보기</small></button>
     <button id="floorStreetBtn" type="button">1F · 서점거리<small>a1bbs.com/3d로 이동하기 ↗</small></button>
@@ -3604,7 +3604,7 @@ var elevatorState=null;
     ind.position.set(0,2.72,z);if(i===0)ind.rotation.y=Math.PI;g.add(ind);
   });
   var streetSign=new THREE.Mesh(new THREE.PlaneGeometry(2.35,0.42),
-    new THREE.MeshStandardMaterial({map:signTex("엘리베이터 · 서점거리 1F ↔ 지하서점 B1"),roughness:0.78}));
+    new THREE.MeshStandardMaterial({map:signTex("엘리베이터 · 나만의 책장 쉼터"),roughness:0.78}));
   streetSign.position.set(0,3.08,4.76);streetSign.rotation.y=Math.PI;g.add(streetSign);
   /* 양쪽으로 열리는 문 */
   var doorL=box(0.86,2.32,0.07,doorM,-0.435,1.16,4.84,g);
@@ -4393,7 +4393,7 @@ var keys={},joyVec={x:0,y:0},tween=null,touring=false,tourIdx=0,tourWait=0;
 var welcome=document.getElementById('welcome');
 function dismissWelcome(){if(welcome.style.display!=='none')welcome.style.display='none';document.body.classList.add('entered');openElevatorDoors();}
 document.getElementById('enterBtn').addEventListener('click',function(){
-  dismissWelcome();toast("뿅! 엘리베이터가 B1 봄봄스쿨 지하서점에 도착했어요. 문이 열리면 개찰구를 지나 승강장 표시를 따라 들어오세요.");
+  dismissWelcome();toast("엘리베이터 문이 열렸어요. 나만의 책장 쉼터예요.");
   setTimeout(function(){
     postmanAnnounce("어서 오세요! 계산대 결제 근무자예요. 결제는 책을 눌러 Yes24 제휴 페이지에서 이뤄져요. 방명록에는 a1bbs 뮤즈 게시판 새 글이 올라와요.",
       "진열대로 안내",function(){guideTo('shelf');});
