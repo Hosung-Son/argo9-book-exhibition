@@ -1960,12 +1960,14 @@ for(var _bi=bombomRandomPool.length-1;_bi>0;_bi--){
   bombomRandomPool[_bi]=bombomRandomPool[_bj];bombomRandomPool[_bj]=_bt;}
 var bombomRandomPtr=0;
 function nextBombomRandom(){
+  if(!bombomRandomPool.length)return PUB_BOOKS[0];
   var b=bombomRandomPool[bombomRandomPtr%bombomRandomPool.length];bombomRandomPtr++;return b;
 }
 var unitGeo=new THREE.BoxGeometry(1,1,1);
 
 var unitPlaneGeo=new THREE.PlaneGeometry(1,1);
 function makeFeaturedMesh(book,width,height,depth){
+  if(!book)book=PUB_BOOKS[0];
   var side=mat(new THREE.Color(shade(book.c,-14).match(/\d+/g).reduce(function(a,v,i){return a+(+v<<(16-8*i));},0)),0.8);
   /* 표지·책등·뒷표지 모두 불투명 재질로 각 면에 따로 매핑한다.
      평면은 본체 면보다 살짝 앞에 두고 polygonOffset으로 깊이 경쟁(z-fighting)을 없앤다. */
