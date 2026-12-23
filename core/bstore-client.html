@@ -1322,6 +1322,8 @@ function rankLabel(b){return !b||!b.rank?"":(b.rank<=200?"Yes24 베스트셀러 
    goUrl이 없는 결손 도서(rank 204·252·273·357·395)는 null로 결손 표시를 유지한다. */
 function goLink(b){
   if(!b||!b.goUrl||!b.isbn)return null;
+  /* 정적 호스팅(GitHub Pages 등)에는 /go 서버가 없으므로 우리 사이트 주소로 보낸다 */
+  if(location.hostname!=="a1bbs.com")return "https://a1bbs.com/go/"+encodeURIComponent(b.isbn);
   return "/go/"+encodeURIComponent(b.isbn);
 }
 /* 프론트 신간 클릭: 제휴 링크 새 탭 (어드민은 상세·배치 화면 유지) */
