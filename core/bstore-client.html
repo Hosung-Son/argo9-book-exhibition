@@ -3310,6 +3310,19 @@ function poseMuse(m,phase,walk,time,gest){
   applyArm(rig.armL,armL);
   applyArm(rig.armR,armR);
 }
+function resolveBody(pos,r){
+  pos.x=Math.max(-ROOM.w/2+0.5,Math.min(ROOM.w/2-0.5,pos.x));
+  pos.z=Math.max(-ROOM.d/2+0.5,Math.min(ROOM.d/2-0.5,pos.z));
+  for(var i=0;i<colliders.length;i++){var c=colliders[i];
+    var nx=Math.max(c.x1,Math.min(c.x2,pos.x)),nz=Math.max(c.z1,Math.min(c.z2,pos.z));
+    var dx=pos.x-nx,dz=pos.z-nz,d2=dx*dx+dz*dz;
+    if(d2<r*r){
+      if(d2>0.000001){var d=Math.sqrt(d2);pos.x=nx+dx/d*r;pos.z=nz+dz/d*r;}
+      else{var l=pos.x-c.x1,rt=c.x2-pos.x,t=pos.z-c.z1,b=c.z2-pos.z,m=Math.min(l,rt,t,b);
+        if(m===l)pos.x=c.x1-r;else if(m===rt)pos.x=c.x2+r;else if(m===t)pos.z=c.z1-r;else pos.z=c.z2+r;}
+    }
+  }
+}
 function updateMuseGuide(dt,time){
   var m=museGuide3D;if(!m)return;
   var g=m.group;
@@ -3340,6 +3353,7 @@ function updateMuseGuide(dt,time){
       g.rotation.y=angleLerp(g.rotation.y,Math.atan2(dx,dz),Math.min(1,dt*5));
     }
   }
+  resolveBody(g.position,0.36);
   m.walkAmt=damp(m.walkAmt,walking?1:0,7,dt);
   /* 멈추면 먼저 손 흔들어 인사하고, 이어서 손짓으로 안내한다 */
   m.waveAmt=damp(m.waveAmt,(!walking&&m.waveT>0)?1:0,5,dt);
