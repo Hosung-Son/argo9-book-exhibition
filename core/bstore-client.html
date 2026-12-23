@@ -3315,6 +3315,7 @@ function resolveBody(pos,r){
   pos.x=Math.max(-ROOM.w/2+0.5,Math.min(ROOM.w/2-0.5,pos.x));
   pos.z=Math.max(-ROOM.d/2+0.5,Math.min(ROOM.d/2-0.5,pos.z));
   for(var i=0;i<colliders.length;i++){var c=colliders[i];
+    if(c.x2<-ROOM.w/2||c.x1>ROOM.w/2||c.z2<-ROOM.d/2||c.z1>ROOM.d/2)continue; /* 방 밖 옛 충돌체 무시 */
     var nx=Math.max(c.x1,Math.min(c.x2,pos.x)),nz=Math.max(c.z1,Math.min(c.z2,pos.z));
     var dx=pos.x-nx,dz=pos.z-nz,d2=dx*dx+dz*dz;
     if(d2<r*r){
