@@ -3,6 +3,18 @@
 공개 저장소본이다. 우리 책(봄봄스쿨·a9press) 343종만 포함하고, 다른 책의 데이터와 이미지는 넣지 않았다. 743종 전체 샘플은 Vercel 미리보기용으로 별도 유지한다.
 설계 정본: `../a1bbs-admin-json-publish-pipeline-design.md`
 
+## 가장 쉬운 설치
+
+버셀 버튼 하나로 배포:
+
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FHosung-Son%2Fargo9-book-exhibition)
+
+VM·서버에서는 한 줄:
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/Hosung-Son/argo9-book-exhibition/main/install.sh | bash
+```
+
 ## 제안·설치 방법
 
 이 프로젝트는 그대로 받아서 세 가지로 쓸 수 있다. 자세한 방법은
