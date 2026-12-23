@@ -7683,5 +7683,12 @@ window.worldChatDebug=function(){
 };
 })();
 </script>
+<script>
+(function(){var el=document.getElementById('worldName');if(el&&!el.value){
+  var a=['봄','달','별','구름','바람','숲','바다','노을','새벽','햇살'];
+  var b=['손님','독자','여행자','책방지기','산책자','탐험가'];
+  el.value=a[Math.floor(Math.random()*a.length)]+b[Math.floor(Math.random()*b.length)]+Math.floor(10+Math.random()*90);
+}})();
+</script>
 </body>
 </html>
