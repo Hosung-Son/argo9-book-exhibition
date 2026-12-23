@@ -562,6 +562,8 @@
   @media (prefers-reduced-motion:reduce){
     *{transition:none!important}
   }
+  #bookImages,#bookFor,#alsoList,.alsoLabel,#editShelfBtn,#gotoBtn{display:none!important}
+  #bookDesc{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 </style>
 </head>
 <body>
@@ -1465,7 +1467,7 @@ renderer.toneMappingExposure=1.12;
 var scene=new THREE.Scene();
 scene.background=new THREE.Color(0x2a2118);
 scene.fog=new THREE.Fog(0x2a2118,18,34);
-var camera=new THREE.PerspectiveCamera(62,1,0.1,45);
+var camera=new THREE.PerspectiveCamera(55,1,0.1,45);
 
 var hemi=new THREE.HemisphereLight(0xfff3e0,0x6b543a,0.95);scene.add(hemi);
 var sun=new THREE.DirectionalLight(0xffe8c4,1.9);
@@ -4362,7 +4364,7 @@ publishBookStats();
 
 await loadStep(92,"엘리베이터와 안내를 준비하는 중이에요");
 /* ---------- 플레이어 / 조작 ---------- */
-var START={pos:new THREE.Vector3(0,1.62,4.98),look:new THREE.Vector3(0.25,1.8,-2.4)};
+var START={pos:new THREE.Vector3(0,1.62,4.35),look:new THREE.Vector3(0.15,1.65,-1.2)};
 var player={pos:START.pos.clone(),yaw:0,pitch:0,vel:new THREE.Vector3(),bob:0};
 function yawPitchTo(from,to){
   var dx=to.x-from.x,dy=to.y-from.y,dz=to.z-from.z;
