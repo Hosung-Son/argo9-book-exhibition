@@ -1852,7 +1852,7 @@ function cyl(rt,rb,h,material,x,y,z,parent,seg){
 }
 
 /* ---------- 방 ---------- */
-var ROOM={w:18,d:10.6,h:3.4}; /* 기차 객차형 작은 서점 겸 북카페: 기존 25×17m의 절반 이하 면적, 책 크기는 실측 유지 */
+var ROOM={w:11,d:8,h:2.9}; /* 아기자기한 작은 가게: 네 명 들어가면 꽉 차는 크기, 책 크기는 실측 유지 */
 var floor=new THREE.Mesh(new THREE.PlaneGeometry(ROOM.w,ROOM.d),
   new THREE.MeshStandardMaterial({map:floorTex,roughness:0.62}));
 floor.rotation.x=-Math.PI/2;floor.receiveShadow=true;scene.add(floor);
@@ -1860,7 +1860,7 @@ floor.rotation.x=-Math.PI/2;floor.receiveShadow=true;scene.add(floor);
 var ceil=new THREE.Mesh(new THREE.PlaneGeometry(ROOM.w,ROOM.d),M.ceil);
 ceil.rotation.x=Math.PI/2;ceil.position.y=ROOM.h;scene.add(ceil);
 /* 천장 보 */
-for(var bx=-8;bx<=8;bx+=2.67)box(0.14,0.16,ROOM.d,M.wood,bx,ROOM.h-0.08,0,scene,false);
+for(var bx=-5;bx<=5;bx+=2.5)box(0.14,0.16,ROOM.d,M.wood,bx,ROOM.h-0.08,0,scene,false);
 
 function wall(w,x,z,rotY){
   var g=new THREE.Group();g.position.set(x,0,z);g.rotation.y=rotY;scene.add(g);
@@ -1894,7 +1894,7 @@ var sceneryTex=canvasTex(512,320,function(g,w,h){
 (function windows(){
   var g=new THREE.Group();g.position.set(0,0,ROOM.d/2-0.06);g.rotation.y=Math.PI;scene.add(g);
   var paneM=new THREE.MeshStandardMaterial({map:sceneryTex,roughness:0.2,emissive:0xbfd9e2,emissiveIntensity:0.35,emissiveMap:sceneryTex});
-  [-7.4,-4.9,-2.55,2.55,4.9,7.4].forEach(function(x){
+  [-4.1,-2.05,2.05,4.1].forEach(function(x){
     var pane=new THREE.Mesh(new THREE.PlaneGeometry(1.85,1.15),paneM);
     pane.position.set(x,2.05,0.02);g.add(pane);
     box(2.0,0.1,0.09,M.woodDark,x,2.67,0.05,g,false);
@@ -1914,14 +1914,14 @@ var sceneryTex=canvasTex(512,320,function(g,w,h){
   box(0.05,2.55,0.06,M.woodDark,0,1.32,0.05,g,false);
   var sign=new THREE.Mesh(new THREE.PlaneGeometry(2.7,0.48),
     new THREE.MeshStandardMaterial({map:signTex("봄봄역 · 기차 북카페"),roughness:0.8}));
-  sign.position.set(0,3.02,0.06);g.add(sign);
+  sign.position.set(0,2.62,0.06);g.add(sign);
   /* 북쪽 벽 상단 객차 창 띠 (서가 위) */
   var ng=new THREE.Group();ng.position.set(0,0,-ROOM.d/2+0.06);scene.add(ng);
-  for(var nx=-7.5;nx<=7.5;nx+=2.5){
+  for(var nx=-3.75;nx<=3.75;nx+=2.5){
     var np=new THREE.Mesh(new THREE.PlaneGeometry(2.1,0.52),paneM);
-    np.position.set(nx,2.98,0.02);ng.add(np);
-    box(2.24,0.07,0.07,M.woodDark,nx,3.27,0.05,ng,false);
-    box(2.24,0.07,0.07,M.woodDark,nx,2.69,0.05,ng,false);
+    np.position.set(nx,2.52,0.02);ng.add(np);
+    box(2.24,0.07,0.07,M.woodDark,nx,2.81,0.05,ng,false);
+    box(2.24,0.07,0.07,M.woodDark,nx,2.23,0.05,ng,false);
   }
 })();
 
@@ -4364,7 +4364,7 @@ publishBookStats();
 
 await loadStep(92,"엘리베이터와 안내를 준비하는 중이에요");
 /* ---------- 플레이어 / 조작 ---------- */
-var START={pos:new THREE.Vector3(0,1.62,4.35),look:new THREE.Vector3(0.15,1.65,-1.2)};
+var START={pos:new THREE.Vector3(0,1.62,3.55),look:new THREE.Vector3(-0.6,1.45,-1.5)};
 var player={pos:START.pos.clone(),yaw:0,pitch:0,vel:new THREE.Vector3(),bob:0};
 function yawPitchTo(from,to){
   var dx=to.x-from.x,dy=to.y-from.y,dz=to.z-from.z;
