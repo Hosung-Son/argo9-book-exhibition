@@ -459,7 +459,9 @@
   .loadBarBox span{display:block;margin-top:7px;font-size:12px;color:#b7a888;line-height:1.45}
   #loadRetry{display:none;margin:18px auto 0;height:48px;padding:0 22px;border-radius:13px;
     background:#ff8a2a;color:#241305;font-size:15px;font-weight:800}
-  #bookLoader.error #loadRetry{display:block}
+  #bookLoader.error #loadRetry,#bookLoader.stalled #loadRetry{display:block}
+  #loadDiag{display:none;margin:10px 0 0;font-size:13px;line-height:1.5;color:#f0c9a0;word-break:break-all}
+  #bookLoader.error #loadDiag,#bookLoader.stalled #loadDiag{display:block}
   /* 월드 채팅 DM 대상 */
   #worldMembers button{font-size:11.5px;font-weight:700;background:rgba(255,255,255,.07);
     border:1px solid rgba(255,255,255,.1);border-radius:999px;padding:4px 9px;color:#e8dfcd;
@@ -575,6 +577,78 @@
   }
   #guestbookPanel,#consultPanel{display:none!important}
   @media(max-width:640px){#spaceBar,#museGuide,#hint{display:none!important}}
+
+  /* 폰 글자 키우기 (2026-12-24 덴디: 폰에서 글자가 너무 작음) */
+  @media (max-width:640px){
+    body{font-size:16px}
+    #brand .name{font-size:17px;max-width:44vw}
+    #topBtns button{font-size:15px;min-width:46px;height:46px}
+    #nav{gap:5px}
+    #nav button{width:62px;height:66px;font-size:14px;line-height:1.15;gap:3px}
+    #nav .badge{font-size:12px}
+    #targetLabel{font-size:16px}
+    #targetLabel span{font-size:14px}
+    #openBtn{font-size:17px}
+    #welcome h1{font-size:28px}
+    #welcome p{font-size:16.5px;line-height:1.65}
+    #welcome .keys div{font-size:14.5px}
+    #welcome .keys b{font-size:15px}
+    #worldNameRow label{font-size:15px}
+    #worldName{font-size:17px;height:50px}
+    #enterBtn{font-size:18px;height:56px}
+    #bookPanel h2{font-size:25px}
+    #bookAuthor{font-size:16px}
+    #bookMeta span{font-size:14px}
+    #bookDesc{font-size:16.5px;line-height:1.65}
+    #bookFor{font-size:15px}
+    #gotoBtn,#yes24Btn{font-size:17px}
+    .alsoLabel{font-size:14px}
+    #alsoList button{font-size:15.5px}
+    #cover .ct{font-size:19px}
+    #cover .ca{font-size:14px}
+    .modal h2{font-size:24px}
+    .modal .sub{font-size:15px;line-height:1.6}
+    #sectionBtns button{font-size:16px}
+    #search{font-size:17px}
+    #bookList .lt{font-size:16.5px}
+    #bookList .la{font-size:14.5px}
+    #bookList .lc{font-size:13.5px}
+    .field{font-size:14.5px}
+    .field input,.field select,.field textarea{font-size:17px}
+    .btnPrimary{font-size:16.5px}
+    .btnGhost{font-size:16px}
+    .sectTitle{font-size:17px}
+    .sectSub{font-size:14.5px}
+    #speechText{font-size:16.5px;line-height:1.6}
+    #speechBubble .who{font-size:14px}
+    #speechAction{font-size:15px}
+    .guideWho{font-size:14px}
+    #guideLine{font-size:16px;line-height:1.6}
+    #guideRank{font-size:15px}
+    #guideTitle{font-size:16px}
+    #guideMeta{font-size:14px}
+    #guideYes24,.guideBtns button{font-size:15px;height:44px}
+    #leftAd .adCap{font-size:13px}
+    #toast{font-size:16px}
+    #errBox{font-size:15px}
+    .msg{font-size:16px}
+    .chipRow button{font-size:15px}
+    #chatInput{font-size:17px}
+    #worldChatToggle{font-size:15px;height:46px}
+    #worldChatTitle{font-size:17px}
+    #worldChatStatus{font-size:14.5px}
+    #worldMembers span,#worldMembers button{font-size:13.5px}
+    #worldLog .wmsg{font-size:15.5px;line-height:1.55}
+    #worldLog .wmsg b{font-size:13px}
+    #worldLog .wsys{font-size:14px}
+    #worldChatInput{font-size:17px}
+    #worldChatSend{font-size:16px}
+    .loadTitle{font-size:26px}
+    #loadStatus{font-size:16.5px}
+    #loadPercent{font-size:19px}
+    .floorBtns button{font-size:17px}
+    .floorBtns small{font-size:14.5px}
+  }
 </style>
 </head>
 <body>
@@ -613,6 +687,7 @@
     </div>
     <div class="loadTitle">책이 떨어져<br><em>크리스마스 트리</em>가 되고 있어요</div>
     <p id="loadStatus">서점 문을 여는 중이에요…</p>
+    <p id="loadDiag"></p>
     <div class="loadProgressRow">
       <div class="loadRingWrap" role="progressbar" aria-label="로딩 진행률" aria-valuemin="0" aria-valuemax="100" aria-valuenow="6" id="loadProgress">
         <svg class="loadRing" viewBox="0 0 76 76" aria-hidden="true">
@@ -634,6 +709,8 @@
 "use strict";
 var root=document.getElementById("bookLoader");
 var statusEl=document.getElementById("loadStatus");
+var diagEl=document.getElementById("loadDiag");
+var stageText="시작";
 var percentEl=document.getElementById("loadPercent");
 var ringBar=document.getElementById("loadRingBar");
 var barFill=document.getElementById("loadBarFill");
@@ -646,10 +723,12 @@ function render(){
   barFill.style.width=pct+"%";
   progressEl.setAttribute("aria-valuenow",String(shown));
 }
+function diag(text){if(diagEl)diagEl.textContent="진단: "+text;}
 function set(next,text){
   if(done||failed)return;
   pct=Math.max(pct,Math.min(100,Number(next)||0));lastProgressAt=Date.now();
-  if(text)statusEl.textContent=text;
+  root.classList.remove("stalled");
+  if(text){statusEl.textContent=text;stageText=text;}
   render();
 }
 function finish(){
@@ -668,6 +747,7 @@ function fail(err){
   failed=true;root.classList.add("error");
   var msg=err&&err.message?err.message:String(err||"알 수 없는 오류");
   statusEl.textContent="로딩 중 문제가 생겼어요: "+msg;
+  diag("단계 \""+stageText+"\" · "+Math.round(pct)+"% · "+msg);
   render();
 }
 document.getElementById("loadRetry").addEventListener("click",function(){window.location.reload();});
@@ -677,9 +757,18 @@ window.addEventListener("error",function(e){
 window.addEventListener("unhandledrejection",function(e){
   if(!done)fail(e&&e.reason?e.reason:new Error("로딩이 중단됐어요"));
 });
-setInterval(function(){if(!done&&!failed&&Date.now()-lastProgressAt>20000){statusEl.textContent='조금 오래 걸리고 있어요. 다른 탭을 닫고 다시 열어 보세요.';}},5000);
+setInterval(function(){
+  if(done||failed)return;
+  var stallMs=Date.now()-lastProgressAt;
+  if(stallMs>8000){
+    root.classList.add("stalled");
+    statusEl.textContent="조금 오래 걸리고 있어요. 아래 버튼으로 다시 불러올 수 있어요.";
+    var ua=navigator.userAgent||"";
+    diag("단계 \""+stageText+"\" · "+Math.round(pct)+"% · "+Math.round(stallMs/1000)+"초 정체 · "+(/iPhone|iPad|iPod/.test(ua)?"iPhone/iPad":ua.slice(0,40))+" · 화면비율 "+(window.devicePixelRatio||1));
+  }
+},1000);
 window.__bookstoreLoad={
-  set:set,finish:finish,fail:fail,
+  set:set,finish:finish,fail:fail,diag:diag,
   isDone:function(){return done;},
   onDone:function(cb){if(done)cb();else callbacks.push(cb);}
 };
@@ -1469,8 +1558,43 @@ function pick(arr){return arr[Math.floor(rnd()*arr.length)];}
 
 /* ---------- 렌더러 / 장면 ---------- */
 var canvas=document.getElementById('scene');
-var renderer=new THREE.WebGLRenderer({canvas:canvas,antialias:!IS_TOUCH,powerPreference:IS_TOUCH?'default':'high-performance',failIfMajorPerformanceCaveat:false});
-renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,IS_TOUCH?1:1.25));
+/* WebGL 자동 재시도: 아이폰은 antialias:false + low-power부터, 실패하면 캔버스를 교체해 다음 조합으로 */
+var IS_IPHONE=/iPhone|iPad|iPod/.test(navigator.userAgent||"")||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
+var renderer=null,rendererErr=null;
+var rendererAttempts=(IS_IPHONE||IS_TOUCH)?[
+  {antialias:false,powerPreference:'low-power'},
+  {antialias:false,powerPreference:'default'},
+  {antialias:false}
+]:[
+  {antialias:true,powerPreference:'high-performance'},
+  {antialias:false,powerPreference:'low-power'},
+  {antialias:false}
+];
+for(var attemptIdx=0;attemptIdx<rendererAttempts.length&&!renderer;attemptIdx++){
+  try{
+    var attemptOpts=rendererAttempts[attemptIdx];
+    var candidate=new THREE.WebGLRenderer({canvas:canvas,antialias:attemptOpts.antialias,
+      powerPreference:attemptOpts.powerPreference,failIfMajorPerformanceCaveat:false});
+    if(!candidate.getContext())throw new Error("WebGL 컨텍스트 없음");
+    renderer=candidate;
+    if(window.__bookstoreLoad&&window.__bookstoreLoad.diag)
+      window.__bookstoreLoad.diag("WebGL "+(attemptIdx+1)+"번째 조합 성공 (antialias:"+attemptOpts.antialias+", power:"+(attemptOpts.powerPreference||"기본")+")");
+  }catch(e){
+    rendererErr=e;
+    if(attemptIdx<rendererAttempts.length-1&&canvas.parentNode){
+      var freshCanvas=canvas.cloneNode(false); /* 실패한 캔버스는 컨텍스트가 오염돼 교체한다 */
+      canvas.parentNode.replaceChild(freshCanvas,canvas);
+      canvas=freshCanvas;
+    }
+  }
+}
+if(!renderer)throw new Error("WebGL을 시작하지 못했어요"+(rendererErr&&rendererErr.message?": "+rendererErr.message:""));
+canvas.addEventListener('webglcontextlost',function(e){
+  e.preventDefault();
+  if(window.__bookstoreLoad&&!window.__bookstoreLoad.isDone())
+    window.__bookstoreLoad.fail(new Error("WebGL 컨텍스트가 끊겼어요"));
+});
+renderer.setPixelRatio(IS_IPHONE?1:Math.min(window.devicePixelRatio||1,IS_TOUCH?1:1.25));
 renderer.shadowMap.enabled=true;
 renderer.shadowMap.autoUpdate=false;
 renderer.shadowMap.type=THREE.PCFShadowMap;
@@ -2076,7 +2200,7 @@ await loadStep(44,"서가 책등을 준비하는 중이에요");
 var rankedBooks=BOOKS.filter(function(b){return b.rank;}).sort(function(a,b){return a.rank-b.rank;});
 var bookByRank={};rankedBooks.forEach(function(b){bookByRank[b.rank]=b;});
 var shelfCopies=[],rowPickMeshes=[],sections=[];
-var ATLAS_W=2048,ATLAS_H=2816,TILE_H=208;
+var ATLAS_W=IS_TOUCH?1024:2048,ATLAS_H=IS_TOUCH?1320:2816,TILE_H=IS_TOUCH?104:208; /* 터치 아틀라스 5.4MB */
 var atlasCanvas=document.createElement('canvas');atlasCanvas.width=ATLAS_W;atlasCanvas.height=ATLAS_H;
 var atlasCtx=atlasCanvas.getContext('2d');
 atlasCtx.fillStyle="#241c14";atlasCtx.fillRect(0,0,ATLAS_W,ATLAS_H);
@@ -2101,13 +2225,13 @@ function scheduleAtlasUpdate(){
 }
 var atlasQueue=[];
 await (async function buildAtlas(){
-  var pad=6,x=pad,y=pad;
+  var pad=IS_TOUCH?3:6,x=pad,y=pad;
   var atlasBooks=rankedBooks.concat(PUB_BOOKS);
   for(var atlasIdx=0;atlasIdx<atlasBooks.length;atlasIdx++){
     var book=atlasBooks[atlasIdx];
     if(atlasIdx>0&&atlasIdx%50===0)await loadStep(44+Math.round(7*atlasIdx/atlasBooks.length),"서가 책등을 준비하는 중이에요 ("+atlasIdx+"/"+atlasBooks.length+")");
     var dims=bookDimsM(book);
-    var tileW=Math.max(16,Math.min(150,Math.round(TILE_H*dims.d/dims.h)));
+    var tileW=Math.max(IS_TOUCH?8:16,Math.min(IS_TOUCH?75:150,Math.round(TILE_H*dims.d/dims.h)));
     if(x+tileW>ATLAS_W-pad){x=pad;y+=TILE_H+pad*2;}
     var tile={x:x,y:y,w:tileW,h:TILE_H};
     spineTiles[book.isbn]=tile;
@@ -2472,10 +2596,11 @@ ZONES.forEach(function(zone){
     scl.set(c.thick,c.height,1);m4.compose(pos,quat,scl);
     spineInst.setMatrixAt(i,m4);
     var tile=spineTiles[c.book.isbn];
-    uvRect[i*4]=(tile.x+2)/ATLAS_W;
-    uvRect[i*4+1]=1-(tile.y+tile.h-2)/ATLAS_H;
-    uvRect[i*4+2]=(tile.w-4)/ATLAS_W;
-    uvRect[i*4+3]=(tile.h-4)/ATLAS_H;
+    var uvPad=IS_TOUCH?1:2;
+    uvRect[i*4]=(tile.x+uvPad)/ATLAS_W;
+    uvRect[i*4+1]=1-(tile.y+tile.h-uvPad)/ATLAS_H;
+    uvRect[i*4+2]=(tile.w-uvPad*2)/ATLAS_W;
+    uvRect[i*4+3]=(tile.h-uvPad*2)/ATLAS_H;
     var bp=new THREE.Vector3(c.lx,c.rowY+c.height/2,0.1875-c.coverW/2)
       .applyEuler(new THREE.Euler(0,stand.rotY,0));
     pos.set(stand.x+bp.x,c.rowY+c.height/2,stand.z+bp.z);
