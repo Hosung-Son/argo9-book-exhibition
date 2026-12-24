@@ -638,7 +638,7 @@ var percentEl=document.getElementById("loadPercent");
 var ringBar=document.getElementById("loadRingBar");
 var barFill=document.getElementById("loadBarFill");
 var progressEl=document.getElementById("loadProgress");
-var startedAt=Date.now(),pct=6,done=false,failed=false,callbacks=[];
+var startedAt=Date.now(),pct=6,done=false,failed=false,callbacks=[],lastProgressAt=Date.now();
 function render(){
   var shown=Math.round(pct);
   percentEl.textContent=shown+"%";
@@ -648,7 +648,7 @@ function render(){
 }
 function set(next,text){
   if(done||failed)return;
-  pct=Math.max(pct,Math.min(100,Number(next)||0));
+  pct=Math.max(pct,Math.min(100,Number(next)||0));lastProgressAt=Date.now();
   if(text)statusEl.textContent=text;
   render();
 }
@@ -677,6 +677,7 @@ window.addEventListener("error",function(e){
 window.addEventListener("unhandledrejection",function(e){
   if(!done)fail(e&&e.reason?e.reason:new Error("로딩이 중단됐어요"));
 });
+setInterval(function(){if(!done&&!failed&&Date.now()-lastProgressAt>20000){statusEl.textContent='조금 오래 걸리고 있어요. 다른 탭을 닫고 다시 열어 보세요.';}},5000);
 window.__bookstoreLoad={
   set:set,finish:finish,fail:fail,
   isDone:function(){return done;},
@@ -1242,14 +1243,15 @@ async function startBookstore(){
 var errBox=document.getElementById('errBox');
 window.addEventListener('error',function(e){errBox.style.display='block';errBox.textContent='문제가 생겼어요: '+(e.message||e.type);});
 var reduced=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-if('ontouchstart' in window)document.body.classList.add('touch');
+var IS_TOUCH=('ontouchstart' in window)||(navigator.maxTouchPoints>0);
+if(IS_TOUCH)document.body.classList.add('touch');
 async function loadStep(pct,text){
   if(window.__bookstoreLoad)window.__bookstoreLoad.set(pct,text);
   await new Promise(function(resolve){
     var done=false;
     function finish(){if(!done){done=true;resolve();}}
-    requestAnimationFrame(function(){requestAnimationFrame(finish);});
-    setTimeout(finish,90); /* 숨은 탭에서도 로딩이 멈추지 않게 한다 */
+    requestAnimationFrame(function(){setTimeout(finish,30);}); /* 진행률이 실제로 그려진 뒤 다음 무거운 구간으로 넘어간다 */
+    setTimeout(finish,180); /* 숨은 탭에서도 로딩이 멈추지 않게 한다 */
   });
 }
 await loadStep(20,"책 데이터를 읽는 중이에요");
@@ -1467,8 +1469,8 @@ function pick(arr){return arr[Math.floor(rnd()*arr.length)];}
 
 /* ---------- 렌더러 / 장면 ---------- */
 var canvas=document.getElementById('scene');
-var renderer=new THREE.WebGLRenderer({canvas:canvas,antialias:true,powerPreference:'high-performance'});
-renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,1.25));
+var renderer=new THREE.WebGLRenderer({canvas:canvas,antialias:!IS_TOUCH,powerPreference:IS_TOUCH?'default':'high-performance',failIfMajorPerformanceCaveat:false});
+renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,IS_TOUCH?1:1.25));
 renderer.shadowMap.enabled=true;
 renderer.shadowMap.autoUpdate=false;
 renderer.shadowMap.type=THREE.PCFShadowMap;
@@ -1500,7 +1502,7 @@ function canvasTex(w,h,draw){
   var t=new THREE.CanvasTexture(c);
   t.colorSpace=THREE.SRGBColorSpace;
   t.anisotropy=Math.min(8,renderer.capabilities.getMaxAnisotropy());
-  t.generateMipmaps=true;t.minFilter=THREE.LinearMipmapLinearFilter;
+  t.generateMipmaps=!IS_TOUCH;t.minFilter=IS_TOUCH?THREE.LinearFilter:THREE.LinearMipmapLinearFilter;
   return t;
 }
 function shade(hex,amt){
@@ -1612,7 +1614,7 @@ function imageCanvasTex(dataUrl,w,h,drawFallback,delayMs,overlay,contain,bgColor
   var t=new THREE.CanvasTexture(c);
   t.colorSpace=THREE.SRGBColorSpace;
   t.anisotropy=Math.min(8,renderer.capabilities.getMaxAnisotropy());
-  t.generateMipmaps=true;t.minFilter=THREE.LinearMipmapLinearFilter;
+  t.generateMipmaps=!IS_TOUCH;t.minFilter=IS_TOUCH?THREE.LinearFilter:THREE.LinearMipmapLinearFilter;
   function flagUpdate(){
     t.needsUpdate=true;
     (t.userData.clones||[]).forEach(function(cl){cl.needsUpdate=true;});
@@ -1863,6 +1865,7 @@ function cyl(rt,rb,h,material,x,y,z,parent,seg){
   (parent||scene).add(m);return m;
 }
 
+await loadStep(37,"서점 공간을 만드는 중이에요");
 /* ---------- 방 ---------- */
 var ROOM={w:13.5,d:9.5,h:3.1}; /* 아기자기한 작은 가게: 네 명 들어가면 꽉 차는 크기, 책 크기는 실측 유지 */
 var floor=new THREE.Mesh(new THREE.PlaneGeometry(ROOM.w,ROOM.d),
@@ -2082,7 +2085,7 @@ atlasTex.colorSpace=THREE.SRGBColorSpace;
 atlasTex.anisotropy=Math.min(8,renderer.capabilities.getMaxAnisotropy());
 /* 밉맵+이방성 필터로 멀리서 책등이 반짝이며 깜빡이는 앨리어싱을 줄인다.
    타일 사이 여백(pad)과 UV 안쪽 여백으로 이웃 타일 색이 번지는 것을 막는다. */
-atlasTex.generateMipmaps=true;atlasTex.minFilter=THREE.LinearMipmapLinearFilter;
+atlasTex.generateMipmaps=!IS_TOUCH;atlasTex.minFilter=IS_TOUCH?THREE.LinearFilter:THREE.LinearMipmapLinearFilter;
 var spineTiles={}; /* isbn -> {x,y,w,h} */
 var atlasUpdateTimer=null,atlasPending=0;
 function scheduleAtlasUpdate(){
@@ -2097,9 +2100,12 @@ function scheduleAtlasUpdate(){
   atlasUpdateTimer=setTimeout(function(){atlasUpdateTimer=null;atlasTex.needsUpdate=true;},2400);
 }
 var atlasQueue=[];
-(function buildAtlas(){
+await (async function buildAtlas(){
   var pad=6,x=pad,y=pad;
-  rankedBooks.concat(PUB_BOOKS).forEach(function(book){
+  var atlasBooks=rankedBooks.concat(PUB_BOOKS);
+  for(var atlasIdx=0;atlasIdx<atlasBooks.length;atlasIdx++){
+    var book=atlasBooks[atlasIdx];
+    if(atlasIdx>0&&atlasIdx%50===0)await loadStep(44+Math.round(7*atlasIdx/atlasBooks.length),"서가 책등을 준비하는 중이에요 ("+atlasIdx+"/"+atlasBooks.length+")");
     var dims=bookDimsM(book);
     var tileW=Math.max(16,Math.min(150,Math.round(TILE_H*dims.d/dims.h)));
     if(x+tileW>ATLAS_W-pad){x=pad;y+=TILE_H+pad*2;}
@@ -2139,7 +2145,7 @@ var atlasQueue=[];
     }else{
       drawGeneratedSpine(atlasCtx,tile.x,tile.y,tile.w,tile.h,book,dims.d/dims.h);
     }
-  });
+  }
   atlasTex.needsUpdate=true;
   /* 책등 실이미지: 로딩 화면이 끝난 뒤부터 조금씩 불러와 첫 화면과 표지 로딩을 막지 않는다.
      그전까지는 제목이 적힌 생성 책등이 보인다. */
