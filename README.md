@@ -21,6 +21,8 @@
 - **피클(Pickle)에 설치**: 피클에게 이 저장소 주소와 `AGENTS.md` 규칙을 함께 주면
   자기 서점으로 만들 수 있어요. 자세한 경로는 [`docs/install.md`](docs/install.md) 2번
   "피클·다른 AI에 넣기"를 보세요.
+- **WebGL 이원화**: WebGL2가 안 열리는 환경(피클 앱 등)에서는 three.js r162로
+  낮춰서 엽니다. 자세한 내용은 [`docs/webgl-dual-engine.md`](docs/webgl-dual-engine.md)
 - **새 버전 도착 알림**: 새 버전 서점이 도착하면 알려주는 푸시 설계는
   [`docs/new-version-push.md`](docs/new-version-push.md)에 있어요.
 
