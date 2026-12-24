@@ -3,6 +3,27 @@
 공개 저장소본이다. 우리 책(봄봄스쿨·a9press) 343종 데이터만 포함하고, 다른 책의 데이터와 이미지는 넣지 않았다. 서점 화면은 가볍게 열리도록 우리 책 20종 라이트 샘플로 시작하고, 관리툴에서 종수를 늘려 게시한다. 743종 전체 샘플은 Vercel 미리보기용으로 별도 유지한다.
 설계 정본: `../a1bbs-admin-json-publish-pipeline-design.md`
 
+## 🎄 크리스마스 서점 공개 (2026-12-24)
+
+책으로 쌓은 트리, 산타 봄이가 안내하는 작은 3D 서점이 열려 있어요.
+
+- 📚 서점 입장: https://a1bbs.com/bstore
+- 🌐 공개 샘플: https://hosung-son.github.io/argo9-book-exhibition/
+- 🎬 크리스마스 사용 영상: [`docs/media/bookstore-christmas-usage.mp4`](docs/media/bookstore-christmas-usage.mp4)
+
+> **내 서점 주소, a1bbs.com에서 바로 받으세요**
+> a1bbs.com에 로그인하면 내 서점 주소를 받으실 수 있습니다.
+> 다른 데 접속하지 않아도 그 주소로 바로 통과해 입장합니다.
+> (주소 발급은 준비 중입니다)
+
+짧은 버전: a1bbs.com 로그인 → 내 서점 주소 발급 → 다른 데 안 가고 바로 통과
+
+- **피클(Pickle)에 설치**: 피클에게 이 저장소 주소와 `AGENTS.md` 규칙을 함께 주면
+  자기 서점으로 만들 수 있어요. 자세한 경로는 [`docs/install.md`](docs/install.md) 2번
+  "피클·다른 AI에 넣기"를 보세요.
+- **새 버전 도착 알림**: 새 버전 서점이 도착하면 알려주는 푸시 설계는
+  [`docs/new-version-push.md`](docs/new-version-push.md)에 있어요.
+
 ## 가장 쉬운 설치
 
 버셀 버튼 하나로 배포:
