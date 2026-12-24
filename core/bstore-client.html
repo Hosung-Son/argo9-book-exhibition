@@ -1325,66 +1325,7 @@ render();
   <button id="worldRetry">다시 연결하기</button>
 </aside>
 
-<script>
-/* three.js 이원화: WebGL2 가능하면 r186(three.min.js), WebGL1만 되면 r162(three-r162.min.js).
-   피클 앱처럼 WebGL2가 안 열리는 환경에서도 서점이 열리게 한다.
-   피클 미니앱은 이 스크립트 앞에 r162를 인라인하면 그대로 쓴다(window.THREE 우선).
-   테스트: ?engine=162 / ?engine=186 강제 지정. */
-window.__threeReady=(function(){
-  var PREFIX="../assets/";
-  function probe(kind){
-    try{
-      var c=document.createElement('canvas');
-      var gl=c.getContext(kind,{failIfMajorPerformanceCaveat:false});
-      if(!gl)return false;
-      var ext=gl.getExtension('WEBGL_lose_context');
-      if(ext)ext.loseContext();
-      return true;
-    }catch(e){return false;}
-  }
-  var forced="";
-  try{forced=new URLSearchParams(location.search).get('engine')||"";}catch(e){}
-  var webgl2=probe('webgl2');
-  var webgl1=probe('webgl')||probe('experimental-webgl');
-  var file=forced==="162"?"three-r162.min.js"
-    :forced==="186"?"three.min.js"
-    :webgl2?"three.min.js":"three-r162.min.js";
-  window.__threeEngine={webgl2:webgl2,webgl1:webgl1,file:file};
-  if(typeof THREE!=="undefined"){
-    window.__threeEngine.file="inline(r"+(THREE.REVISION||"?")+")";
-    if(window.__bookstoreLoad)window.__bookstoreLoad.set(14,'책 데이터를 읽는 중이에요');
-    return Promise.resolve();
-  }
-  if(!webgl2&&!webgl1&&!forced){
-    var err=new Error('이 기기에서는 WebGL을 열 수 없어요 (WebGL2·WebGL1 모두 불가)');
-    if(window.__bookstoreLoad)window.__bookstoreLoad.fail(err);
-    return Promise.reject(err);
-  }
-  return new Promise(function(resolve,reject){
-    function load(name,fallback){
-      var s=document.createElement('script');
-      s.src=PREFIX+name;
-      s.onload=function(){
-        window.__threeEngine.file=name;
-        if(window.__bookstoreLoad){
-          window.__bookstoreLoad.set(14,'책 데이터를 읽는 중이에요');
-          if(window.__bookstoreLoad.diag)
-            window.__bookstoreLoad.diag('엔진 '+name+' (WebGL2:'+(webgl2?'가능':'불가')+' / WebGL1:'+(webgl1?'가능':'불가')+')');
-        }
-        resolve();
-      };
-      s.onerror=function(){
-        if(fallback){load(fallback,null);return;}
-        var err=new Error('3D 엔진을 불러오지 못했어요');
-        if(window.__bookstoreLoad)window.__bookstoreLoad.fail(err);
-        reject(err);
-      };
-      document.head.appendChild(s);
-    }
-    load(file,file==="three.min.js"?"three-r162.min.js":null);
-  });
-})();
-</script>
+<script src="../assets/three.min.js" onload="window.__bookstoreLoad&&window.__bookstoreLoad.set(14,'책 데이터를 읽는 중이에요')" onerror="window.__bookstoreLoad&&window.__bookstoreLoad.fail(new Error('3D 엔진을 불러오지 못했어요'))"></script>
 <script>
 async function startBookstore(){
 "use strict";
@@ -7459,10 +7400,6 @@ animate();
 }
 /* 무거운 3D 구축이 첫 화면·표지 로딩을 막지 않도록 첫 페인트 뒤에 시작한다 */
 function bootBookstore(){
-  if(typeof THREE==="undefined"&&window.__threeReady){
-    window.__threeReady.then(bootBookstore).catch(function(){});
-    return;
-  }
   if(typeof THREE==="undefined"){
     if(window.__bookstoreLoad)window.__bookstoreLoad.fail(new Error("3D 엔진을 불러오지 못했어요"));
     return;
